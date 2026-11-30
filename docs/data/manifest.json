@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-11-30T02:39:33.725821+09:00",
+  "updated_at": "2026-11-30T12:03:20.989444+09:00",
   "dates": [
     {
       "date": "2026-11-30",
-      "total": 2240,
+      "total": 2738,
       "counts": {
-        "core": 324,
-        "obesity": 669,
-        "npr": 297,
-        "platform": 396,
-        "reg": 315,
-        "mkt": 239
+        "core": 344,
+        "obesity": 899,
+        "npr": 337,
+        "platform": 471,
+        "reg": 357,
+        "mkt": 330
       }
     },
     {
@@ -2289,19 +2289,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1251,
+    "total": 1253,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9520,
+  "news_recent_total": 9663,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2451,
+      "news": 2483,
       "papers": 638,
       "trials": 194,
-      "total": 3283,
+      "total": 3315,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2328,11 +2328,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2106,
+      "news": 2145,
       "papers": 429,
       "trials": 137,
-      "total": 2672,
-      "recent": "2026-11-30T00:14:00+09:00",
+      "total": 2711,
+      "recent": "2026-11-30T11:38:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2423,51 +2423,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 383,
+      "news": 384,
       "papers": 0,
       "trials": 0,
-      "total": 383,
-      "recent": "2026-11-29T20:16:00+09:00",
+      "total": 384,
+      "recent": "2026-11-30T09:10:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 152,
+      "news": 154,
       "papers": 0,
       "trials": 0,
-      "total": 152,
-      "recent": "2026-11-29T20:01:00+09:00",
+      "total": 154,
+      "recent": "2026-11-30T11:29:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 128,
+      "news": 130,
       "papers": 0,
       "trials": 0,
-      "total": 128,
-      "recent": "2026-11-30T01:00:00+09:00",
+      "total": 130,
+      "recent": "2026-11-30T09:56:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 529,
+      "news": 541,
       "papers": 0,
       "trials": 0,
-      "total": 529,
-      "recent": "2026-11-29T14:02:00+09:00",
+      "total": 541,
+      "recent": "2026-11-30T10:59:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 415,
+      "news": 426,
       "papers": 1,
       "trials": 0,
-      "total": 416,
-      "recent": "2026-11-30T02:13:47+09:00",
+      "total": 427,
+      "recent": "2026-11-30T11:02:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2483,8 +2483,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 10,
-      "yesterday": 154
+      "today": 149,
+      "yesterday": 155
     },
     "paper": {
       "today": 1,
@@ -2495,7 +2495,7 @@
       "yesterday": 0
     },
     "regulatory": {
-      "today": 0,
+      "today": 2,
       "yesterday": 0
     }
   },
@@ -2649,7 +2649,7 @@
     },
     {
       "date": "2026-11-22",
-      "news": 106,
+      "news": 105,
       "paper": 4,
       "trial": 0,
       "regulatory": 0
@@ -2677,14 +2677,14 @@
     },
     {
       "date": "2026-11-26",
-      "news": 398,
+      "news": 400,
       "paper": 16,
       "trial": 0,
       "regulatory": 5
     },
     {
       "date": "2026-11-27",
-      "news": 419,
+      "news": 421,
       "paper": 14,
       "trial": 7,
       "regulatory": 3
@@ -2698,17 +2698,17 @@
     },
     {
       "date": "2026-11-29",
-      "news": 154,
+      "news": 155,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-11-30",
-      "news": 10,
+      "news": 149,
       "paper": 1,
       "trial": 0,
-      "regulatory": 0
+      "regulatory": 2
     }
   ],
   "alerts": [
