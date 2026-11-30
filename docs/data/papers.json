@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:02:26.990210+09:00",
-  "total": 6424,
+  "updated_at": "2026-11-30T22:22:38.605989+09:00",
+  "total": 6431,
   "year_min": 2023,
   "year_max": 2027,
   "items": [
@@ -711,6 +711,54 @@
       "date": "2026.11.30",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Context-dependent effects of glucagon-like peptide-1 receptor agonists in cancer: mechanistic determinants, tumor heterogeneity, and clinical interpretation",
+      "summary": "Shahzad A et al. · Molecular biomedicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108294/",
+      "publisher": "Molecular biomedicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-30T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "A one-step C-type natriuretic peptide, 17β-estradiol and amphiregulin workflow for bovine oocyte maturation",
+      "summary": "Pytel AT et al. · Reproduction, fertility, and development",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987801/",
+      "publisher": "Reproduction, fertility, and development",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-30T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "npr",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Glucagon-like peptide-1 receptor stimulation restricts neuroinflammation following intracerebral haemorrhage",
+      "summary": "Guo C et al. · British journal of pharmacology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108341/",
+      "publisher": "British journal of pharmacology",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-29T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.29",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
@@ -11562,6 +11610,40 @@
       "companies": []
     },
     {
+      "title": "Short-Term Glycemic Response to Tirzepatide According to Prior Incretin Therapy in Patients with Type 2 Diabetes Mellitus",
+      "summary": "Yamamori D et al. · Cureus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109069/",
+      "publisher": "Cureus",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-29T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.29",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Twelve-Month Albuminuria Response to Finerenone in Patients With Chronic Kidney Disease and Type 2 Diabetes Mellitus: A Real-World Study",
+      "summary": "Nenova DD et al. · Cureus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109050/",
+      "publisher": "Cureus",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-29T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.29",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Normal-BMI MASLD is Associated with Increased Mortality, Cardiovascular Events, Cancer and Lower GLP-1 Use",
       "summary": "Casimiro I et al. · The Journal of clinical endocrinology and metabolism",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42947552/",
@@ -11953,6 +12035,22 @@
       "pipelines": [
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "Advances in Diabetes-Induced Microvascular Pathology and Therapeutic Strategies: A Mini-Review",
+      "summary": "Xiao J et al. · Frontiers in bioscience (Landmark edition)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107756/",
+      "publisher": "Frontiers in bioscience (Landmark edition)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-28T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.28",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -16183,6 +16281,22 @@
         "PT403",
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "Oxidative stress in diabetic peripheral neuropathies: Key mechanisms and therapeutic targets",
+      "summary": "El-Masri T et al. · Therapeutic advances in endocrinology and metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108980/",
+      "publisher": "Therapeutic advances in endocrinology and met",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
