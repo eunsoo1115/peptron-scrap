@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-01T19:18:31.859973+09:00",
+  "updated_at": "2026-12-02T05:50:58.602210+09:00",
   "dates": [
+    {
+      "date": "2026-12-02",
+      "total": 2327,
+      "counts": {
+        "core": 357,
+        "obesity": 683,
+        "npr": 287,
+        "platform": 444,
+        "reg": 312,
+        "mkt": 244
+      }
+    },
     {
       "date": "2026-12-01",
       "total": 2784,
@@ -2291,29 +2303,29 @@
     }
   ],
   "papers": {
-    "total": 6457,
-    "year_min": 2023,
+    "total": 6480,
+    "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 1925,
+    "total": 1932,
     "year_min": 2024,
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1263,
+    "total": 1268,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10001,
+  "news_recent_total": 9955,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2524,
-      "papers": 641,
-      "trials": 195,
-      "total": 3360,
+      "news": 2498,
+      "papers": 642,
+      "trials": 196,
+      "total": 3336,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2340,11 +2352,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2220,
-      "papers": 431,
+      "news": 2206,
+      "papers": 433,
       "trials": 137,
-      "total": 2788,
-      "recent": "2026-12-01T19:11:00+09:00",
+      "total": 2776,
+      "recent": "2026-12-02T05:20:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2435,90 +2447,83 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 400,
+      "news": 401,
       "papers": 0,
       "trials": 0,
-      "total": 400,
+      "total": 401,
       "recent": "2026-12-01T17:20:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 160,
+      "news": 161,
       "papers": 0,
       "trials": 0,
-      "total": 160,
-      "recent": "2026-12-01T16:22:00+09:00",
+      "total": 161,
+      "recent": "2026-12-02T03:00:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 132,
+      "news": 131,
       "papers": 0,
       "trials": 0,
-      "total": 132,
+      "total": 131,
       "recent": "2026-12-01T16:10:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 558,
+      "news": 546,
       "papers": 0,
       "trials": 0,
-      "total": 558,
-      "recent": "2026-12-01T19:11:00+09:00",
+      "total": 546,
+      "recent": "2026-12-02T05:20:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 435,
-      "papers": 1,
+      "news": 425,
+      "papers": 2,
       "trials": 0,
-      "total": 436,
-      "recent": "2026-12-01T17:54:46+09:00",
+      "total": 427,
+      "recent": "2026-12-02T02:22:41+09:00",
       "logo": "logos/novo.png"
     },
     {
       "id": "amgen",
       "label": "암젠 (Amgen)",
-      "news": 11,
+      "news": 10,
       "papers": 0,
       "trials": 0,
-      "total": 11,
+      "total": 10,
       "recent": "2026-11-29T10:04:00+09:00",
       "logo": "logos/amgen.png"
     }
   ],
   "kpi": {
     "news": {
-      "today": 291,
-      "yesterday": 316
+      "today": 40,
+      "yesterday": 340
     },
     "paper": {
-      "today": 28,
-      "yesterday": 12
+      "today": 0,
+      "yesterday": 38
     },
     "trial": {
       "today": 0,
-      "yesterday": 8
+      "yesterday": 7
     },
     "regulatory": {
-      "today": 4,
-      "yesterday": 8
+      "today": 5,
+      "yesterday": 4
     }
   },
   "trend": [
-    {
-      "date": "2026-11-02",
-      "news": 416,
-      "paper": 26,
-      "trial": 13,
-      "regulatory": 1
-    },
     {
       "date": "2026-11-03",
       "news": 376,
@@ -2613,7 +2618,7 @@
     {
       "date": "2026-11-16",
       "news": 425,
-      "paper": 27,
+      "paper": 32,
       "trial": 6,
       "regulatory": 0
     },
@@ -2634,7 +2639,7 @@
     {
       "date": "2026-11-19",
       "news": 512,
-      "paper": 22,
+      "paper": 24,
       "trial": 12,
       "regulatory": 6
     },
@@ -2676,7 +2681,7 @@
     {
       "date": "2026-11-25",
       "news": 374,
-      "paper": 14,
+      "paper": 15,
       "trial": 10,
       "regulatory": 7
     },
@@ -2710,17 +2715,24 @@
     },
     {
       "date": "2026-11-30",
-      "news": 316,
-      "paper": 12,
+      "news": 320,
+      "paper": 15,
       "trial": 8,
       "regulatory": 8
     },
     {
       "date": "2026-12-01",
-      "news": 291,
-      "paper": 28,
-      "trial": 0,
+      "news": 340,
+      "paper": 38,
+      "trial": 7,
       "regulatory": 4
+    },
+    {
+      "date": "2026-12-02",
+      "news": 40,
+      "paper": 0,
+      "trial": 0,
+      "regulatory": 5
     }
   ],
   "alerts": [
