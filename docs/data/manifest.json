@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-03T11:01:02.021436+09:00",
+  "updated_at": "2026-12-03T20:14:18.737030+09:00",
   "dates": [
     {
       "date": "2026-12-03",
-      "total": 2823,
+      "total": 3110,
       "counts": {
-        "core": 360,
-        "obesity": 885,
-        "npr": 356,
-        "platform": 536,
-        "reg": 340,
-        "mkt": 346
+        "core": 368,
+        "obesity": 1000,
+        "npr": 379,
+        "platform": 598,
+        "reg": 383,
+        "mkt": 382
       }
     },
     {
@@ -2315,7 +2315,7 @@
     }
   ],
   "papers": {
-    "total": 6516,
+    "total": 6531,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2325,19 +2325,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1270,
+    "total": 1272,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10062,
+  "news_recent_total": 10259,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2549,
+      "news": 2597,
       "papers": 644,
       "trials": 197,
-      "total": 3390,
+      "total": 3438,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2364,11 +2364,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2265,
-      "papers": 434,
+      "news": 2308,
+      "papers": 435,
       "trials": 137,
-      "total": 2836,
-      "recent": "2026-12-03T10:44:00+09:00",
+      "total": 2880,
+      "recent": "2026-12-03T19:10:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2459,51 +2459,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 383,
+      "news": 387,
       "papers": 0,
       "trials": 0,
-      "total": 383,
-      "recent": "2026-12-03T10:32:00+09:00",
+      "total": 387,
+      "recent": "2026-12-03T17:42:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 202,
+      "news": 236,
       "papers": 0,
       "trials": 0,
-      "total": 202,
-      "recent": "2026-12-03T10:56:00+09:00",
+      "total": 236,
+      "recent": "2026-12-03T19:50:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 127,
+      "news": 136,
       "papers": 0,
       "trials": 0,
-      "total": 127,
-      "recent": "2026-12-03T10:10:00+09:00",
+      "total": 136,
+      "recent": "2026-12-03T17:17:30+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 540,
+      "news": 546,
       "papers": 1,
       "trials": 0,
-      "total": 541,
-      "recent": "2026-12-03T09:56:00+09:00",
+      "total": 547,
+      "recent": "2026-12-03T17:42:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 432,
+      "news": 452,
       "papers": 2,
       "trials": 0,
-      "total": 434,
-      "recent": "2026-12-03T09:26:00+09:00",
+      "total": 454,
+      "recent": "2026-12-03T19:59:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2519,19 +2519,19 @@
   ],
   "kpi": {
     "news": {
-      "today": 169,
-      "yesterday": 374
+      "today": 364,
+      "yesterday": 375
     },
     "paper": {
-      "today": 0,
-      "yesterday": 10
+      "today": 4,
+      "yesterday": 20
     },
     "trial": {
       "today": 0,
       "yesterday": 7
     },
     "regulatory": {
-      "today": 1,
+      "today": 3,
       "yesterday": 6
     }
   },
@@ -2629,7 +2629,7 @@
     },
     {
       "date": "2026-11-17",
-      "news": 468,
+      "news": 469,
       "paper": 23,
       "trial": 5,
       "regulatory": 12
@@ -2651,7 +2651,7 @@
     {
       "date": "2026-11-20",
       "news": 280,
-      "paper": 25,
+      "paper": 26,
       "trial": 5,
       "regulatory": 3
     },
@@ -2734,17 +2734,17 @@
     },
     {
       "date": "2026-12-02",
-      "news": 374,
-      "paper": 10,
+      "news": 375,
+      "paper": 20,
       "trial": 7,
       "regulatory": 6
     },
     {
       "date": "2026-12-03",
-      "news": 169,
-      "paper": 0,
+      "news": 364,
+      "paper": 4,
       "trial": 0,
-      "regulatory": 1
+      "regulatory": 3
     }
   ],
   "alerts": [
