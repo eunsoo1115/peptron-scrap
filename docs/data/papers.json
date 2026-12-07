@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T22:04:30.213032+09:00",
-  "total": 6636,
+  "updated_at": "2026-12-08T07:44:23.031790+09:00",
+  "total": 6640,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -105,6 +105,22 @@
       "summary": "Wu F et al. · International journal of molecular medicine",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43136033/",
       "publisher": "International journal of molecular medicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2027.01.01",
+      "year": 2027,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Antidiabetic potential of cocoa bean shell extract (Theobroma Cacao L.): phytochemical profile, α-glucosidase inhibition and ex vivo GLP-1 secretion",
+      "summary": "Silveira MDS et al. · Food research international (Ottawa, Ont.)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143354/",
+      "publisher": "Food research international (Ottawa, Ont.)",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -420,6 +436,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Generic Semaglutide and Wernicke Encephalopathy: A Call for Thiamine Vigilance in India",
+      "summary": "Garg R · Neurology India",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146850/",
+      "publisher": "Neurology India",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-07T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.07",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -1801,6 +1835,22 @@
       "date": "2026.12.02",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Glucagon-like peptide-1 agonists in childhood obesity: Finding the right balance",
+      "summary": "Parikh A · Journal of postgraduate medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146670/",
+      "publisher": "Journal of postgraduate medicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-02T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.02",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
@@ -101036,6 +101086,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[Diagnosis-specific assessment of benefits and risks of semaglutide therapy in patients with eating disorders]",
+      "summary": "Rozhdestvenskaya VA et al. · Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147166/",
+      "publisher": "Zhurnal nevrologii i psikhiatrii imeni S.S. K",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.01.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
