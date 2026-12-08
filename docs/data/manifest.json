@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-08T23:14:27.527354+09:00",
+  "updated_at": "2026-12-09T06:20:11.989998+09:00",
   "dates": [
+    {
+      "date": "2026-12-09",
+      "total": 2297,
+      "counts": {
+        "core": 336,
+        "obesity": 594,
+        "npr": 318,
+        "platform": 458,
+        "reg": 355,
+        "mkt": 236
+      }
+    },
     {
       "date": "2026-12-08",
       "total": 2792,
@@ -2375,7 +2387,7 @@
     }
   ],
   "papers": {
-    "total": 6665,
+    "total": 6678,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2389,15 +2401,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10240,
+  "news_recent_total": 10227,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2553,
+      "news": 2547,
       "papers": 656,
       "trials": 199,
-      "total": 3408,
+      "total": 3402,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2424,11 +2436,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2623,
-      "papers": 441,
+      "news": 2625,
+      "papers": 442,
       "trials": 138,
-      "total": 3202,
-      "recent": "2026-12-08T21:41:00+09:00",
+      "total": 3205,
+      "recent": "2026-12-09T06:02:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2519,51 +2531,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 390,
+      "news": 388,
       "papers": 0,
       "trials": 0,
-      "total": 390,
-      "recent": "2026-12-08T20:52:00+09:00",
+      "total": 388,
+      "recent": "2026-12-09T06:03:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 314,
+      "news": 311,
       "papers": 0,
       "trials": 0,
-      "total": 314,
+      "total": 311,
       "recent": "2026-12-08T18:06:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 131,
+      "news": 133,
       "papers": 0,
       "trials": 0,
-      "total": 131,
+      "total": 133,
       "recent": "2026-12-08T17:45:02+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 661,
+      "news": 668,
       "papers": 1,
       "trials": 0,
-      "total": 662,
-      "recent": "2026-12-08T21:00:05+09:00",
+      "total": 669,
+      "recent": "2026-12-09T06:03:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 420,
+      "news": 419,
       "papers": 2,
       "trials": 0,
-      "total": 422,
-      "recent": "2026-12-08T22:00:00+09:00",
+      "total": 421,
+      "recent": "2026-12-09T06:02:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2579,30 +2591,23 @@
   ],
   "kpi": {
     "news": {
-      "today": 416,
-      "yesterday": 415
+      "today": 54,
+      "yesterday": 434
     },
     "paper": {
-      "today": 3,
-      "yesterday": 10
+      "today": 0,
+      "yesterday": 5
     },
     "trial": {
-      "today": 8,
-      "yesterday": 3
+      "today": 0,
+      "yesterday": 8
     },
     "regulatory": {
-      "today": 5,
-      "yesterday": 1
+      "today": 0,
+      "yesterday": 5
     }
   },
   "trend": [
-    {
-      "date": "2026-11-09",
-      "news": 390,
-      "paper": 34,
-      "trial": 9,
-      "regulatory": 4
-    },
     {
       "date": "2026-11-10",
       "news": 516,
@@ -2662,7 +2667,7 @@
     {
       "date": "2026-11-18",
       "news": 381,
-      "paper": 26,
+      "paper": 27,
       "trial": 14,
       "regulatory": 11
     },
@@ -2697,7 +2702,7 @@
     {
       "date": "2026-11-23",
       "news": 370,
-      "paper": 19,
+      "paper": 22,
       "trial": 3,
       "regulatory": 1
     },
@@ -2718,7 +2723,7 @@
     {
       "date": "2026-11-26",
       "news": 402,
-      "paper": 17,
+      "paper": 18,
       "trial": 0,
       "regulatory": 5
     },
@@ -2767,7 +2772,7 @@
     {
       "date": "2026-12-03",
       "news": 427,
-      "paper": 27,
+      "paper": 30,
       "trial": 11,
       "regulatory": 3
     },
@@ -2788,23 +2793,30 @@
     {
       "date": "2026-12-06",
       "news": 128,
-      "paper": 6,
+      "paper": 7,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-07",
-      "news": 415,
-      "paper": 10,
+      "news": 416,
+      "paper": 11,
       "trial": 3,
       "regulatory": 1
     },
     {
       "date": "2026-12-08",
-      "news": 416,
-      "paper": 3,
+      "news": 434,
+      "paper": 5,
       "trial": 8,
       "regulatory": 5
+    },
+    {
+      "date": "2026-12-09",
+      "news": 54,
+      "paper": 0,
+      "trial": 0,
+      "regulatory": 0
     }
   ],
   "alerts": [
@@ -2928,18 +2940,17 @@
     {
       "level": "High",
       "score": 12,
-      "title": "특허절벽부터 비만약·AI까지…글로벌 제약바이오, 새해 성장 전략은",
+      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
       "layer": "news",
-      "url": "https://www.ekn.kr/web/view.php?key=20261207027349707",
-      "companies": [
-        "novo"
-      ],
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
+      "companies": [],
       "pipelines": [
-        "PT403"
+        "PT403",
+        "PT404"
       ],
-      "published": "2026-12-07T18:44:00+09:00",
-      "date": "2026.12.07",
-      "publisher": "ekn.kr"
+      "published": "2026-12-09T00:18:58+09:00",
+      "date": "2026.12.09",
+      "publisher": "TradingView"
     }
   ],
   "highlights": {
