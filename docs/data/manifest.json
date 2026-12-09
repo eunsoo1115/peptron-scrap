@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-09T15:17:35.352519+09:00",
+  "updated_at": "2026-12-10T01:24:03.287941+09:00",
   "dates": [
+    {
+      "date": "2026-12-10",
+      "total": 2276,
+      "counts": {
+        "core": 330,
+        "obesity": 623,
+        "npr": 319,
+        "platform": 442,
+        "reg": 326,
+        "mkt": 236
+      }
+    },
     {
       "date": "2026-12-09",
       "total": 2540,
@@ -2387,29 +2399,29 @@
     }
   ],
   "papers": {
-    "total": 6684,
+    "total": 6696,
     "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 1965,
+    "total": 1975,
     "year_min": 2024,
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1299,
+    "total": 1313,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10373,
+  "news_recent_total": 10127,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2575,
-      "papers": 657,
-      "trials": 199,
-      "total": 3431,
+      "news": 2509,
+      "papers": 659,
+      "trials": 200,
+      "total": 3368,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2436,11 +2448,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2659,
+      "news": 2646,
       "papers": 442,
-      "trials": 138,
-      "total": 3239,
-      "recent": "2026-12-09T14:51:00+09:00",
+      "trials": 139,
+      "total": 3227,
+      "recent": "2026-12-09T23:56:17+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2468,11 +2480,11 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 22,
+      "news": 21,
       "papers": 177,
       "trials": 42,
-      "total": 241,
-      "recent": "2026-12-07T06:02:00+09:00",
+      "total": 240,
+      "recent": "2026-12-09T15:40:00+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
       "stage": "IND Preparation",
@@ -2498,10 +2510,10 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 11,
+      "news": 10,
       "papers": 49,
       "trials": 6,
-      "total": 66,
+      "total": 65,
       "recent": "2026-12-02T14:46:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
@@ -2531,90 +2543,83 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 397,
+      "news": 367,
       "papers": 0,
       "trials": 0,
-      "total": 397,
-      "recent": "2026-12-09T14:36:00+09:00",
+      "total": 367,
+      "recent": "2026-12-09T18:32:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 322,
+      "news": 328,
       "papers": 0,
       "trials": 0,
-      "total": 322,
-      "recent": "2026-12-09T15:04:00+09:00",
+      "total": 328,
+      "recent": "2026-12-09T19:41:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 136,
+      "news": 134,
       "papers": 0,
       "trials": 0,
-      "total": 136,
-      "recent": "2026-12-09T15:10:00+09:00",
+      "total": 134,
+      "recent": "2026-12-09T15:38:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 684,
+      "news": 674,
       "papers": 1,
       "trials": 0,
-      "total": 685,
-      "recent": "2026-12-09T13:58:00+09:00",
+      "total": 675,
+      "recent": "2026-12-09T23:50:35+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 424,
+      "news": 405,
       "papers": 2,
       "trials": 0,
-      "total": 426,
-      "recent": "2026-12-09T13:42:00+09:00",
+      "total": 407,
+      "recent": "2026-12-09T23:15:19+09:00",
       "logo": "logos/novo.png"
     },
     {
       "id": "amgen",
       "label": "암젠 (Amgen)",
-      "news": 10,
+      "news": 9,
       "papers": 0,
       "trials": 0,
-      "total": 10,
+      "total": 9,
       "recent": "2026-12-03T10:46:00+09:00",
       "logo": "logos/amgen.png"
     }
   ],
   "kpi": {
     "news": {
-      "today": 192,
-      "yesterday": 440
+      "today": 8,
+      "yesterday": 326
     },
     "paper": {
       "today": 0,
-      "yesterday": 11
+      "yesterday": 4
     },
     "trial": {
       "today": 0,
-      "yesterday": 8
+      "yesterday": 12
     },
     "regulatory": {
       "today": 13,
-      "yesterday": 5
+      "yesterday": 14
     }
   },
   "trend": [
-    {
-      "date": "2026-11-10",
-      "news": 516,
-      "paper": 24,
-      "trial": 14,
-      "regulatory": 23
-    },
     {
       "date": "2026-11-11",
       "news": 483,
@@ -2758,7 +2763,7 @@
     {
       "date": "2026-12-01",
       "news": 355,
-      "paper": 56,
+      "paper": 58,
       "trial": 7,
       "regulatory": 4
     },
@@ -2799,21 +2804,28 @@
     },
     {
       "date": "2026-12-07",
-      "news": 416,
+      "news": 417,
       "paper": 11,
       "trial": 3,
       "regulatory": 1
     },
     {
       "date": "2026-12-08",
-      "news": 440,
-      "paper": 11,
+      "news": 441,
+      "paper": 16,
       "trial": 8,
       "regulatory": 5
     },
     {
       "date": "2026-12-09",
-      "news": 192,
+      "news": 326,
+      "paper": 4,
+      "trial": 12,
+      "regulatory": 14
+    },
+    {
+      "date": "2026-12-10",
+      "news": 8,
       "paper": 0,
       "trial": 0,
       "regulatory": 13
