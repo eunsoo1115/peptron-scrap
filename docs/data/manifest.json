@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-09T06:20:11.989998+09:00",
+  "updated_at": "2026-12-09T15:17:35.352519+09:00",
   "dates": [
     {
       "date": "2026-12-09",
-      "total": 2297,
+      "total": 2540,
       "counts": {
-        "core": 336,
-        "obesity": 594,
-        "npr": 318,
-        "platform": 458,
-        "reg": 355,
-        "mkt": 236
+        "core": 352,
+        "obesity": 724,
+        "npr": 326,
+        "platform": 484,
+        "reg": 381,
+        "mkt": 273
       }
     },
     {
@@ -2387,7 +2387,7 @@
     }
   ],
   "papers": {
-    "total": 6678,
+    "total": 6684,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2397,19 +2397,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1286,
+    "total": 1299,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10227,
+  "news_recent_total": 10373,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2547,
-      "papers": 656,
+      "news": 2575,
+      "papers": 657,
       "trials": 199,
-      "total": 3402,
+      "total": 3431,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2436,11 +2436,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2625,
+      "news": 2659,
       "papers": 442,
       "trials": 138,
-      "total": 3205,
-      "recent": "2026-12-09T06:02:00+09:00",
+      "total": 3239,
+      "recent": "2026-12-09T14:51:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2531,51 +2531,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 388,
+      "news": 397,
       "papers": 0,
       "trials": 0,
-      "total": 388,
-      "recent": "2026-12-09T06:03:00+09:00",
+      "total": 397,
+      "recent": "2026-12-09T14:36:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 311,
+      "news": 322,
       "papers": 0,
       "trials": 0,
-      "total": 311,
-      "recent": "2026-12-08T18:06:00+09:00",
+      "total": 322,
+      "recent": "2026-12-09T15:04:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 133,
+      "news": 136,
       "papers": 0,
       "trials": 0,
-      "total": 133,
-      "recent": "2026-12-08T17:45:02+09:00",
+      "total": 136,
+      "recent": "2026-12-09T15:10:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 668,
+      "news": 684,
       "papers": 1,
       "trials": 0,
-      "total": 669,
-      "recent": "2026-12-09T06:03:00+09:00",
+      "total": 685,
+      "recent": "2026-12-09T13:58:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 419,
+      "news": 424,
       "papers": 2,
       "trials": 0,
-      "total": 421,
-      "recent": "2026-12-09T06:02:00+09:00",
+      "total": 426,
+      "recent": "2026-12-09T13:42:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2591,19 +2591,19 @@
   ],
   "kpi": {
     "news": {
-      "today": 54,
-      "yesterday": 434
+      "today": 192,
+      "yesterday": 440
     },
     "paper": {
       "today": 0,
-      "yesterday": 5
+      "yesterday": 11
     },
     "trial": {
       "today": 0,
       "yesterday": 8
     },
     "regulatory": {
-      "today": 0,
+      "today": 13,
       "yesterday": 5
     }
   },
@@ -2673,7 +2673,7 @@
     },
     {
       "date": "2026-11-19",
-      "news": 512,
+      "news": 513,
       "paper": 27,
       "trial": 12,
       "regulatory": 6
@@ -2792,7 +2792,7 @@
     },
     {
       "date": "2026-12-06",
-      "news": 128,
+      "news": 129,
       "paper": 7,
       "trial": 0,
       "regulatory": 0
@@ -2806,17 +2806,17 @@
     },
     {
       "date": "2026-12-08",
-      "news": 434,
-      "paper": 5,
+      "news": 440,
+      "paper": 11,
       "trial": 8,
       "regulatory": 5
     },
     {
       "date": "2026-12-09",
-      "news": 54,
+      "news": 192,
       "paper": 0,
       "trial": 0,
-      "regulatory": 0
+      "regulatory": 13
     }
   ],
   "alerts": [
@@ -2940,17 +2940,18 @@
     {
       "level": "High",
       "score": 12,
-      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
+      "title": "마운자로 능가한 신약…최대 평균 35㎏ 감량",
       "layer": "news",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
-      "companies": [],
+      "url": "https://www.metroseoul.co.kr/article/20261209500203",
+      "companies": [
+        "lilly"
+      ],
       "pipelines": [
-        "PT403",
         "PT404"
       ],
-      "published": "2026-12-09T00:18:58+09:00",
+      "published": "2026-12-09T10:10:00+09:00",
       "date": "2026.12.09",
-      "publisher": "TradingView"
+      "publisher": "metroseoul.co.kr"
     }
   ],
   "highlights": {
