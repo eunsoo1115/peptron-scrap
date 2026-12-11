@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-11T03:08:46.289618+09:00",
+  "updated_at": "2026-12-11T11:32:32.523211+09:00",
   "dates": [
     {
       "date": "2026-12-11",
-      "total": 845,
+      "total": 2379,
       "counts": {
-        "core": 182,
-        "obesity": 179,
-        "npr": 144,
-        "platform": 122,
-        "reg": 145,
-        "mkt": 73
+        "core": 338,
+        "obesity": 653,
+        "npr": 325,
+        "platform": 465,
+        "reg": 333,
+        "mkt": 265
       }
     },
     {
@@ -2411,7 +2411,7 @@
     }
   ],
   "papers": {
-    "total": 6735,
+    "total": 6742,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2421,19 +2421,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1319,
+    "total": 1322,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9937,
+  "news_recent_total": 10116,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2330,
+      "news": 2377,
       "papers": 663,
       "trials": 201,
-      "total": 3194,
+      "total": 3241,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2460,11 +2460,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2550,
+      "news": 2568,
       "papers": 445,
       "trials": 140,
-      "total": 3135,
-      "recent": "2026-12-11T00:02:00+09:00",
+      "total": 3153,
+      "recent": "2026-12-11T10:35:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2492,11 +2492,11 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 20,
+      "news": 24,
       "papers": 178,
       "trials": 42,
-      "total": 240,
-      "recent": "2026-12-09T15:40:00+09:00",
+      "total": 244,
+      "recent": "2026-12-11T10:46:00+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
       "stage": "IND Preparation",
@@ -2555,51 +2555,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 354,
+      "news": 361,
       "papers": 0,
       "trials": 0,
-      "total": 354,
-      "recent": "2026-12-10T16:40:00+09:00",
+      "total": 361,
+      "recent": "2026-12-11T09:28:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 327,
+      "news": 333,
       "papers": 0,
       "trials": 0,
-      "total": 327,
-      "recent": "2026-12-10T17:38:00+09:00",
+      "total": 333,
+      "recent": "2026-12-11T08:52:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 134,
+      "news": 135,
       "papers": 0,
       "trials": 0,
-      "total": 134,
-      "recent": "2026-12-10T16:40:00+09:00",
+      "total": 135,
+      "recent": "2026-12-11T05:00:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 648,
+      "news": 658,
       "papers": 1,
       "trials": 0,
-      "total": 649,
-      "recent": "2026-12-10T16:58:00+09:00",
+      "total": 659,
+      "recent": "2026-12-11T08:40:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 407,
+      "news": 428,
       "papers": 2,
       "trials": 0,
-      "total": 409,
-      "recent": "2026-12-10T23:08:00+09:00",
+      "total": 430,
+      "recent": "2026-12-11T09:24:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2615,19 +2615,19 @@
   ],
   "kpi": {
     "news": {
-      "today": 5,
-      "yesterday": 319
+      "today": 142,
+      "yesterday": 353
     },
     "paper": {
       "today": 0,
-      "yesterday": 5
+      "yesterday": 11
     },
     "trial": {
       "today": 0,
       "yesterday": 10
     },
     "regulatory": {
-      "today": 0,
+      "today": 3,
       "yesterday": 19
     }
   },
@@ -2739,7 +2739,7 @@
     },
     {
       "date": "2026-11-27",
-      "news": 422,
+      "news": 423,
       "paper": 19,
       "trial": 7,
       "regulatory": 3
@@ -2809,38 +2809,38 @@
     },
     {
       "date": "2026-12-07",
-      "news": 417,
-      "paper": 11,
+      "news": 419,
+      "paper": 12,
       "trial": 3,
       "regulatory": 1
     },
     {
       "date": "2026-12-08",
-      "news": 441,
+      "news": 443,
       "paper": 17,
       "trial": 8,
       "regulatory": 5
     },
     {
       "date": "2026-12-09",
-      "news": 334,
+      "news": 337,
       "paper": 14,
       "trial": 12,
       "regulatory": 14
     },
     {
       "date": "2026-12-10",
-      "news": 319,
-      "paper": 5,
+      "news": 353,
+      "paper": 11,
       "trial": 10,
       "regulatory": 19
     },
     {
       "date": "2026-12-11",
-      "news": 5,
+      "news": 142,
       "paper": 0,
       "trial": 0,
-      "regulatory": 0
+      "regulatory": 3
     }
   ],
   "alerts": [
@@ -3086,6 +3086,15 @@
       },
       {
         "level": "Medium",
+        "title": "[GAM]일라이 릴리 '삼중 호재' ① 젭바운드 앞지른 차기 비만약 승전보",
+        "layer": "news",
+        "url": "https://www.newspim.com/news/view/20261210001101",
+        "date": "2026.12.11",
+        "published": "2026-12-11T08:00:00+09:00",
+        "publisher": "newspim.com"
+      },
+      {
+        "level": "Medium",
         "title": "Clinical Trial Evaluating the Efficacy and Safety of Navepegritide and Lonapegsomatropin in Achondroplasia",
         "layer": "trial",
         "url": "https://clinicaltrials.gov/study/NCT07924059",
@@ -3110,15 +3119,6 @@
         "date": "2026.05.07",
         "published": "2026-05-07T00:00:00+09:00",
         "publisher": "BioMarin Pharmaceutical"
-      },
-      {
-        "level": "Medium",
-        "title": "A Study to Evaluate the Efficacy and Safety of Infigratinib in Children and Adolescents With Achondroplasia",
-        "layer": "trial",
-        "url": "https://clinicaltrials.gov/study/NCT06164951",
-        "date": "2026.03.17",
-        "published": "2026-03-17T00:00:00+09:00",
-        "publisher": "QED Therapeutics, a BridgeBio company"
       }
     ],
     "PT320": [
