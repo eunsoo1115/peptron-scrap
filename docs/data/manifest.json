@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-11T20:16:01.661308+09:00",
+  "updated_at": "2026-12-12T04:21:04.957259+09:00",
   "dates": [
+    {
+      "date": "2026-12-12",
+      "total": 2315,
+      "counts": {
+        "core": 332,
+        "obesity": 621,
+        "npr": 320,
+        "platform": 457,
+        "reg": 348,
+        "mkt": 237
+      }
+    },
     {
       "date": "2026-12-11",
       "total": 2621,
@@ -2411,29 +2423,29 @@
     }
   ],
   "papers": {
-    "total": 6758,
+    "total": 6771,
     "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 1984,
+    "total": 1993,
     "year_min": 2024,
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1326,
+    "total": 1329,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 10244,
+  "news_recent_total": 9810,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2400,
-      "papers": 666,
-      "trials": 201,
-      "total": 3267,
+      "news": 2206,
+      "papers": 667,
+      "trials": 202,
+      "total": 3075,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2460,11 +2472,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2584,
-      "papers": 447,
-      "trials": 140,
-      "total": 3171,
-      "recent": "2026-12-11T20:00:07+09:00",
+      "news": 2416,
+      "papers": 448,
+      "trials": 141,
+      "total": 3005,
+      "recent": "2026-12-12T03:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2492,11 +2504,11 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 27,
+      "news": 31,
       "papers": 178,
       "trials": 42,
-      "total": 247,
-      "recent": "2026-12-11T18:33:45+09:00",
+      "total": 251,
+      "recent": "2026-12-12T01:35:09+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
       "stage": "IND Preparation",
@@ -2522,10 +2534,10 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 15,
+      "news": 14,
       "papers": 49,
       "trials": 6,
-      "total": 70,
+      "total": 69,
       "recent": "2026-12-11T20:02:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
@@ -2555,51 +2567,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 367,
+      "news": 354,
       "papers": 0,
       "trials": 0,
-      "total": 367,
+      "total": 354,
       "recent": "2026-12-11T17:37:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 334,
+      "news": 332,
       "papers": 0,
       "trials": 0,
-      "total": 334,
+      "total": 332,
       "recent": "2026-12-11T17:14:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 137,
+      "news": 133,
       "papers": 0,
       "trials": 0,
-      "total": 137,
+      "total": 133,
       "recent": "2026-12-11T16:12:01+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 664,
+      "news": 644,
       "papers": 1,
       "trials": 0,
-      "total": 665,
-      "recent": "2026-12-11T18:06:00+09:00",
+      "total": 645,
+      "recent": "2026-12-12T02:50:27+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 435,
+      "news": 426,
       "papers": 2,
       "trials": 0,
-      "total": 437,
-      "recent": "2026-12-11T19:06:00+09:00",
+      "total": 428,
+      "recent": "2026-12-12T02:50:27+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2615,30 +2627,23 @@
   ],
   "kpi": {
     "news": {
-      "today": 265,
-      "yesterday": 357
+      "today": 21,
+      "yesterday": 285
     },
     "paper": {
-      "today": 1,
-      "yesterday": 18
+      "today": 0,
+      "yesterday": 2
     },
     "trial": {
       "today": 0,
       "yesterday": 10
     },
     "regulatory": {
-      "today": 7,
-      "yesterday": 19
+      "today": 1,
+      "yesterday": 9
     }
   },
   "trend": [
-    {
-      "date": "2026-11-12",
-      "news": 538,
-      "paper": 33,
-      "trial": 19,
-      "regulatory": 0
-    },
     {
       "date": "2026-11-13",
       "news": 407,
@@ -2656,7 +2661,7 @@
     {
       "date": "2026-11-15",
       "news": 149,
-      "paper": 12,
+      "paper": 13,
       "trial": 0,
       "regulatory": 0
     },
@@ -2670,7 +2675,7 @@
     {
       "date": "2026-11-17",
       "news": 469,
-      "paper": 24,
+      "paper": 25,
       "trial": 5,
       "regulatory": 12
     },
@@ -2725,7 +2730,7 @@
     },
     {
       "date": "2026-11-25",
-      "news": 374,
+      "news": 376,
       "paper": 17,
       "trial": 10,
       "regulatory": 7
@@ -2733,13 +2738,13 @@
     {
       "date": "2026-11-26",
       "news": 402,
-      "paper": 20,
+      "paper": 21,
       "trial": 0,
       "regulatory": 5
     },
     {
       "date": "2026-11-27",
-      "news": 424,
+      "news": 425,
       "paper": 19,
       "trial": 7,
       "regulatory": 3
@@ -2753,7 +2758,7 @@
     },
     {
       "date": "2026-11-29",
-      "news": 159,
+      "news": 160,
       "paper": 3,
       "trial": 0,
       "regulatory": 0
@@ -2768,7 +2773,7 @@
     {
       "date": "2026-12-01",
       "news": 355,
-      "paper": 61,
+      "paper": 63,
       "trial": 7,
       "regulatory": 4
     },
@@ -2788,7 +2793,7 @@
     },
     {
       "date": "2026-12-04",
-      "news": 412,
+      "news": 413,
       "paper": 23,
       "trial": 6,
       "regulatory": 8
@@ -2796,7 +2801,7 @@
     {
       "date": "2026-12-05",
       "news": 164,
-      "paper": 12,
+      "paper": 18,
       "trial": 0,
       "regulatory": 0
     },
@@ -2823,45 +2828,34 @@
     },
     {
       "date": "2026-12-09",
-      "news": 337,
-      "paper": 16,
+      "news": 338,
+      "paper": 17,
       "trial": 12,
       "regulatory": 14
     },
     {
       "date": "2026-12-10",
-      "news": 357,
+      "news": 359,
       "paper": 18,
       "trial": 10,
       "regulatory": 19
     },
     {
       "date": "2026-12-11",
-      "news": 265,
-      "paper": 1,
+      "news": 285,
+      "paper": 2,
+      "trial": 10,
+      "regulatory": 9
+    },
+    {
+      "date": "2026-12-12",
+      "news": 21,
+      "paper": 0,
       "trial": 0,
-      "regulatory": 7
+      "regulatory": 1
     }
   ],
   "alerts": [
-    {
-      "level": "High",
-      "score": 14,
-      "title": "위고비 넘어 마운자로까지…美 FDA, 시력상실 위험 경고 확대",
-      "layer": "news",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=421473",
-      "companies": [
-        "lilly"
-      ],
-      "pipelines": [
-        "PT403",
-        "PT404",
-        "PT320"
-      ],
-      "published": "2026-11-11T07:42:00+09:00",
-      "date": "2026.11.11",
-      "publisher": "메디파나뉴스"
-    },
     {
       "level": "High",
       "score": 13,
@@ -2977,19 +2971,25 @@
       "published": "2026-12-07T18:44:00+09:00",
       "date": "2026.12.07",
       "publisher": "ekn.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "식약처, 펙수클루·위고비 등 572개 품목 특허정보 공개",
+      "layer": "news",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=422656",
+      "companies": [],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-11-25T15:58:00+09:00",
+      "date": "2026.11.25",
+      "publisher": "메디파나뉴스"
     }
   ],
   "highlights": {
     "PT403": [
-      {
-        "level": "High",
-        "title": "위고비 넘어 마운자로까지…美 FDA, 시력상실 위험 경고 확대",
-        "layer": "news",
-        "url": "https://www.medipana.com/news/articleView.html?idxno=421473",
-        "date": "2026.11.11",
-        "published": "2026-11-11T07:42:00+09:00",
-        "publisher": "메디파나뉴스"
-      },
       {
         "level": "High",
         "title": "위고비·마운자로 등 572개 의약품 특허정보 공개",
@@ -3025,18 +3025,18 @@
         "date": "2026.12.10",
         "published": "2026-12-10T09:39:00+09:00",
         "publisher": "news1.kr"
+      },
+      {
+        "level": "High",
+        "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
+        "layer": "news",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
+        "date": "2026.12.09",
+        "published": "2026-12-09T00:18:58+09:00",
+        "publisher": "TradingView"
       }
     ],
     "PT404": [
-      {
-        "level": "High",
-        "title": "위고비 넘어 마운자로까지…美 FDA, 시력상실 위험 경고 확대",
-        "layer": "news",
-        "url": "https://www.medipana.com/news/articleView.html?idxno=421473",
-        "date": "2026.11.11",
-        "published": "2026-11-11T07:42:00+09:00",
-        "publisher": "메디파나뉴스"
-      },
       {
         "level": "High",
         "title": "위고비·마운자로 등 572개 의약품 특허정보 공개",
@@ -3072,6 +3072,15 @@
         "date": "2026.12.09",
         "published": "2026-12-09T10:10:00+09:00",
         "publisher": "metroseoul.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
+        "layer": "news",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
+        "date": "2026.12.09",
+        "published": "2026-12-09T00:18:58+09:00",
+        "publisher": "TradingView"
       }
     ],
     "PND3174": [
@@ -3124,15 +3133,6 @@
     "PT320": [
       {
         "level": "High",
-        "title": "위고비 넘어 마운자로까지…美 FDA, 시력상실 위험 경고 확대",
-        "layer": "news",
-        "url": "https://www.medipana.com/news/articleView.html?idxno=421473",
-        "date": "2026.11.11",
-        "published": "2026-11-11T07:42:00+09:00",
-        "publisher": "메디파나뉴스"
-      },
-      {
-        "level": "High",
         "title": "듀켐바이오 파킨슨병 진단제, 대만 허가 신청…내년 출시 목표",
         "layer": "news",
         "url": "http://www.press9.kr/news/articleView.html?idxno=87476",
@@ -3166,6 +3166,15 @@
         "date": "2026.06.12",
         "published": "2026-06-12T00:00:00+09:00",
         "publisher": "Journal of movement disorders"
+      },
+      {
+        "level": "Medium",
+        "title": "[특징주] 듀켐바이오, 파킨슨병 진단제 대만 허가 준비·키순라 수혜 전...",
+        "layer": "news",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306095",
+        "date": "2026.12.10",
+        "published": "2026-12-10T13:24:00+09:00",
+        "publisher": "widedaily.com"
       }
     ]
   }
