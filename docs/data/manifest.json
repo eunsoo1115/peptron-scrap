@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-13T10:05:55.315758+09:00",
+  "updated_at": "2026-12-13T18:22:20.257898+09:00",
   "dates": [
     {
       "date": "2026-12-13",
-      "total": 2441,
+      "total": 2539,
       "counts": {
-        "core": 336,
-        "obesity": 666,
-        "npr": 325,
-        "platform": 481,
-        "reg": 363,
-        "mkt": 270
+        "core": 340,
+        "obesity": 701,
+        "npr": 327,
+        "platform": 491,
+        "reg": 374,
+        "mkt": 306
       }
     },
     {
@@ -2449,15 +2449,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9427,
+  "news_recent_total": 9475,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2087,
+      "news": 2097,
       "papers": 669,
       "trials": 202,
-      "total": 2958,
+      "total": 2968,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2484,11 +2484,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2297,
+      "news": 2299,
       "papers": 451,
       "trials": 141,
-      "total": 2889,
-      "recent": "2026-12-13T09:00:00+09:00",
+      "total": 2891,
+      "recent": "2026-12-13T11:32:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2609,21 +2609,21 @@
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 623,
+      "news": 629,
       "papers": 1,
       "trials": 0,
-      "total": 624,
-      "recent": "2026-12-13T09:36:00+09:00",
+      "total": 630,
+      "recent": "2026-12-13T14:17:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 412,
+      "news": 417,
       "papers": 2,
       "trials": 0,
-      "total": 414,
-      "recent": "2026-12-13T07:18:00+09:00",
+      "total": 419,
+      "recent": "2026-12-13T18:01:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2639,8 +2639,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 36,
-      "yesterday": 120
+      "today": 82,
+      "yesterday": 121
     },
     "paper": {
       "today": 0,
@@ -2840,7 +2840,7 @@
     },
     {
       "date": "2026-12-10",
-      "news": 361,
+      "news": 362,
       "paper": 18,
       "trial": 10,
       "regulatory": 19
@@ -2854,14 +2854,14 @@
     },
     {
       "date": "2026-12-12",
-      "news": 120,
+      "news": 121,
       "paper": 3,
       "trial": 0,
       "regulatory": 4
     },
     {
       "date": "2026-12-13",
-      "news": 36,
+      "news": 82,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
@@ -2918,6 +2918,24 @@
       "published": "2026-11-15T11:12:00+09:00",
       "date": "2026.11.15",
       "publisher": "asiatime.co.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+      "layer": "news",
+      "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
+      "companies": [
+        "lilly",
+        "novo"
+      ],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-12-13T10:14:00+09:00",
+      "date": "2026.12.13",
+      "publisher": "k-health.com"
     },
     {
       "level": "High",
@@ -2983,21 +3001,6 @@
       "published": "2026-12-07T18:44:00+09:00",
       "date": "2026.12.07",
       "publisher": "ekn.kr"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "식약처, 펙수클루·위고비 등 572개 품목 특허정보 공개",
-      "layer": "news",
-      "url": "https://www.medipana.com/news/articleView.html?idxno=422656",
-      "companies": [],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-11-25T15:58:00+09:00",
-      "date": "2026.11.25",
-      "publisher": "메디파나뉴스"
     }
   ],
   "highlights": {
@@ -3031,21 +3034,21 @@
       },
       {
         "level": "High",
+        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+        "layer": "news",
+        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
+        "date": "2026.12.13",
+        "published": "2026-12-13T10:14:00+09:00",
+        "publisher": "k-health.com"
+      },
+      {
+        "level": "High",
         "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
         "layer": "news",
         "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
         "date": "2026.12.10",
         "published": "2026-12-10T09:39:00+09:00",
         "publisher": "news1.kr"
-      },
-      {
-        "level": "High",
-        "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
-        "layer": "news",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
-        "date": "2026.12.09",
-        "published": "2026-12-09T00:18:58+09:00",
-        "publisher": "TradingView"
       }
     ],
     "PT404": [
@@ -3069,6 +3072,15 @@
       },
       {
         "level": "High",
+        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+        "layer": "news",
+        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
+        "date": "2026.12.13",
+        "published": "2026-12-13T10:14:00+09:00",
+        "publisher": "k-health.com"
+      },
+      {
+        "level": "High",
         "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
         "layer": "news",
         "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
@@ -3084,15 +3096,6 @@
         "date": "2026.12.09",
         "published": "2026-12-09T10:10:00+09:00",
         "publisher": "metroseoul.co.kr"
-      },
-      {
-        "level": "High",
-        "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
-        "layer": "news",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
-        "date": "2026.12.09",
-        "published": "2026-12-09T00:18:58+09:00",
-        "publisher": "TradingView"
       }
     ],
     "PND3174": [
