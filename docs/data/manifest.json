@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-14T09:47:28.889642+09:00",
+  "updated_at": "2026-12-14T18:46:53.161314+09:00",
   "dates": [
     {
       "date": "2026-12-14",
-      "total": 2389,
+      "total": 2692,
       "counts": {
-        "core": 332,
-        "obesity": 640,
-        "npr": 322,
-        "platform": 467,
-        "reg": 357,
-        "mkt": 271
+        "core": 358,
+        "obesity": 810,
+        "npr": 327,
+        "platform": 494,
+        "reg": 391,
+        "mkt": 312
       }
     },
     {
@@ -2447,7 +2447,7 @@
     }
   ],
   "papers": {
-    "total": 6823,
+    "total": 6827,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2457,19 +2457,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1332,
+    "total": 1334,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9186,
+  "news_recent_total": 9417,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2030,
+      "news": 2107,
       "papers": 670,
       "trials": 202,
-      "total": 2902,
+      "total": 2979,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2496,11 +2496,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2230,
-      "papers": 452,
+      "news": 2267,
+      "papers": 453,
       "trials": 141,
-      "total": 2823,
-      "recent": "2026-12-14T09:16:00+09:00",
+      "total": 2861,
+      "recent": "2026-12-14T18:37:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2591,79 +2591,79 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 345,
+      "news": 368,
       "papers": 0,
       "trials": 0,
-      "total": 345,
-      "recent": "2026-12-14T09:30:00+09:00",
+      "total": 368,
+      "recent": "2026-12-14T17:36:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 313,
+      "news": 325,
       "papers": 0,
       "trials": 0,
-      "total": 313,
-      "recent": "2026-12-13T19:34:00+09:00",
+      "total": 325,
+      "recent": "2026-12-14T17:36:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 132,
+      "news": 136,
       "papers": 0,
       "trials": 0,
-      "total": 132,
-      "recent": "2026-12-11T16:12:01+09:00",
+      "total": 136,
+      "recent": "2026-12-14T16:26:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 585,
+      "news": 597,
       "papers": 1,
       "trials": 0,
-      "total": 586,
-      "recent": "2026-12-14T09:32:00+09:00",
+      "total": 598,
+      "recent": "2026-12-14T18:37:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 398,
+      "news": 407,
       "papers": 2,
       "trials": 0,
-      "total": 400,
-      "recent": "2026-12-14T09:32:00+09:00",
+      "total": 409,
+      "recent": "2026-12-14T18:37:00+09:00",
       "logo": "logos/novo.png"
     },
     {
       "id": "amgen",
       "label": "암젠 (Amgen)",
-      "news": 9,
+      "news": 10,
       "papers": 0,
       "trials": 0,
-      "total": 9,
-      "recent": "2026-12-03T10:46:00+09:00",
+      "total": 10,
+      "recent": "2026-12-11T06:00:00+09:00",
       "logo": "logos/amgen.png"
     }
   ],
   "kpi": {
     "news": {
-      "today": 92,
-      "yesterday": 105
+      "today": 316,
+      "yesterday": 107
     },
     "paper": {
-      "today": 0,
-      "yesterday": 1
+      "today": 1,
+      "yesterday": 3
     },
     "trial": {
       "today": 0,
       "yesterday": 0
     },
     "regulatory": {
-      "today": 0,
+      "today": 2,
       "yesterday": 0
     }
   },
@@ -2734,7 +2734,7 @@
     {
       "date": "2026-11-24",
       "news": 349,
-      "paper": 26,
+      "paper": 27,
       "trial": 13,
       "regulatory": 14
     },
@@ -2754,7 +2754,7 @@
     },
     {
       "date": "2026-11-27",
-      "news": 427,
+      "news": 430,
       "paper": 21,
       "trial": 7,
       "regulatory": 3
@@ -2803,7 +2803,7 @@
     },
     {
       "date": "2026-12-04",
-      "news": 413,
+      "news": 414,
       "paper": 26,
       "trial": 6,
       "regulatory": 8
@@ -2852,7 +2852,7 @@
     },
     {
       "date": "2026-12-11",
-      "news": 295,
+      "news": 296,
       "paper": 13,
       "trial": 10,
       "regulatory": 9
@@ -2866,17 +2866,17 @@
     },
     {
       "date": "2026-12-13",
-      "news": 105,
-      "paper": 1,
+      "news": 107,
+      "paper": 3,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-14",
-      "news": 92,
-      "paper": 0,
+      "news": 316,
+      "paper": 1,
       "trial": 0,
-      "regulatory": 0
+      "regulatory": 2
     }
   ],
   "alerts": [
@@ -2930,6 +2930,22 @@
       "published": "2026-11-15T11:12:00+09:00",
       "date": "2026.11.15",
       "publisher": "asiatime.co.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "엔바이오셀, 프리A 투자 유치…주사형 펩타이드를 먹는 약으로 바꾸는 ...",
+      "layer": "news",
+      "url": "https://platum.kr/archives/301005",
+      "companies": [
+        "novo"
+      ],
+      "pipelines": [
+        "PT403"
+      ],
+      "published": "2026-12-14T11:52:00+09:00",
+      "date": "2026.12.14",
+      "publisher": "platum.kr"
     },
     {
       "level": "High",
@@ -2997,22 +3013,6 @@
       "published": "2026-12-09T00:18:58+09:00",
       "date": "2026.12.09",
       "publisher": "TradingView"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "특허절벽부터 비만약·AI까지…글로벌 제약바이오, 새해 성장 전략은",
-      "layer": "news",
-      "url": "https://www.ekn.kr/web/view.php?key=20261207027349707",
-      "companies": [
-        "novo"
-      ],
-      "pipelines": [
-        "PT403"
-      ],
-      "published": "2026-12-07T18:44:00+09:00",
-      "date": "2026.12.07",
-      "publisher": "ekn.kr"
     }
   ],
   "highlights": {
@@ -3046,21 +3046,21 @@
       },
       {
         "level": "High",
+        "title": "엔바이오셀, 프리A 투자 유치…주사형 펩타이드를 먹는 약으로 바꾸는 ...",
+        "layer": "news",
+        "url": "https://platum.kr/archives/301005",
+        "date": "2026.12.14",
+        "published": "2026-12-14T11:52:00+09:00",
+        "publisher": "platum.kr"
+      },
+      {
+        "level": "High",
         "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
         "layer": "news",
         "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
         "date": "2026.12.13",
         "published": "2026-12-13T10:14:00+09:00",
         "publisher": "k-health.com"
-      },
-      {
-        "level": "High",
-        "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
-        "layer": "news",
-        "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
-        "date": "2026.12.10",
-        "published": "2026-12-10T09:39:00+09:00",
-        "publisher": "news1.kr"
       }
     ],
     "PT404": [

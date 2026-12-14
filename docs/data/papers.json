@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T09:45:13.569623+09:00",
-  "total": 6823,
+  "updated_at": "2026-12-14T18:45:49.977152+09:00",
+  "total": 6827,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -439,10 +439,60 @@
       "companies": []
     },
     {
+      "title": "An Injectable Hydrogel for Enhanced Efficacy and Reduced Toxicity via Sustained Local Delivery of Triptolide in Rheumatoid Arthritis",
+      "summary": "Liang X et al. · ACS applied materials & interfaces",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171744/",
+      "publisher": "ACS applied materials & interfaces",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-14T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.14",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "A Fatal Case of Wernicke's Encephalopathy Attributed to Intractable Emesis During Tirzepatide Initiation",
       "summary": "Turner KB et al. · The American journal of case reports",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180481/",
       "publisher": "The American journal of case reports",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-13T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.13",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "When Pharmacotherapy Meets Altered Anatomy After Metabolic Bariatric Surgery",
+      "summary": "Kermansaravi M et al. · Diabetes, obesity & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181455/",
+      "publisher": "Diabetes, obesity & metabolism",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-13T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.13",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Changes in Anatomic Measures Following Tirzepatide Treatment in SURMOUNT-OSA",
+      "summary": "Schwab R et al. · Diabetes, obesity & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181434/",
+      "publisher": "Diabetes, obesity & metabolism",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -6854,6 +6904,22 @@
       "date": "2026.11.24",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix Versus Injectable Therapies",
+      "summary": "Khan MY et al. · Clinical genitourinary cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181161/",
+      "publisher": "Clinical genitourinary cancer",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-24T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.24",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
