@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-14T18:46:53.161314+09:00",
+  "updated_at": "2026-12-15T04:00:27.818851+09:00",
   "dates": [
+    {
+      "date": "2026-12-15",
+      "total": 2349,
+      "counts": {
+        "core": 332,
+        "obesity": 657,
+        "npr": 318,
+        "platform": 467,
+        "reg": 347,
+        "mkt": 228
+      }
+    },
     {
       "date": "2026-12-14",
       "total": 2692,
@@ -2447,12 +2459,12 @@
     }
   ],
   "papers": {
-    "total": 6827,
+    "total": 6837,
     "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 1993,
+    "total": 2000,
     "year_min": 2024,
     "year_max": 2026
   },
@@ -2461,15 +2473,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9417,
+  "news_recent_total": 9325,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2107,
-      "papers": 670,
-      "trials": 202,
-      "total": 2979,
+      "news": 2086,
+      "papers": 673,
+      "trials": 205,
+      "total": 2964,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2496,11 +2508,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2267,
-      "papers": 453,
+      "news": 2230,
+      "papers": 454,
       "trials": 141,
-      "total": 2861,
-      "recent": "2026-12-14T18:37:00+09:00",
+      "total": 2825,
+      "recent": "2026-12-15T02:33:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2528,11 +2540,11 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 30,
-      "papers": 179,
+      "news": 31,
+      "papers": 180,
       "trials": 42,
-      "total": 251,
-      "recent": "2026-12-12T01:35:09+09:00",
+      "total": 253,
+      "recent": "2026-12-14T03:30:00+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
       "stage": "IND Preparation",
@@ -2595,47 +2607,47 @@
       "papers": 0,
       "trials": 0,
       "total": 368,
-      "recent": "2026-12-14T17:36:00+09:00",
+      "recent": "2026-12-15T00:08:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 325,
+      "news": 324,
       "papers": 0,
       "trials": 0,
-      "total": 325,
-      "recent": "2026-12-14T17:36:00+09:00",
+      "total": 324,
+      "recent": "2026-12-15T00:24:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 136,
+      "news": 134,
       "papers": 0,
       "trials": 0,
-      "total": 136,
+      "total": 134,
       "recent": "2026-12-14T16:26:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 597,
+      "news": 599,
       "papers": 1,
       "trials": 0,
-      "total": 598,
-      "recent": "2026-12-14T18:37:00+09:00",
+      "total": 600,
+      "recent": "2026-12-14T23:07:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 407,
+      "news": 411,
       "papers": 2,
       "trials": 0,
-      "total": 409,
-      "recent": "2026-12-14T18:37:00+09:00",
+      "total": 413,
+      "recent": "2026-12-15T02:13:25+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2651,34 +2663,27 @@
   ],
   "kpi": {
     "news": {
-      "today": 316,
-      "yesterday": 107
+      "today": 20,
+      "yesterday": 355
     },
     "paper": {
-      "today": 1,
-      "yesterday": 3
+      "today": 0,
+      "yesterday": 4
     },
     "trial": {
       "today": 0,
-      "yesterday": 0
+      "yesterday": 8
     },
     "regulatory": {
-      "today": 2,
-      "yesterday": 0
+      "today": 0,
+      "yesterday": 2
     }
   },
   "trend": [
     {
-      "date": "2026-11-15",
-      "news": 149,
-      "paper": 13,
-      "trial": 0,
-      "regulatory": 0
-    },
-    {
       "date": "2026-11-16",
       "news": 428,
-      "paper": 33,
+      "paper": 34,
       "trial": 6,
       "regulatory": 0
     },
@@ -2776,7 +2781,7 @@
     {
       "date": "2026-11-30",
       "news": 321,
-      "paper": 21,
+      "paper": 22,
       "trial": 8,
       "regulatory": 8
     },
@@ -2845,38 +2850,45 @@
     },
     {
       "date": "2026-12-10",
-      "news": 362,
+      "news": 363,
       "paper": 20,
       "trial": 10,
       "regulatory": 19
     },
     {
       "date": "2026-12-11",
-      "news": 296,
-      "paper": 13,
+      "news": 297,
+      "paper": 14,
       "trial": 10,
       "regulatory": 9
     },
     {
       "date": "2026-12-12",
-      "news": 122,
-      "paper": 6,
+      "news": 123,
+      "paper": 7,
       "trial": 0,
       "regulatory": 4
     },
     {
       "date": "2026-12-13",
-      "news": 107,
-      "paper": 3,
+      "news": 108,
+      "paper": 5,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-14",
-      "news": 316,
-      "paper": 1,
-      "trial": 0,
+      "news": 355,
+      "paper": 4,
+      "trial": 8,
       "regulatory": 2
+    },
+    {
+      "date": "2026-12-15",
+      "news": 20,
+      "paper": 0,
+      "trial": 0,
+      "regulatory": 0
     }
   ],
   "alerts": [
