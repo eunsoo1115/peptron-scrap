@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-14T02:34:06.708372+09:00",
+  "updated_at": "2026-12-14T09:47:28.889642+09:00",
   "dates": [
     {
       "date": "2026-12-14",
-      "total": 826,
+      "total": 2389,
       "counts": {
-        "core": 175,
-        "obesity": 158,
-        "npr": 144,
-        "platform": 124,
-        "reg": 145,
-        "mkt": 80
+        "core": 332,
+        "obesity": 640,
+        "npr": 322,
+        "platform": 467,
+        "reg": 357,
+        "mkt": 271
       }
     },
     {
@@ -2461,15 +2461,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9090,
+  "news_recent_total": 9186,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 2005,
+      "news": 2030,
       "papers": 670,
       "trials": 202,
-      "total": 2877,
+      "total": 2902,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2496,11 +2496,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2210,
+      "news": 2230,
       "papers": 452,
       "trials": 141,
-      "total": 2803,
-      "recent": "2026-12-13T23:57:00+09:00",
+      "total": 2823,
+      "recent": "2026-12-14T09:16:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2558,11 +2558,11 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 13,
+      "news": 15,
       "papers": 49,
       "trials": 6,
-      "total": 68,
-      "recent": "2026-12-11T20:02:00+09:00",
+      "total": 70,
+      "recent": "2026-12-14T08:56:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
       "stage": "Clinical",
@@ -2591,11 +2591,11 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 343,
+      "news": 345,
       "papers": 0,
       "trials": 0,
-      "total": 343,
-      "recent": "2026-12-13T06:10:00+09:00",
+      "total": 345,
+      "recent": "2026-12-14T09:30:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
@@ -2621,21 +2621,21 @@
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 576,
+      "news": 585,
       "papers": 1,
       "trials": 0,
-      "total": 577,
-      "recent": "2026-12-13T23:57:00+09:00",
+      "total": 586,
+      "recent": "2026-12-14T09:32:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 393,
+      "news": 398,
       "papers": 2,
       "trials": 0,
-      "total": 395,
-      "recent": "2026-12-13T18:01:00+09:00",
+      "total": 400,
+      "recent": "2026-12-14T09:32:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2651,8 +2651,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 6,
-      "yesterday": 98
+      "today": 92,
+      "yesterday": 105
     },
     "paper": {
       "today": 0,
@@ -2838,7 +2838,7 @@
     },
     {
       "date": "2026-12-09",
-      "news": 341,
+      "news": 342,
       "paper": 17,
       "trial": 12,
       "regulatory": 14
@@ -2852,28 +2852,28 @@
     },
     {
       "date": "2026-12-11",
-      "news": 294,
+      "news": 295,
       "paper": 13,
       "trial": 10,
       "regulatory": 9
     },
     {
       "date": "2026-12-12",
-      "news": 121,
+      "news": 122,
       "paper": 6,
       "trial": 0,
       "regulatory": 4
     },
     {
       "date": "2026-12-13",
-      "news": 98,
+      "news": 105,
       "paper": 1,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-14",
-      "news": 6,
+      "news": 92,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
@@ -3196,12 +3196,12 @@
       },
       {
         "level": "Medium",
-        "title": "[특징주] 듀켐바이오, 파킨슨병 진단제 대만 허가 준비·키순라 수혜 전...",
+        "title": "에스바이오메딕스, JPM 2027서 파킨슨병 치료제 'TED-A9' 상업화 협력 논...",
         "layer": "news",
-        "url": "https://www.widedaily.com/news/articleView.html?idxno=306095",
-        "date": "2026.12.10",
-        "published": "2026-12-10T13:24:00+09:00",
-        "publisher": "widedaily.com"
+        "url": "https://www.mt.co.kr/stock/2026/12/14/2026121408532825990",
+        "date": "2026.12.14",
+        "published": "2026-12-14T08:56:00+09:00",
+        "publisher": "머니투데이"
       }
     ]
   }
