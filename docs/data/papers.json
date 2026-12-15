@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T15:29:02.572686+09:00",
-  "total": 6852,
+  "updated_at": "2026-12-16T00:51:19.809827+09:00",
+  "total": 6859,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -663,6 +663,38 @@
       "date": "2026.12.14",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Mind the gap: sleep clinicians' barriers and needs in integrating obesity management into sleep care",
+      "summary": "Tu X et al. · Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187853/",
+      "publisher": "Journal of clinical sleep medicine : JCSM : o",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-14T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.14",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Ibrutinib-Loaded Nanocochleates for Nose-to-Brain Delivery in Primary Central Nervous System diffuse B-cell Lymphoma: Formulation Optimization, In Vitro, Ex Vivo, and Histopathological Evaluation",
+      "summary": "Patil VS et al. · Pharmaceutical research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187878/",
+      "publisher": "Pharmaceutical research",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-14T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.14",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
@@ -1445,6 +1477,22 @@
       "summary": "Duensing AM et al. · The Journal of clinical investigation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43185657/",
       "publisher": "The Journal of clinical investigation",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-10T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.10",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[GLP-1 receptor agonists and addiction: hype or promising combination?]",
+      "summary": "Sliedrecht W et al. · Nederlands tijdschrift voor geneeskunde",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189043/",
+      "publisher": "Nederlands tijdschrift voor geneeskunde",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -5192,6 +5240,22 @@
       "companies": []
     },
     {
+      "title": "Structure-Guided Design of Competitive Peptides Targeting the GLP1R-ABHD17A Interface to Preserve GLP1R Palmitoylation",
+      "summary": "Shen Y et al. · IUBMB life",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188410/",
+      "publisher": "IUBMB life",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Two-injection Start Strategy of Aripiprazole Once-monthly Injection: Current Evidence and Clinical Implications",
       "summary": "Kim H et al. · Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42947586/",
@@ -5544,6 +5608,40 @@
       "category": "obesity",
       "pipelines": [
         "PT403"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Knowledge gaps and attitudes toward Glucagon-like peptide-1 and dual GIP/GLP-1 receptor agonists in Saudi Arabia: a cross-sectional online survey",
+      "summary": "Sayed AA et al. · Frontiers in pharmacology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189358/",
+      "publisher": "Frontiers in pharmacology",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-30T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Weight-gain-related reporting for anti-obesity medications compared to tirzepatide in United States Food and Drug Administration Adverse Event Reporting System (FAERS)",
+      "summary": "Cho B et al. · Frontiers in pharmacology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189658/",
+      "publisher": "Frontiers in pharmacology",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-30T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
       ],
       "companies": []
     },
@@ -41902,6 +42000,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "A pharmacogenetic framework for disease-modifying clinical trials in Parkinson's disease",
+      "summary": "Gurney R et al. · NPJ Parkinson's disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187614/",
+      "publisher": "NPJ Parkinson's disease",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-09-03T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.09.03",
+      "year": 2026,
+      "category": "core",
+      "pipelines": [
+        "PT320"
+      ],
       "companies": []
     },
     {
