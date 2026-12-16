@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:12:24.325177+09:00",
-  "total": 6885,
+  "updated_at": "2026-12-17T04:26:01.500309+09:00",
+  "total": 6896,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -137,6 +137,22 @@
       "summary": "Silveira MDS et al. · Food research international (Ottawa, Ont.)",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143354/",
       "publisher": "Food research international (Ottawa, Ont.)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2027.01.01",
+      "year": 2027,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "A Subscription Model for Incretin Mimetics: Improving Access, Equity, and Affordability for Anti-Obesity Medications",
+      "summary": "Emanuel EJ et al. · NEJM catalyst innovations in care delivery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196644/",
+      "publisher": "NEJM catalyst innovations in care delivery",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -468,6 +484,56 @@
       "year": 2026,
       "category": "platform",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "GLP-1RA medications and alopecia: evaluating risk across populations with and without diabetes",
+      "summary": "He AQ et al. · Proceedings (Baylor University. Medical Center)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196671/",
+      "publisher": "Proceedings (Baylor University. Medical Cente",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "GLP-1 Receptor Agonists in Neurotology: Potential Therapeutic Implications and a Framework for Future Research",
+      "summary": "Lanners NN et al. · The Annals of otology, rhinology, and laryngology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196522/",
+      "publisher": "The Annals of otology, rhinology, and laryngo",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Characterization of the Peptide-Preservative Interaction: Effect of Excipients on the Phase Separation of Semaglutide by Small-Angle X-ray Scattering, Small-Angle Neutron Scattering, and Fractal Analysis",
+      "summary": "Thompson BR et al. · Molecular pharmaceutics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196511/",
+      "publisher": "Molecular pharmaceutics",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -1488,6 +1554,38 @@
       "pipelines": [
         "PT403"
       ],
+      "companies": []
+    },
+    {
+      "title": "Healthcare transition & role of pharmacist in obesity care delivery in Saudi Arabia: expert consensus",
+      "summary": "Alshennawi M et al. · Journal of pharmaceutical policy and practice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195990/",
+      "publisher": "Journal of pharmaceutical policy and practice",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-11T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.11",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Sol-Gel Silica Hybrid Microparticles for Sustained Protein Delivery: Lessons Learned from PLGA Microspheres",
+      "summary": "Phan TD et al. · Drug design, development and therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195818/",
+      "publisher": "Drug design, development and therapy",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-11T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.11",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -5640,6 +5738,24 @@
       "summary": "Witczak KW et al. · Postepy psychiatrii neurologii",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43194846/",
       "publisher": "Postepy psychiatrii neurologii",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "The Efficacy and Safety of Tirzepatide for Weight Management in Patients with Overweight or Obesity without Diabetes Mellitus: A Systematic Review and Meta-Analysis",
+      "summary": "Baali FH et al. · Saudi medical journal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195834/",
+      "publisher": "Saudi medical journal",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -11035,6 +11151,22 @@
       "companies": []
     },
     {
+      "title": "Cardiometabolic and Hepatic Outcomes of Incretin-Based Therapies in Patients With Type 2 Diabetes and Coexisting Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "summary": "Jalali AR et al. · Cureus",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195467/",
+      "publisher": "Cureus",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Nail changes with glucagon-like peptide-1 receptor agonists: association, confounding and residual uncertainty. A multinational case-control study",
       "summary": "Piraccini BM et al. · The British journal of dermatology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43031352/",
@@ -11807,6 +11939,22 @@
       "pipelines": [
         "PND3174"
       ],
+      "companies": []
+    },
+    {
+      "title": "Incretin Receptor Agonists and Exercise in Obesity, a Systematic Review with Exploratory Meta-analysis of Comparative and Combined Evidence",
+      "summary": "Brito LA et al. · ACS pharmacology & translational science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195629/",
+      "publisher": "ACS pharmacology & translational science",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-13T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.13",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -17070,6 +17218,22 @@
       "date": "2026.11.01",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "GLP-1 Receptor Agonist Use and Diagnosed Tendinopathy in Older Adults With Type 2 Diabetes",
+      "summary": "Horowitz ME et al. · Orthopedics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196864/",
+      "publisher": "Orthopedics",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.01",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
@@ -105117,6 +105281,22 @@
       "date": "2026.01.01",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Obesity and Weight Control Behaviors and Mechanisms on Cognitive Decline: A Narrative Review",
+      "summary": "Yuan Y et al. · Journal of obesity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196457/",
+      "publisher": "Journal of obesity",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.01.01",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
