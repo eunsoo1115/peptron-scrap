@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:41:47.572216+09:00",
-  "total": 6877,
+  "updated_at": "2026-12-16T23:12:24.325177+09:00",
+  "total": 6885,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -686,6 +686,91 @@
       "companies": []
     },
     {
+      "title": "Cardiovascular Outcomes of GLP-1 Receptor Agonists or Dual Agonists in Patients With Chronic Kidney Disease on Dialysis: A TriNetX Cohort Study",
+      "summary": "Prado BS et al. · Diabetes, obesity & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193820/",
+      "publisher": "Diabetes, obesity & metabolism",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Entero-pancreatic endocrine response to sleeve gastrectomy and biliopancreatic diversion with duodenal switch in severe obesity: comparison with normal-weight subjects",
+      "summary": "Javidi D et al. · International journal of obesity (2005)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193566/",
+      "publisher": "International journal of obesity (2005)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Osteoarthritis treatment: beyond symptom relief towards disease modification",
+      "summary": "Bliddal H · Arthritis research & therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194151/",
+      "publisher": "Arthritis research & therapy",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Unspecified Angina Coding in Five-Point MACE: Implications for the Semaglutide-Tirzepatide Comparison",
+      "summary": "Pan J et al. · Diabetes, obesity & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193816/",
+      "publisher": "Diabetes, obesity & metabolism",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Cost-Effectiveness Analysis of Semaglutide 2.4 mg in Treatment of People Living with Heart Failure with Preserved Ejection Fraction and Obesity in the United Kingdom: An Adaptation of the Core Obesity Model",
+      "summary": "Lamotte M et al. · PharmacoEconomics - open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193774/",
+      "publisher": "PharmacoEconomics - open",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-15T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.15",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
       "title": "An Injectable Hydrogel for Enhanced Efficacy and Reduced Toxicity via Sustained Local Delivery of Triptolide in Rheumatoid Arthritis",
       "summary": "Liang X et al. · ACS applied materials & interfaces",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43171744/",
@@ -934,6 +1019,22 @@
       "summary": "Raffa RB et al. · Cureus",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43189985/",
       "publisher": "Cureus",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-14T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.14",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Assessment of Spin in the Abstracts of Systematic Reviews and Meta-Analyses on Glucagon-Like Peptide-1 Receptor Agonists in Orthopedic Surgery: A Cross-Sectional Analysis",
+      "summary": "Bidad S et al. · HSS journal : the musculoskeletal journal of Hospital for Special Surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194970/",
+      "publisher": "HSS journal : the musculoskeletal journal of ",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -5532,6 +5633,24 @@
       "year": 2026,
       "category": "platform",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Tirzepatide and mental health outcomes: current evidence and emerging perspectives",
+      "summary": "Witczak KW et al. · Postepy psychiatrii neurologii",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194846/",
+      "publisher": "Postepy psychiatrii neurologii",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
       "companies": []
     },
     {
@@ -32528,6 +32647,22 @@
       "date": "2026.09.25",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Activating nucleus tractus solitarius neurons that project to the nucleus accumbens attenuates cocaine seeking via enhanced GLP-1 signaling in the ventral striatum of rats",
+      "summary": "Merkel R et al. · Translational psychiatry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193477/",
+      "publisher": "Translational psychiatry",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-09-25T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.09.25",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
