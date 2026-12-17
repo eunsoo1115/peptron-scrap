@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:36:24.968242+09:00",
-  "total": 6915,
+  "updated_at": "2026-12-18T00:45:55.821198+09:00",
+  "total": 6924,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -537,6 +537,22 @@
       "companies": []
     },
     {
+      "title": "Chronic Pain: The Rising Obesity-related Comorbidity",
+      "summary": "Bezerra A et al. · Current obesity reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199723/",
+      "publisher": "Current obesity reports",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-17T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.17",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Exploring the immunomodulatory effects of GLP-1 receptor agonists in atopic dermatitis: a clinical and mechanistic perspective",
       "summary": "Dresner J et al. · The British journal of dermatology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193451/",
@@ -777,6 +793,54 @@
       "date": "2026.12.16",
       "year": 2026,
       "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Gastrointestinal and hepatobiliary safety of glucagon-like peptide-1 receptor agonists in patients with type 2 diabetes after bariatric surgery",
+      "summary": "Sun K et al. · International journal of obesity (2005)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199457/",
+      "publisher": "International journal of obesity (2005)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "When Thinness Signals Status: Narcissism, Obesity Prevalence, and GLP-1 Search Interest",
+      "summary": "Gruda D et al. · Personality & social psychology bulletin",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200665/",
+      "publisher": "Personality & social psychology bulletin",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Obesity hypoventilation syndrome in the incretin era: when can positive airway pressure be de-escalated?",
+      "summary": "Niknam K et al. · Sleep & breathing = Schlaf & Atmung",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199696/",
+      "publisher": "Sleep & breathing = Schlaf & Atmung",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-16T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.16",
+      "year": 2026,
+      "category": "obesity",
       "pipelines": [],
       "companies": []
     },
@@ -6064,6 +6128,22 @@
       "companies": []
     },
     {
+      "title": "Diabetic Panvascular Disease: Pathological Mechanisms, Guideline-Directed Pharmacotherapy, and Emerging Drug Targets",
+      "summary": "Zhu P et al. · Journal of diabetes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200551/",
+      "publisher": "Journal of diabetes",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Two-injection Start Strategy of Aripiprazole Once-monthly Injection: Current Evidence and Clinical Implications",
       "summary": "Kim H et al. · Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42947586/",
@@ -7070,6 +7150,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Effectiveness and tolerability of switching to once-weekly semaglutide in GLP-1 receptor agonist-experienced adults with type 2 diabetes: a systematic review and meta-analysis",
+      "summary": "Zhang S et al. · Diabetology & metabolic syndrome",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200089/",
+      "publisher": "Diabetology & metabolic syndrome",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-27T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -32537,6 +32635,22 @@
       "companies": []
     },
     {
+      "title": "Metformin and GLP-1 receptor agonists for antipsychotic-induced metabolic disturbances: a systematic review and network meta-analysis",
+      "summary": "Chen YX et al. · BMC medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200024/",
+      "publisher": "BMC medicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-09-28T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.09.28",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Hypothalamic obesity in pediatric vs. adult craniopharyngioma: mechanisms, management, and cardiometabolic outcomes",
       "summary": "Gupta K et al. · Pituitary",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42801380/",
@@ -33139,6 +33253,22 @@
       "date": "2026.09.25",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Characteristics of certified community behavioral health clinics that offer long-acting injectable medications for opioid use disorders",
+      "summary": "Hutchison M et al. · BMC health services research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199995/",
+      "publisher": "BMC health services research",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-09-25T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.09.25",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
@@ -49461,6 +49591,22 @@
       "date": "2026.08.22",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "\"My heart is at peace because I know that I am protected:\" understanding the factors that facilitate adolescent girls and young women's uptake of long-acting injectable PrEP in Zambia",
+      "summary": "Stoebenau K et al. · AIDS research and therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200085/",
+      "publisher": "AIDS research and therapy",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-08-22T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.08.22",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
