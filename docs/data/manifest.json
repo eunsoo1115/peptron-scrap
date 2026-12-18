@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-18T10:06:34.341381+09:00",
+  "updated_at": "2026-12-18T18:26:41.556793+09:00",
   "dates": [
     {
       "date": "2026-12-18",
-      "total": 2566,
+      "total": 2790,
       "counts": {
-        "core": 343,
-        "obesity": 767,
-        "npr": 329,
-        "platform": 482,
-        "reg": 372,
-        "mkt": 273
+        "core": 384,
+        "obesity": 844,
+        "npr": 340,
+        "platform": 515,
+        "reg": 399,
+        "mkt": 308
       }
     },
     {
@@ -2495,7 +2495,7 @@
     }
   ],
   "papers": {
-    "total": 6947,
+    "total": 6962,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2505,19 +2505,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1354,
+    "total": 1356,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9478,
+  "news_recent_total": 9660,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1965,
-      "papers": 685,
+      "news": 1999,
+      "papers": 686,
       "trials": 208,
-      "total": 2858,
+      "total": 2893,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2544,11 +2544,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2218,
-      "papers": 464,
+      "news": 2237,
+      "papers": 466,
       "trials": 144,
-      "total": 2826,
-      "recent": "2026-12-18T10:00:00+09:00",
+      "total": 2847,
+      "recent": "2026-12-18T18:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2639,51 +2639,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 393,
+      "news": 430,
       "papers": 0,
       "trials": 0,
-      "total": 393,
-      "recent": "2026-12-18T09:58:00+09:00",
+      "total": 430,
+      "recent": "2026-12-18T17:40:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 386,
+      "news": 414,
       "papers": 0,
       "trials": 0,
-      "total": 386,
-      "recent": "2026-12-18T08:35:00+09:00",
+      "total": 414,
+      "recent": "2026-12-18T17:40:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 140,
+      "news": 147,
       "papers": 0,
       "trials": 0,
-      "total": 140,
-      "recent": "2026-12-18T08:44:00+09:00",
+      "total": 147,
+      "recent": "2026-12-18T16:44:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 582,
+      "news": 595,
       "papers": 1,
       "trials": 0,
-      "total": 583,
-      "recent": "2026-12-18T10:02:00+09:00",
+      "total": 596,
+      "recent": "2026-12-18T17:02:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 410,
+      "news": 432,
       "papers": 2,
       "trials": 0,
-      "total": 412,
-      "recent": "2026-12-18T10:02:00+09:00",
+      "total": 434,
+      "recent": "2026-12-18T18:00:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2699,19 +2699,19 @@
   ],
   "kpi": {
     "news": {
-      "today": 145,
-      "yesterday": 391
+      "today": 321,
+      "yesterday": 395
     },
     "paper": {
-      "today": 0,
-      "yesterday": 15
+      "today": 1,
+      "yesterday": 23
     },
     "trial": {
       "today": 0,
       "yesterday": 11
     },
     "regulatory": {
-      "today": 7,
+      "today": 9,
       "yesterday": 1
     }
   },
@@ -2760,7 +2760,7 @@
     },
     {
       "date": "2026-11-25",
-      "news": 376,
+      "news": 377,
       "paper": 20,
       "trial": 10,
       "regulatory": 7
@@ -2774,7 +2774,7 @@
     },
     {
       "date": "2026-11-27",
-      "news": 431,
+      "news": 432,
       "paper": 22,
       "trial": 7,
       "regulatory": 3
@@ -2803,7 +2803,7 @@
     {
       "date": "2026-12-01",
       "news": 356,
-      "paper": 76,
+      "paper": 77,
       "trial": 7,
       "regulatory": 4
     },
@@ -2894,7 +2894,7 @@
     {
       "date": "2026-12-14",
       "news": 367,
-      "paper": 18,
+      "paper": 19,
       "trial": 8,
       "regulatory": 2
     },
@@ -2908,23 +2908,23 @@
     {
       "date": "2026-12-16",
       "news": 322,
-      "paper": 19,
+      "paper": 21,
       "trial": 8,
       "regulatory": 10
     },
     {
       "date": "2026-12-17",
-      "news": 391,
-      "paper": 15,
+      "news": 395,
+      "paper": 23,
       "trial": 11,
       "regulatory": 1
     },
     {
       "date": "2026-12-18",
-      "news": 145,
-      "paper": 0,
+      "news": 321,
+      "paper": 1,
       "trial": 0,
-      "regulatory": 7
+      "regulatory": 9
     }
   ],
   "alerts": [
@@ -2961,6 +2961,22 @@
       "published": "2026-11-18T13:22:00+09:00",
       "date": "2026.11.18",
       "publisher": "greened.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "노보, 위고비 이을 차세대 비만약 美 허가…GLP-1·아밀린 결합",
+      "layer": "news",
+      "url": "https://biz.chosun.com/science-chosun/bio/2026/12/18/PXE3MAICUZHYXHA6NM3I2IJ5JI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "companies": [
+        "novo"
+      ],
+      "pipelines": [
+        "PT403"
+      ],
+      "published": "2026-12-18T14:02:00+09:00",
+      "date": "2026.12.18",
+      "publisher": "biz.chosun.com"
     },
     {
       "level": "High",
@@ -3047,21 +3063,6 @@
       "published": "2026-12-09T10:10:00+09:00",
       "date": "2026.12.09",
       "publisher": "metroseoul.co.kr"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
-      "layer": "news",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
-      "companies": [],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-12-09T00:18:58+09:00",
-      "date": "2026.12.09",
-      "publisher": "TradingView"
     }
   ],
   "highlights": {
@@ -3086,6 +3087,15 @@
       },
       {
         "level": "High",
+        "title": "노보, 위고비 이을 차세대 비만약 美 허가…GLP-1·아밀린 결합",
+        "layer": "news",
+        "url": "https://biz.chosun.com/science-chosun/bio/2026/12/18/PXE3MAICUZHYXHA6NM3I2IJ5JI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "date": "2026.12.18",
+        "published": "2026-12-18T14:02:00+09:00",
+        "publisher": "biz.chosun.com"
+      },
+      {
+        "level": "High",
         "title": "노보 노디스크, 비만약 글렘웨이 美 허가∙∙∙티르제파타이드 비교선...",
         "layer": "news",
         "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37068",
@@ -3101,15 +3111,6 @@
         "date": "2026.12.14",
         "published": "2026-12-14T11:52:00+09:00",
         "publisher": "platum.kr"
-      },
-      {
-        "level": "High",
-        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
-        "layer": "news",
-        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
-        "date": "2026.12.13",
-        "published": "2026-12-13T10:14:00+09:00",
-        "publisher": "k-health.com"
       }
     ],
     "PT404": [
