@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-18T18:26:41.556793+09:00",
+  "updated_at": "2026-12-19T00:44:51.403744+09:00",
   "dates": [
+    {
+      "date": "2026-12-19",
+      "total": 2239,
+      "counts": {
+        "core": 339,
+        "obesity": 598,
+        "npr": 302,
+        "platform": 436,
+        "reg": 335,
+        "mkt": 229
+      }
+    },
     {
       "date": "2026-12-18",
       "total": 2790,
@@ -2495,12 +2507,12 @@
     }
   ],
   "papers": {
-    "total": 6962,
+    "total": 6979,
     "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 2031,
+    "total": 2038,
     "year_min": 2024,
     "year_max": 2026
   },
@@ -2509,15 +2521,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9660,
+  "news_recent_total": 9336,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1999,
+      "news": 1931,
       "papers": 686,
-      "trials": 208,
-      "total": 2893,
+      "trials": 209,
+      "total": 2826,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2544,11 +2556,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2237,
-      "papers": 466,
+      "news": 2156,
+      "papers": 467,
       "trials": 144,
-      "total": 2847,
-      "recent": "2026-12-18T18:00:00+09:00",
+      "total": 2767,
+      "recent": "2026-12-19T00:08:45+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2639,51 +2651,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 430,
+      "news": 429,
       "papers": 0,
       "trials": 0,
-      "total": 430,
-      "recent": "2026-12-18T17:40:00+09:00",
+      "total": 429,
+      "recent": "2026-12-18T22:42:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 414,
+      "news": 405,
       "papers": 0,
       "trials": 0,
-      "total": 414,
-      "recent": "2026-12-18T17:40:00+09:00",
+      "total": 405,
+      "recent": "2026-12-18T18:05:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 147,
+      "news": 140,
       "papers": 0,
       "trials": 0,
-      "total": 147,
+      "total": 140,
       "recent": "2026-12-18T16:44:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 595,
+      "news": 591,
       "papers": 1,
       "trials": 0,
-      "total": 596,
-      "recent": "2026-12-18T17:02:00+09:00",
+      "total": 592,
+      "recent": "2026-12-19T00:39:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 432,
+      "news": 434,
       "papers": 2,
       "trials": 0,
-      "total": 434,
-      "recent": "2026-12-18T18:00:00+09:00",
+      "total": 436,
+      "recent": "2026-12-19T00:39:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2699,30 +2711,23 @@
   ],
   "kpi": {
     "news": {
-      "today": 321,
-      "yesterday": 395
+      "today": 6,
+      "yesterday": 370
     },
     "paper": {
-      "today": 1,
-      "yesterday": 23
+      "today": 0,
+      "yesterday": 1
     },
     "trial": {
       "today": 0,
-      "yesterday": 11
+      "yesterday": 8
     },
     "regulatory": {
-      "today": 9,
-      "yesterday": 1
+      "today": 0,
+      "yesterday": 9
     }
   },
   "trend": [
-    {
-      "date": "2026-11-19",
-      "news": 514,
-      "paper": 27,
-      "trial": 12,
-      "regulatory": 6
-    },
     {
       "date": "2026-11-20",
       "news": 282,
@@ -2768,7 +2773,7 @@
     {
       "date": "2026-11-26",
       "news": 403,
-      "paper": 21,
+      "paper": 22,
       "trial": 0,
       "regulatory": 5
     },
@@ -2803,21 +2808,21 @@
     {
       "date": "2026-12-01",
       "news": 356,
-      "paper": 77,
+      "paper": 78,
       "trial": 7,
       "regulatory": 4
     },
     {
       "date": "2026-12-02",
       "news": 382,
-      "paper": 31,
+      "paper": 32,
       "trial": 7,
       "regulatory": 6
     },
     {
       "date": "2026-12-03",
       "news": 427,
-      "paper": 31,
+      "paper": 34,
       "trial": 11,
       "regulatory": 3
     },
@@ -2851,7 +2856,7 @@
     },
     {
       "date": "2026-12-08",
-      "news": 444,
+      "news": 445,
       "paper": 20,
       "trial": 8,
       "regulatory": 5
@@ -2887,7 +2892,7 @@
     {
       "date": "2026-12-13",
       "news": 110,
-      "paper": 5,
+      "paper": 6,
       "trial": 0,
       "regulatory": 0
     },
@@ -2908,23 +2913,30 @@
     {
       "date": "2026-12-16",
       "news": 322,
-      "paper": 21,
+      "paper": 25,
       "trial": 8,
       "regulatory": 10
     },
     {
       "date": "2026-12-17",
-      "news": 395,
-      "paper": 23,
+      "news": 396,
+      "paper": 24,
       "trial": 11,
       "regulatory": 1
     },
     {
       "date": "2026-12-18",
-      "news": 321,
+      "news": 370,
       "paper": 1,
-      "trial": 0,
+      "trial": 8,
       "regulatory": 9
+    },
+    {
+      "date": "2026-12-19",
+      "news": 6,
+      "paper": 0,
+      "trial": 0,
+      "regulatory": 0
     }
   ],
   "alerts": [
@@ -2944,23 +2956,6 @@
       "published": "2026-11-25T11:14:00+09:00",
       "date": "2026.11.25",
       "publisher": "biz.sbs.co.kr"
-    },
-    {
-      "level": "High",
-      "score": 13,
-      "title": "인벤티지랩, 제조 플랫폼 '패러다임X' 첫선···마이크로스피어 양산 한...",
-      "layer": "news",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=354925",
-      "companies": [
-        "inventage"
-      ],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-11-18T13:22:00+09:00",
-      "date": "2026.11.18",
-      "publisher": "greened.kr"
     },
     {
       "level": "High",
@@ -3063,6 +3058,21 @@
       "published": "2026-12-09T10:10:00+09:00",
       "date": "2026.12.09",
       "publisher": "metroseoul.co.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
+      "layer": "news",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
+      "companies": [],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-12-09T00:18:58+09:00",
+      "date": "2026.12.09",
+      "publisher": "TradingView"
     }
   ],
   "highlights": {
@@ -3075,15 +3085,6 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
-      },
-      {
-        "level": "High",
-        "title": "인벤티지랩, 제조 플랫폼 '패러다임X' 첫선···마이크로스피어 양산 한...",
-        "layer": "news",
-        "url": "https://www.greened.kr/news/articleView.html?idxno=354925",
-        "date": "2026.11.18",
-        "published": "2026-11-18T13:22:00+09:00",
-        "publisher": "greened.kr"
       },
       {
         "level": "High",
@@ -3111,6 +3112,15 @@
         "date": "2026.12.14",
         "published": "2026-12-14T11:52:00+09:00",
         "publisher": "platum.kr"
+      },
+      {
+        "level": "High",
+        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
+        "layer": "news",
+        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
+        "date": "2026.12.13",
+        "published": "2026-12-13T10:14:00+09:00",
+        "publisher": "k-health.com"
       }
     ],
     "PT404": [
@@ -3122,15 +3132,6 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
-      },
-      {
-        "level": "High",
-        "title": "인벤티지랩, 제조 플랫폼 '패러다임X' 첫선···마이크로스피어 양산 한...",
-        "layer": "news",
-        "url": "https://www.greened.kr/news/articleView.html?idxno=354925",
-        "date": "2026.11.18",
-        "published": "2026-11-18T13:22:00+09:00",
-        "publisher": "greened.kr"
       },
       {
         "level": "High",
@@ -3158,6 +3159,15 @@
         "date": "2026.12.10",
         "published": "2026-12-10T09:39:00+09:00",
         "publisher": "news1.kr"
+      },
+      {
+        "level": "High",
+        "title": "마운자로 능가한 신약…최대 평균 35㎏ 감량",
+        "layer": "news",
+        "url": "https://www.metroseoul.co.kr/article/20261209500203",
+        "date": "2026.12.09",
+        "published": "2026-12-09T10:10:00+09:00",
+        "publisher": "metroseoul.co.kr"
       }
     ],
     "PND3174": [
