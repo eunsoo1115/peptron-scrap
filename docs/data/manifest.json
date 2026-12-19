@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-19T18:05:15.717145+09:00",
+  "updated_at": "2026-12-19T23:59:32.352007+09:00",
   "dates": [
     {
       "date": "2026-12-19",
-      "total": 2474,
+      "total": 2555,
       "counts": {
-        "core": 353,
-        "obesity": 702,
-        "npr": 322,
-        "platform": 470,
-        "reg": 355,
-        "mkt": 272
+        "core": 356,
+        "obesity": 731,
+        "npr": 324,
+        "platform": 494,
+        "reg": 370,
+        "mkt": 280
       }
     },
     {
@@ -2507,7 +2507,7 @@
     }
   ],
   "papers": {
-    "total": 6994,
+    "total": 6999,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2521,15 +2521,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9454,
+  "news_recent_total": 9481,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1946,
+      "news": 1956,
       "papers": 687,
       "trials": 209,
-      "total": 2842,
+      "total": 2852,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2556,11 +2556,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2167,
+      "news": 2175,
       "papers": 467,
       "trials": 144,
-      "total": 2778,
-      "recent": "2026-12-19T17:06:00+09:00",
+      "total": 2786,
+      "recent": "2026-12-19T23:15:27+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2661,10 +2661,10 @@
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 411,
+      "news": 412,
       "papers": 0,
       "trials": 0,
-      "total": 411,
+      "total": 412,
       "recent": "2026-12-19T13:46:00+09:00",
       "logo": "logos/g2gbio.png"
     },
@@ -2681,11 +2681,11 @@
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 598,
+      "news": 599,
       "papers": 1,
       "trials": 0,
-      "total": 599,
-      "recent": "2026-12-19T09:31:35+09:00",
+      "total": 600,
+      "recent": "2026-12-19T21:22:30+09:00",
       "logo": "logos/lilly.png"
     },
     {
@@ -2711,12 +2711,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 114,
+      "today": 132,
       "yesterday": 377
     },
     "paper": {
       "today": 1,
-      "yesterday": 10
+      "yesterday": 11
     },
     "trial": {
       "today": 0,
@@ -2730,7 +2730,7 @@
   "trend": [
     {
       "date": "2026-11-20",
-      "news": 282,
+      "news": 283,
       "paper": 30,
       "trial": 5,
       "regulatory": 3
@@ -2758,7 +2758,7 @@
     },
     {
       "date": "2026-11-24",
-      "news": 349,
+      "news": 350,
       "paper": 27,
       "trial": 13,
       "regulatory": 14
@@ -2793,7 +2793,7 @@
     },
     {
       "date": "2026-11-29",
-      "news": 161,
+      "news": 162,
       "paper": 3,
       "trial": 0,
       "regulatory": 0
@@ -2808,7 +2808,7 @@
     {
       "date": "2026-12-01",
       "news": 357,
-      "paper": 79,
+      "paper": 82,
       "trial": 7,
       "regulatory": 4
     },
@@ -2863,7 +2863,7 @@
     },
     {
       "date": "2026-12-09",
-      "news": 343,
+      "news": 346,
       "paper": 17,
       "trial": 12,
       "regulatory": 14
@@ -2905,14 +2905,14 @@
     },
     {
       "date": "2026-12-15",
-      "news": 339,
+      "news": 340,
       "paper": 20,
       "trial": 16,
       "regulatory": 2
     },
     {
       "date": "2026-12-16",
-      "news": 323,
+      "news": 324,
       "paper": 25,
       "trial": 8,
       "regulatory": 10
@@ -2927,13 +2927,13 @@
     {
       "date": "2026-12-18",
       "news": 377,
-      "paper": 10,
+      "paper": 11,
       "trial": 8,
       "regulatory": 9
     },
     {
       "date": "2026-12-19",
-      "news": 114,
+      "news": 132,
       "paper": 1,
       "trial": 0,
       "regulatory": 2
