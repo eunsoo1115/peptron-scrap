@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-19T09:59:35.639374+09:00",
+  "updated_at": "2026-12-19T18:05:15.717145+09:00",
   "dates": [
     {
       "date": "2026-12-19",
-      "total": 2391,
+      "total": 2474,
       "counts": {
-        "core": 346,
-        "obesity": 666,
-        "npr": 317,
-        "platform": 458,
-        "reg": 348,
-        "mkt": 256
+        "core": 353,
+        "obesity": 702,
+        "npr": 322,
+        "platform": 470,
+        "reg": 355,
+        "mkt": 272
       }
     },
     {
@@ -2507,7 +2507,7 @@
     }
   ],
   "papers": {
-    "total": 6988,
+    "total": 6994,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2521,15 +2521,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9408,
+  "news_recent_total": 9454,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1938,
+      "news": 1946,
       "papers": 687,
       "trials": 209,
-      "total": 2834,
+      "total": 2842,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2556,11 +2556,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2160,
+      "news": 2167,
       "papers": 467,
       "trials": 144,
-      "total": 2771,
-      "recent": "2026-12-19T09:31:35+09:00",
+      "total": 2778,
+      "recent": "2026-12-19T17:06:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2651,21 +2651,21 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 429,
+      "news": 435,
       "papers": 0,
       "trials": 0,
-      "total": 429,
-      "recent": "2026-12-18T22:42:00+09:00",
+      "total": 435,
+      "recent": "2026-12-19T13:46:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 408,
+      "news": 411,
       "papers": 0,
       "trials": 0,
-      "total": 408,
-      "recent": "2026-12-19T09:40:00+09:00",
+      "total": 411,
+      "recent": "2026-12-19T13:46:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
@@ -2691,11 +2691,11 @@
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 446,
+      "news": 449,
       "papers": 2,
       "trials": 0,
-      "total": 448,
-      "recent": "2026-12-19T09:51:55+09:00",
+      "total": 451,
+      "recent": "2026-12-19T11:42:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2711,12 +2711,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 73,
-      "yesterday": 375
+      "today": 114,
+      "yesterday": 377
     },
     "paper": {
-      "today": 0,
-      "yesterday": 8
+      "today": 1,
+      "yesterday": 10
     },
     "trial": {
       "today": 0,
@@ -2807,8 +2807,8 @@
     },
     {
       "date": "2026-12-01",
-      "news": 356,
-      "paper": 78,
+      "news": 357,
+      "paper": 79,
       "trial": 7,
       "regulatory": 4
     },
@@ -2857,7 +2857,7 @@
     {
       "date": "2026-12-08",
       "news": 445,
-      "paper": 20,
+      "paper": 21,
       "trial": 8,
       "regulatory": 5
     },
@@ -2892,7 +2892,7 @@
     {
       "date": "2026-12-13",
       "news": 110,
-      "paper": 6,
+      "paper": 7,
       "trial": 0,
       "regulatory": 0
     },
@@ -2912,29 +2912,29 @@
     },
     {
       "date": "2026-12-16",
-      "news": 322,
+      "news": 323,
       "paper": 25,
       "trial": 8,
       "regulatory": 10
     },
     {
       "date": "2026-12-17",
-      "news": 396,
+      "news": 397,
       "paper": 25,
       "trial": 11,
       "regulatory": 1
     },
     {
       "date": "2026-12-18",
-      "news": 375,
-      "paper": 8,
+      "news": 377,
+      "paper": 10,
       "trial": 8,
       "regulatory": 9
     },
     {
       "date": "2026-12-19",
-      "news": 73,
-      "paper": 0,
+      "news": 114,
+      "paper": 1,
       "trial": 0,
       "regulatory": 2
     }
