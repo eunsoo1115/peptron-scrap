@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-21T09:51:05.455508+09:00",
+  "updated_at": "2026-12-21T19:35:03.712411+09:00",
   "dates": [
     {
       "date": "2026-12-21",
-      "total": 2430,
+      "total": 2745,
       "counts": {
-        "core": 344,
-        "obesity": 665,
-        "npr": 322,
-        "platform": 471,
-        "reg": 354,
-        "mkt": 274
+        "core": 353,
+        "obesity": 765,
+        "npr": 352,
+        "platform": 528,
+        "reg": 414,
+        "mkt": 333
       }
     },
     {
@@ -2531,7 +2531,7 @@
     }
   ],
   "papers": {
-    "total": 7024,
+    "total": 7025,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2545,15 +2545,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 8918,
+  "news_recent_total": 9200,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1746,
-      "papers": 689,
+      "news": 1782,
+      "papers": 690,
       "trials": 209,
-      "total": 2644,
+      "total": 2681,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2580,11 +2580,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2071,
+      "news": 2117,
       "papers": 468,
       "trials": 144,
-      "total": 2683,
-      "recent": "2026-12-21T09:40:00+09:00",
+      "total": 2729,
+      "recent": "2026-12-21T19:17:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2675,51 +2675,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 370,
+      "news": 377,
       "papers": 0,
       "trials": 0,
-      "total": 370,
-      "recent": "2026-12-21T09:30:00+09:00",
+      "total": 377,
+      "recent": "2026-12-21T16:40:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 404,
+      "news": 433,
       "papers": 0,
       "trials": 0,
-      "total": 404,
-      "recent": "2026-12-21T08:26:00+09:00",
+      "total": 433,
+      "recent": "2026-12-21T17:54:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 152,
+      "news": 161,
       "papers": 0,
       "trials": 0,
-      "total": 152,
-      "recent": "2026-12-21T09:32:00+09:00",
+      "total": 161,
+      "recent": "2026-12-21T13:28:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 594,
+      "news": 623,
       "papers": 1,
       "trials": 0,
-      "total": 595,
-      "recent": "2026-12-21T08:59:00+09:00",
+      "total": 624,
+      "recent": "2026-12-21T18:04:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 444,
+      "news": 462,
       "papers": 2,
       "trials": 0,
-      "total": 446,
-      "recent": "2026-12-21T08:10:00+09:00",
+      "total": 464,
+      "recent": "2026-12-21T18:21:46+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2735,12 +2735,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 94,
-      "yesterday": 132
+      "today": 366,
+      "yesterday": 137
     },
     "paper": {
       "today": 0,
-      "yesterday": 2
+      "yesterday": 3
     },
     "trial": {
       "today": 0,
@@ -2936,28 +2936,28 @@
     },
     {
       "date": "2026-12-18",
-      "news": 380,
+      "news": 382,
       "paper": 11,
       "trial": 8,
       "regulatory": 9
     },
     {
       "date": "2026-12-19",
-      "news": 134,
+      "news": 137,
       "paper": 8,
       "trial": 0,
       "regulatory": 2
     },
     {
       "date": "2026-12-20",
-      "news": 132,
-      "paper": 2,
+      "news": 137,
+      "paper": 3,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-21",
-      "news": 94,
+      "news": 366,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
