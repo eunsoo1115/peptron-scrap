@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-22T03:51:40.484126+09:00",
+  "updated_at": "2026-12-22T12:08:39.123306+09:00",
   "dates": [
     {
       "date": "2026-12-22",
-      "total": 2282,
+      "total": 2554,
       "counts": {
-        "core": 332,
-        "obesity": 605,
-        "npr": 311,
-        "platform": 464,
-        "reg": 332,
-        "mkt": 238
+        "core": 343,
+        "obesity": 730,
+        "npr": 328,
+        "platform": 507,
+        "reg": 359,
+        "mkt": 287
       }
     },
     {
@@ -2543,29 +2543,29 @@
     }
   ],
   "papers": {
-    "total": 7055,
+    "total": 7057,
     "year_min": 2024,
     "year_max": 2027
   },
   "trials": {
-    "total": 2038,
+    "total": 2045,
     "year_min": 2024,
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1368,
+    "total": 1370,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9191,
+  "news_recent_total": 9404,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1778,
+      "news": 1824,
       "papers": 696,
       "trials": 209,
-      "total": 2683,
+      "total": 2729,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2592,11 +2592,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2112,
+      "news": 2144,
       "papers": 473,
-      "trials": 144,
-      "total": 2729,
-      "recent": "2026-12-22T01:39:00+09:00",
+      "trials": 145,
+      "total": 2762,
+      "recent": "2026-12-22T11:48:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2656,9 +2656,9 @@
       "label": "PT320",
       "news": 14,
       "papers": 50,
-      "trials": 6,
-      "total": 70,
-      "recent": "2026-12-16T07:32:00+09:00",
+      "trials": 7,
+      "total": 71,
+      "recent": "2026-12-21T00:00:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
       "stage": "Clinical",
@@ -2687,51 +2687,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 373,
+      "news": 379,
       "papers": 0,
       "trials": 0,
-      "total": 373,
-      "recent": "2026-12-21T16:40:00+09:00",
+      "total": 379,
+      "recent": "2026-12-22T10:02:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 437,
+      "news": 450,
       "papers": 0,
       "trials": 0,
-      "total": 437,
-      "recent": "2026-12-21T21:54:00+09:00",
+      "total": 450,
+      "recent": "2026-12-22T11:45:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 160,
+      "news": 162,
       "papers": 0,
       "trials": 0,
-      "total": 160,
+      "total": 162,
       "recent": "2026-12-21T13:28:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 629,
+      "news": 645,
       "papers": 1,
       "trials": 0,
-      "total": 630,
-      "recent": "2026-12-22T01:40:48+09:00",
+      "total": 646,
+      "recent": "2026-12-22T11:04:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 471,
+      "news": 475,
       "papers": 2,
       "trials": 0,
-      "total": 473,
-      "recent": "2026-12-22T01:47:00+09:00",
+      "total": 477,
+      "recent": "2026-12-22T08:10:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2747,8 +2747,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 29,
-      "yesterday": 420
+      "today": 230,
+      "yesterday": 430
     },
     "paper": {
       "today": 0,
@@ -2756,10 +2756,10 @@
     },
     "trial": {
       "today": 0,
-      "yesterday": 0
+      "yesterday": 9
     },
     "regulatory": {
-      "today": 10,
+      "today": 12,
       "yesterday": 0
     }
   },
@@ -2823,7 +2823,7 @@
     {
       "date": "2026-12-01",
       "news": 357,
-      "paper": 84,
+      "paper": 85,
       "trial": 7,
       "regulatory": 4
     },
@@ -2934,7 +2934,7 @@
     },
     {
       "date": "2026-12-17",
-      "news": 398,
+      "news": 399,
       "paper": 26,
       "trial": 11,
       "regulatory": 1
@@ -2942,7 +2942,7 @@
     {
       "date": "2026-12-18",
       "news": 382,
-      "paper": 22,
+      "paper": 23,
       "trial": 8,
       "regulatory": 9
     },
@@ -2955,24 +2955,24 @@
     },
     {
       "date": "2026-12-20",
-      "news": 138,
+      "news": 139,
       "paper": 4,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-21",
-      "news": 420,
+      "news": 430,
       "paper": 3,
-      "trial": 0,
+      "trial": 9,
       "regulatory": 0
     },
     {
       "date": "2026-12-22",
-      "news": 29,
+      "news": 230,
       "paper": 0,
       "trial": 0,
-      "regulatory": 10
+      "regulatory": 12
     }
   ],
   "alerts": [
@@ -2992,6 +2992,24 @@
       "published": "2026-11-25T11:14:00+09:00",
       "date": "2026.11.25",
       "publisher": "biz.sbs.co.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "JW중외제약, '2주에 한 번' 당뇨 주사제 개발 가속…국내 3상 승인",
+      "layer": "news",
+      "url": "https://www.ajunews.com/view/20261221164638995",
+      "companies": [
+        "lilly",
+        "novo"
+      ],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-12-21T16:56:00+09:00",
+      "date": "2026.12.21",
+      "publisher": "ajunews.com"
     },
     {
       "level": "High",
@@ -3094,21 +3112,6 @@
       "published": "2026-12-09T10:10:00+09:00",
       "date": "2026.12.09",
       "publisher": "metroseoul.co.kr"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "US FDA Issues Warning Letters To 7 Private Companies For False Or Misleading Claims On Compounded Semaglutide & Tirzepatide Products",
-      "layer": "news",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPaFdwQ3VYSDRSUkxLcVVWNkM0RENzOEhRenE3Y2dwU1dZVE9Ha19tOHlTUTNPN2FDbTFsQzA3YUZZeE9KdFR0dlNtN2FxeHVVN3gwNmROMzNOZ3ZTSkJEQ0ZEcjUxR05JVHBTUThJYzZMaS1fTGZBbmVmeENLaUNCLTBKdTRjcXk0WFMtVHNFZU0xanRJUHd3UmJ0UFJLV0I2MVRseU0zQlI2ZkdUSHJmSWN3dlhFMi1MM2I4WmMxLURHeTZTclYxSjVJbEI0N1dZMEg4ZzN3dnFCRE02ZWtjQXpWQk13c1R6eEFFa1pjM0Y3TDFTeGxNaWxYNzNIOVRyZWN0NXN1Y2s0bDRiSWY1NG9mMU1kSHU0UDZKVDdoeWZKOEUtV1FN?oc=5",
-      "companies": [],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-12-09T00:18:58+09:00",
-      "date": "2026.12.09",
-      "publisher": "TradingView"
     }
   ],
   "highlights": {
@@ -3121,6 +3124,15 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "JW중외제약, '2주에 한 번' 당뇨 주사제 개발 가속…국내 3상 승인",
+        "layer": "news",
+        "url": "https://www.ajunews.com/view/20261221164638995",
+        "date": "2026.12.21",
+        "published": "2026-12-21T16:56:00+09:00",
+        "publisher": "ajunews.com"
       },
       {
         "level": "High",
@@ -3148,15 +3160,6 @@
         "date": "2026.12.14",
         "published": "2026-12-14T11:52:00+09:00",
         "publisher": "platum.kr"
-      },
-      {
-        "level": "High",
-        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
-        "layer": "news",
-        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
-        "date": "2026.12.13",
-        "published": "2026-12-13T10:14:00+09:00",
-        "publisher": "k-health.com"
       }
     ],
     "PT404": [
@@ -3168,6 +3171,15 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "JW중외제약, '2주에 한 번' 당뇨 주사제 개발 가속…국내 3상 승인",
+        "layer": "news",
+        "url": "https://www.ajunews.com/view/20261221164638995",
+        "date": "2026.12.21",
+        "published": "2026-12-21T16:56:00+09:00",
+        "publisher": "ajunews.com"
       },
       {
         "level": "High",
@@ -3195,15 +3207,6 @@
         "date": "2026.12.10",
         "published": "2026-12-10T09:39:00+09:00",
         "publisher": "news1.kr"
-      },
-      {
-        "level": "High",
-        "title": "마운자로 능가한 신약…최대 평균 35㎏ 감량",
-        "layer": "news",
-        "url": "https://www.metroseoul.co.kr/article/20261209500203",
-        "date": "2026.12.09",
-        "published": "2026-12-09T10:10:00+09:00",
-        "publisher": "metroseoul.co.kr"
       }
     ],
     "PND3174": [
