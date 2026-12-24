@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-24T01:39:52.012854+09:00",
+  "updated_at": "2026-12-24T11:03:57.086481+09:00",
   "dates": [
     {
       "date": "2026-12-24",
-      "total": 2252,
+      "total": 2456,
       "counts": {
-        "core": 298,
-        "obesity": 596,
-        "npr": 321,
-        "platform": 472,
-        "reg": 336,
-        "mkt": 229
+        "core": 310,
+        "obesity": 688,
+        "npr": 329,
+        "platform": 485,
+        "reg": 370,
+        "mkt": 274
       }
     },
     {
@@ -2567,7 +2567,7 @@
     }
   ],
   "papers": {
-    "total": 7105,
+    "total": 7124,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2581,15 +2581,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9635,
+  "news_recent_total": 9782,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1881,
-      "papers": 697,
+      "news": 1903,
+      "papers": 702,
       "trials": 209,
-      "total": 2787,
+      "total": 2814,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2616,11 +2616,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2109,
-      "papers": 475,
+      "news": 2132,
+      "papers": 479,
       "trials": 145,
-      "total": 2729,
-      "recent": "2026-12-24T00:04:00+09:00",
+      "total": 2756,
+      "recent": "2026-12-24T10:24:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2711,21 +2711,21 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 421,
+      "news": 429,
       "papers": 0,
       "trials": 0,
-      "total": 421,
-      "recent": "2026-12-24T00:08:00+09:00",
+      "total": 429,
+      "recent": "2026-12-24T10:36:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 518,
+      "news": 523,
       "papers": 0,
       "trials": 0,
-      "total": 518,
-      "recent": "2026-12-23T18:24:00+09:00",
+      "total": 523,
+      "recent": "2026-12-24T08:46:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
@@ -2741,21 +2741,21 @@
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 661,
+      "news": 666,
       "papers": 1,
       "trials": 0,
-      "total": 662,
-      "recent": "2026-12-23T21:25:41+09:00",
+      "total": 667,
+      "recent": "2026-12-24T09:54:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 488,
+      "news": 492,
       "papers": 2,
       "trials": 0,
-      "total": 490,
-      "recent": "2026-12-23T21:25:41+09:00",
+      "total": 494,
+      "recent": "2026-12-24T10:57:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2771,12 +2771,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 8,
-      "yesterday": 403
+      "today": 151,
+      "yesterday": 407
     },
     "paper": {
       "today": 0,
-      "yesterday": 5
+      "yesterday": 21
     },
     "trial": {
       "today": 0,
@@ -2833,7 +2833,7 @@
     {
       "date": "2026-12-01",
       "news": 357,
-      "paper": 88,
+      "paper": 89,
       "trial": 7,
       "regulatory": 4
     },
@@ -2986,14 +2986,14 @@
     },
     {
       "date": "2026-12-23",
-      "news": 403,
-      "paper": 5,
+      "news": 407,
+      "paper": 21,
       "trial": 0,
       "regulatory": 8
     },
     {
       "date": "2026-12-24",
-      "news": 8,
+      "news": 151,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
@@ -3016,6 +3016,24 @@
       "published": "2026-11-25T11:14:00+09:00",
       "date": "2026.11.25",
       "publisher": "biz.sbs.co.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "위고비·마운자로 등 안전성 경고 강화…日, 허가사항 개정",
+      "layer": "news",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=424996",
+      "companies": [
+        "lilly",
+        "novo"
+      ],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-12-24T07:40:00+09:00",
+      "date": "2026.12.24",
+      "publisher": "메디파나뉴스"
     },
     {
       "level": "High",
@@ -3120,22 +3138,6 @@
       "published": "2026-12-10T09:39:00+09:00",
       "date": "2026.12.10",
       "publisher": "news1.kr"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "마운자로 능가한 신약…최대 평균 35㎏ 감량",
-      "layer": "news",
-      "url": "https://www.metroseoul.co.kr/article/20261209500203",
-      "companies": [
-        "lilly"
-      ],
-      "pipelines": [
-        "PT404"
-      ],
-      "published": "2026-12-09T10:10:00+09:00",
-      "date": "2026.12.09",
-      "publisher": "metroseoul.co.kr"
     }
   ],
   "highlights": {
@@ -3148,6 +3150,15 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "위고비·마운자로 등 안전성 경고 강화…日, 허가사항 개정",
+        "layer": "news",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424996",
+        "date": "2026.12.24",
+        "published": "2026-12-24T07:40:00+09:00",
+        "publisher": "메디파나뉴스"
       },
       {
         "level": "High",
@@ -3175,15 +3186,6 @@
         "date": "2026.12.18",
         "published": "2026-12-18T09:42:00+09:00",
         "publisher": "biotimes.co.kr"
-      },
-      {
-        "level": "High",
-        "title": "엔바이오셀, 프리A 투자 유치…주사형 펩타이드를 먹는 약으로 바꾸는 ...",
-        "layer": "news",
-        "url": "https://platum.kr/archives/301005",
-        "date": "2026.12.14",
-        "published": "2026-12-14T11:52:00+09:00",
-        "publisher": "platum.kr"
       }
     ],
     "PT404": [
@@ -3195,6 +3197,15 @@
         "date": "2026.11.25",
         "published": "2026-11-25T11:14:00+09:00",
         "publisher": "biz.sbs.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "위고비·마운자로 등 안전성 경고 강화…日, 허가사항 개정",
+        "layer": "news",
+        "url": "https://www.medipana.com/news/articleView.html?idxno=424996",
+        "date": "2026.12.24",
+        "published": "2026-12-24T07:40:00+09:00",
+        "publisher": "메디파나뉴스"
       },
       {
         "level": "High",
@@ -3222,15 +3233,6 @@
         "date": "2026.12.13",
         "published": "2026-12-13T10:14:00+09:00",
         "publisher": "k-health.com"
-      },
-      {
-        "level": "High",
-        "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
-        "layer": "news",
-        "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
-        "date": "2026.12.10",
-        "published": "2026-12-10T09:39:00+09:00",
-        "publisher": "news1.kr"
       }
     ],
     "PND3174": [
