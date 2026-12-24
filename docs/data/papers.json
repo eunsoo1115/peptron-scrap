@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T19:05:57.303631+09:00",
-  "total": 7132,
+  "updated_at": "2026-12-25T01:19:34.283730+09:00",
+  "total": 7142,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -1790,6 +1790,38 @@
       "companies": []
     },
     {
+      "title": "Psoriasis and Obesity: Shared Immunometabolic Pathways and Emerging Therapeutic Strategies",
+      "summary": "Yang Y et al. · Psoriasis (Auckland, N.Z.)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236818/",
+      "publisher": "Psoriasis (Auckland, N.Z.)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-19T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.19",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Understanding Equity Gaps in Shared Decision-making During HIV Treatment Review Discussions: Perspectives of People Living With HIV in the \"Ask Us\" Europe Survey",
+      "summary": "Devonald M et al. · Open forum infectious diseases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236014/",
+      "publisher": "Open forum infectious diseases",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-19T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.19",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "[Dynamic trends and associated factors of novel hypoglycemic agent use in patients with type 2 diabetes mellitus and chronic kidney disease]",
       "summary": "Yang Y et al. · Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200744/",
@@ -2163,6 +2195,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Real-World Use and Effectiveness of Tirzepatide in Thai Patients: A Retrospective Single-Center Study in Bangkok",
+      "summary": "Chatchomchuan W et al. · Diabetes, metabolic syndrome and obesity : targets and therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236364/",
+      "publisher": "Diabetes, metabolic syndrome and obesity : ta",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-18T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.18",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
       "companies": []
     },
     {
@@ -5786,6 +5836,22 @@
       "pipelines": [
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "[Clinical analysis of short-term efficacy of subcutaneous rush immunotherapy for dust mite-induced allergic asthma]",
+      "summary": "Ma HJ et al. · Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235638/",
+      "publisher": "Zhonghua yu fang yi xue za zhi [Chinese journ",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-06T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.06",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -11729,6 +11795,22 @@
       "companies": []
     },
     {
+      "title": "Survival of Intramuscular and Submuscular Autologous Fat Grafts Demonstrated During Secondary Breast Augmentation Following GLP-1 Receptor Agonist-Associated Weight Loss: A Case Report",
+      "summary": "Kandulu H · Aesthetic surgery journal. Open forum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236444/",
+      "publisher": "Aesthetic surgery journal. Open forum",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-23T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.23",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Effects of laparoscopic vertical sleeve gastrectomy on weight and glucose regulation in a feline obesity model",
       "summary": "Buote NJ et al. · Veterinary surgery : VS",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43069691/",
@@ -17398,6 +17480,22 @@
       "summary": "Martin TJ et al. · Surgery for obesity and related diseases : official journal of the American Society for Bariatric Surgery",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43167141/",
       "publisher": "Surgery for obesity and related diseases : of",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-11-09T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.11.09",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "GLP-1 receptor agonist discontinuation and cardiovascular events and all-cause mortality in people with type 2 diabetes: a retrospective cohort study",
+      "summary": "Ceriello A et al. · The Lancet regional health. Europe",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236098/",
+      "publisher": "The Lancet regional health. Europe",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -31585,6 +31683,22 @@
       "companies": []
     },
     {
+      "title": "Reprogramming the periodontal microenvironment: MOF-hydrogel composites as emerging platforms for periodontitis therapy",
+      "summary": "Li J et al. · Journal of nanobiotechnology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235411/",
+      "publisher": "Journal of nanobiotechnology",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-06T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.06",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Semaglutide, independent of weight loss, attenuates cardiac and hepatic remodelling in experimental heart failure with preserved ejection fraction",
       "summary": "Elbatreek MH et al. · European heart journal",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42830666/",
@@ -32579,6 +32693,22 @@
       "date": "2026.10.02",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Impact of long-acting injectable antipsychotic treatment on clinical course and hospitalization outcomes in patients with bipolar disorder: a comparative mirror-image study",
+      "summary": "Yılmaz H et al. · International journal of bipolar disorders",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235026/",
+      "publisher": "International journal of bipolar disorders",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-10-02T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.10.02",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
@@ -63157,6 +63287,22 @@
       "summary": "Xiao K et al. · Journal of translational medicine",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42947145/",
       "publisher": "Journal of translational medicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-07-30T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.07.30",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Current status and future of drug therapy for obesity-related heart failure with preserved ejection fraction",
+      "summary": "Zhang Z et al. · Journal of cardiothoracic surgery",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235191/",
+      "publisher": "Journal of cardiothoracic surgery",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -110071,6 +110217,22 @@
       "summary": "Xu Y et al. · Diabetes research and clinical practice",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42618994/",
       "publisher": "Diabetes research and clinical practice",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2025-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2025.12.01",
+      "year": 2025,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Glucagon-Like Peptide-1 Receptor Agonists and Anesthesia Management Across Patient Demographics: An Updated Narrative Review",
+      "summary": "Tsai JL et al. · Asian journal of anesthesiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235565/",
+      "publisher": "Asian journal of anesthesiology",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
