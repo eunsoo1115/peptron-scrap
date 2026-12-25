@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-25T11:00:30.156047+09:00",
+  "updated_at": "2026-12-25T19:22:53.867423+09:00",
   "dates": [
     {
       "date": "2026-12-25",
-      "total": 2468,
+      "total": 2530,
       "counts": {
-        "core": 318,
-        "obesity": 693,
-        "npr": 335,
-        "platform": 507,
-        "reg": 357,
-        "mkt": 258
+        "core": 323,
+        "obesity": 722,
+        "npr": 336,
+        "platform": 513,
+        "reg": 364,
+        "mkt": 272
       }
     },
     {
@@ -2579,7 +2579,7 @@
     }
   ],
   "papers": {
-    "total": 7156,
+    "total": 7159,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2593,15 +2593,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9655,
+  "news_recent_total": 9680,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1843,
-      "papers": 705,
+      "news": 1849,
+      "papers": 706,
       "trials": 209,
-      "total": 2757,
+      "total": 2764,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2628,11 +2628,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2080,
+      "news": 2088,
       "papers": 481,
       "trials": 145,
-      "total": 2706,
-      "recent": "2026-12-25T10:10:00+09:00",
+      "total": 2714,
+      "recent": "2026-12-25T18:47:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2733,31 +2733,31 @@
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 533,
+      "news": 534,
       "papers": 0,
       "trials": 0,
-      "total": 533,
-      "recent": "2026-12-25T06:16:00+09:00",
+      "total": 534,
+      "recent": "2026-12-25T09:22:30+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 144,
+      "news": 145,
       "papers": 0,
       "trials": 0,
-      "total": 144,
+      "total": 145,
       "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 653,
+      "news": 656,
       "papers": 1,
       "trials": 0,
-      "total": 654,
-      "recent": "2026-12-25T10:39:00+09:00",
+      "total": 657,
+      "recent": "2026-12-25T18:47:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
@@ -2783,12 +2783,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 58,
+      "today": 81,
       "yesterday": 302
     },
     "paper": {
       "today": 0,
-      "yesterday": 2
+      "yesterday": 5
     },
     "trial": {
       "today": 0,
@@ -2914,7 +2914,7 @@
     },
     {
       "date": "2026-12-12",
-      "news": 123,
+      "news": 124,
       "paper": 8,
       "trial": 0,
       "regulatory": 4
@@ -2991,7 +2991,7 @@
     },
     {
       "date": "2026-12-23",
-      "news": 411,
+      "news": 412,
       "paper": 29,
       "trial": 0,
       "regulatory": 8
@@ -2999,13 +2999,13 @@
     {
       "date": "2026-12-24",
       "news": 302,
-      "paper": 2,
+      "paper": 5,
       "trial": 0,
       "regulatory": 1
     },
     {
       "date": "2026-12-25",
-      "news": 58,
+      "news": 81,
       "paper": 0,
       "trial": 0,
       "regulatory": 0

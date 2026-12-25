@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T10:59:22.612903+09:00",
-  "total": 7156,
+  "updated_at": "2026-12-25T19:12:25.927303+09:00",
+  "total": 7159,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -564,6 +564,56 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "GLP-1-based therapy and all-cause mortality after skin cancer diagnosis in patients with type 2 diabetes",
+      "summary": "Chang Y et al. · Diabetes research and clinical practice",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240642/",
+      "publisher": "Diabetes research and clinical practice",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-24T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.24",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "The Munchies? Associations between Acute Cannabis Use, Hunger, GLP-1, and Snack Selection",
+      "summary": "Skrzynski CJ et al. · Appetite",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240639/",
+      "publisher": "Appetite",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-24T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.24",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Effects of semaglutide on cerebrospinal fluid immune-cell signatures and Alzheimer's disease biomarkers: results from a 12-week exploratory phase 3b multi-omics immunophenotyping study",
+      "summary": "Frederiksen KS et al. · EBioMedicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240165/",
+      "publisher": "EBioMedicine",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-24T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.24",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
