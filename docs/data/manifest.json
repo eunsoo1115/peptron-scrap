@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-25T01:20:35.349960+09:00",
+  "updated_at": "2026-12-25T11:00:30.156047+09:00",
   "dates": [
     {
       "date": "2026-12-25",
-      "total": 2331,
+      "total": 2468,
       "counts": {
-        "core": 311,
-        "obesity": 633,
-        "npr": 329,
-        "platform": 482,
-        "reg": 343,
-        "mkt": 233
+        "core": 318,
+        "obesity": 693,
+        "npr": 335,
+        "platform": 507,
+        "reg": 357,
+        "mkt": 258
       }
     },
     {
@@ -2579,7 +2579,7 @@
     }
   ],
   "papers": {
-    "total": 7142,
+    "total": 7156,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2593,15 +2593,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9594,
+  "news_recent_total": 9655,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1836,
-      "papers": 703,
+      "news": 1843,
+      "papers": 705,
       "trials": 209,
-      "total": 2748,
+      "total": 2757,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2628,11 +2628,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2068,
+      "news": 2080,
       "papers": 481,
       "trials": 145,
-      "total": 2694,
-      "recent": "2026-12-25T00:30:00+09:00",
+      "total": 2706,
+      "recent": "2026-12-25T10:10:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2660,11 +2660,11 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 30,
+      "news": 32,
       "papers": 184,
       "trials": 42,
-      "total": 256,
-      "recent": "2026-12-22T00:00:00+09:00",
+      "total": 258,
+      "recent": "2026-12-24T14:43:19+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
       "stage": "IND Preparation",
@@ -2690,11 +2690,11 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 12,
+      "news": 13,
       "papers": 51,
       "trials": 7,
-      "total": 70,
-      "recent": "2026-12-21T00:00:00+09:00",
+      "total": 71,
+      "recent": "2026-12-25T06:02:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
       "stage": "Clinical",
@@ -2723,51 +2723,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 439,
+      "news": 442,
       "papers": 0,
       "trials": 0,
-      "total": 439,
-      "recent": "2026-12-24T18:50:00+09:00",
+      "total": 442,
+      "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 531,
+      "news": 533,
       "papers": 0,
       "trials": 0,
-      "total": 531,
-      "recent": "2026-12-24T21:02:00+09:00",
+      "total": 533,
+      "recent": "2026-12-25T06:16:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 142,
+      "news": 144,
       "papers": 0,
       "trials": 0,
-      "total": 142,
-      "recent": "2026-12-23T06:56:00+09:00",
+      "total": 144,
+      "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 645,
+      "news": 653,
       "papers": 1,
       "trials": 0,
-      "total": 646,
-      "recent": "2026-12-24T14:50:00+09:00",
+      "total": 654,
+      "recent": "2026-12-25T10:39:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 487,
+      "news": 490,
       "papers": 2,
       "trials": 0,
-      "total": 489,
-      "recent": "2026-12-24T23:06:43+09:00",
+      "total": 492,
+      "recent": "2026-12-25T10:39:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2783,12 +2783,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 4,
-      "yesterday": 298
+      "today": 58,
+      "yesterday": 302
     },
     "paper": {
       "today": 0,
-      "yesterday": 0
+      "yesterday": 2
     },
     "trial": {
       "today": 0,
@@ -2831,7 +2831,7 @@
     {
       "date": "2026-11-30",
       "news": 322,
-      "paper": 25,
+      "paper": 26,
       "trial": 8,
       "regulatory": 8
     },
@@ -2845,7 +2845,7 @@
     {
       "date": "2026-12-02",
       "news": 382,
-      "paper": 33,
+      "paper": 34,
       "trial": 7,
       "regulatory": 6
     },
@@ -2901,7 +2901,7 @@
     {
       "date": "2026-12-10",
       "news": 364,
-      "paper": 22,
+      "paper": 24,
       "trial": 10,
       "regulatory": 19
     },
@@ -2929,7 +2929,7 @@
     {
       "date": "2026-12-14",
       "news": 366,
-      "paper": 20,
+      "paper": 21,
       "trial": 8,
       "regulatory": 2
     },
@@ -2950,14 +2950,14 @@
     {
       "date": "2026-12-17",
       "news": 400,
-      "paper": 27,
+      "paper": 28,
       "trial": 11,
       "regulatory": 1
     },
     {
       "date": "2026-12-18",
       "news": 386,
-      "paper": 24,
+      "paper": 25,
       "trial": 8,
       "regulatory": 9
     },
@@ -2977,14 +2977,14 @@
     },
     {
       "date": "2026-12-21",
-      "news": 431,
+      "news": 432,
       "paper": 15,
       "trial": 9,
       "regulatory": 0
     },
     {
       "date": "2026-12-22",
-      "news": 518,
+      "news": 519,
       "paper": 18,
       "trial": 9,
       "regulatory": 13
@@ -2992,20 +2992,20 @@
     {
       "date": "2026-12-23",
       "news": 411,
-      "paper": 28,
+      "paper": 29,
       "trial": 0,
       "regulatory": 8
     },
     {
       "date": "2026-12-24",
-      "news": 298,
-      "paper": 0,
+      "news": 302,
+      "paper": 2,
       "trial": 0,
       "regulatory": 1
     },
     {
       "date": "2026-12-25",
-      "news": 4,
+      "news": 58,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
@@ -3297,6 +3297,15 @@
     "PT320": [
       {
         "level": "High",
+        "title": "GLP-1 RA, 알코올 사용 장애 당뇨병 환자 응급실 내원ㆍ입원 감소",
+        "layer": "news",
+        "url": "http://www.newsmp.com/news/articleView.html?idxno=260161",
+        "date": "2026.12.25",
+        "published": "2026-12-25T06:02:00+09:00",
+        "publisher": "newsmp.com"
+      },
+      {
+        "level": "High",
         "title": "듀켐바이오 파킨슨병 진단제, 대만 허가 신청…내년 출시 목표",
         "layer": "news",
         "url": "http://www.press9.kr/news/articleView.html?idxno=87476",
@@ -3330,15 +3339,6 @@
         "date": "2026.12.14",
         "published": "2026-12-14T08:24:00+09:00",
         "publisher": "etoday.co.kr"
-      },
-      {
-        "level": "Medium",
-        "title": "[특징주] 듀켐바이오, 파킨슨병 진단제 대만 허가 준비·키순라 수혜 전...",
-        "layer": "news",
-        "url": "https://www.widedaily.com/news/articleView.html?idxno=306095",
-        "date": "2026.12.10",
-        "published": "2026-12-10T13:24:00+09:00",
-        "publisher": "widedaily.com"
       }
     ]
   }
