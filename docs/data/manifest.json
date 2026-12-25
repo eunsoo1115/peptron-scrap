@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-25T19:22:53.867423+09:00",
+  "updated_at": "2026-12-26T01:28:15.819964+09:00",
   "dates": [
+    {
+      "date": "2026-12-26",
+      "total": 2283,
+      "counts": {
+        "core": 295,
+        "obesity": 607,
+        "npr": 330,
+        "platform": 482,
+        "reg": 343,
+        "mkt": 226
+      }
+    },
     {
       "date": "2026-12-25",
       "total": 2530,
@@ -2579,7 +2591,7 @@
     }
   ],
   "papers": {
-    "total": 7159,
+    "total": 7161,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2593,15 +2605,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9680,
+  "news_recent_total": 9311,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1849,
+      "news": 1745,
       "papers": 706,
       "trials": 209,
-      "total": 2764,
+      "total": 2660,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2628,11 +2640,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 2088,
+      "news": 1966,
       "papers": 481,
       "trials": 145,
-      "total": 2714,
-      "recent": "2026-12-25T18:47:00+09:00",
+      "total": 2592,
+      "recent": "2026-12-26T00:31:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2690,10 +2702,10 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 13,
+      "news": 11,
       "papers": 51,
       "trials": 7,
-      "total": 71,
+      "total": 69,
       "recent": "2026-12-25T06:02:00+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
@@ -2723,50 +2735,50 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 442,
+      "news": 425,
       "papers": 0,
       "trials": 0,
-      "total": 442,
+      "total": 425,
       "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 534,
+      "news": 528,
       "papers": 0,
       "trials": 0,
-      "total": 534,
+      "total": 528,
       "recent": "2026-12-25T09:22:30+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 145,
+      "news": 136,
       "papers": 0,
       "trials": 0,
-      "total": 145,
+      "total": 136,
       "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 656,
+      "news": 641,
       "papers": 1,
       "trials": 0,
-      "total": 657,
-      "recent": "2026-12-25T18:47:00+09:00",
+      "total": 642,
+      "recent": "2026-12-26T00:24:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 490,
+      "news": 479,
       "papers": 2,
       "trials": 0,
-      "total": 492,
+      "total": 481,
       "recent": "2026-12-25T10:39:00+09:00",
       "logo": "logos/novo.png"
     },
@@ -2783,12 +2795,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 81,
-      "yesterday": 302
+      "today": 3,
+      "yesterday": 87
     },
     "paper": {
       "today": 0,
-      "yesterday": 5
+      "yesterday": 1
     },
     "trial": {
       "today": 0,
@@ -2796,17 +2808,10 @@
     },
     "regulatory": {
       "today": 0,
-      "yesterday": 1
+      "yesterday": 0
     }
   },
   "trend": [
-    {
-      "date": "2026-11-26",
-      "news": 403,
-      "paper": 22,
-      "trial": 0,
-      "regulatory": 5
-    },
     {
       "date": "2026-11-27",
       "news": 434,
@@ -2999,36 +3004,26 @@
     {
       "date": "2026-12-24",
       "news": 302,
-      "paper": 5,
+      "paper": 6,
       "trial": 0,
       "regulatory": 1
     },
     {
       "date": "2026-12-25",
-      "news": 81,
+      "news": 87,
+      "paper": 1,
+      "trial": 0,
+      "regulatory": 0
+    },
+    {
+      "date": "2026-12-26",
+      "news": 3,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
     }
   ],
   "alerts": [
-    {
-      "level": "High",
-      "score": 13,
-      "title": "위고비·마운자로 등 572개 의약품 특허정보 공개",
-      "layer": "news",
-      "url": "https://biz.sbs.co.kr/article_hub/20000348741?division=NAVER",
-      "companies": [
-        "lilly"
-      ],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-11-25T11:14:00+09:00",
-      "date": "2026.11.25",
-      "publisher": "biz.sbs.co.kr"
-    },
     {
       "level": "High",
       "score": 12,
@@ -3150,19 +3145,26 @@
       "published": "2026-12-10T09:39:00+09:00",
       "date": "2026.12.10",
       "publisher": "news1.kr"
+    },
+    {
+      "level": "High",
+      "score": 12,
+      "title": "마운자로 능가한 신약…최대 평균 35㎏ 감량",
+      "layer": "news",
+      "url": "https://www.metroseoul.co.kr/article/20261209500203",
+      "companies": [
+        "lilly"
+      ],
+      "pipelines": [
+        "PT404"
+      ],
+      "published": "2026-12-09T10:10:00+09:00",
+      "date": "2026.12.09",
+      "publisher": "metroseoul.co.kr"
     }
   ],
   "highlights": {
     "PT403": [
-      {
-        "level": "High",
-        "title": "위고비·마운자로 등 572개 의약품 특허정보 공개",
-        "layer": "news",
-        "url": "https://biz.sbs.co.kr/article_hub/20000348741?division=NAVER",
-        "date": "2026.11.25",
-        "published": "2026-11-25T11:14:00+09:00",
-        "publisher": "biz.sbs.co.kr"
-      },
       {
         "level": "High",
         "title": "위고비·마운자로 등 안전성 경고 강화…日, 허가사항 개정",
@@ -3198,18 +3200,18 @@
         "date": "2026.12.18",
         "published": "2026-12-18T09:42:00+09:00",
         "publisher": "biotimes.co.kr"
+      },
+      {
+        "level": "High",
+        "title": "엔바이오셀, 프리A 투자 유치…주사형 펩타이드를 먹는 약으로 바꾸는 ...",
+        "layer": "news",
+        "url": "https://platum.kr/archives/301005",
+        "date": "2026.12.14",
+        "published": "2026-12-14T11:52:00+09:00",
+        "publisher": "platum.kr"
       }
     ],
     "PT404": [
-      {
-        "level": "High",
-        "title": "위고비·마운자로 등 572개 의약품 특허정보 공개",
-        "layer": "news",
-        "url": "https://biz.sbs.co.kr/article_hub/20000348741?division=NAVER",
-        "date": "2026.11.25",
-        "published": "2026-11-25T11:14:00+09:00",
-        "publisher": "biz.sbs.co.kr"
-      },
       {
         "level": "High",
         "title": "위고비·마운자로 등 안전성 경고 강화…日, 허가사항 개정",
@@ -3245,6 +3247,15 @@
         "date": "2026.12.13",
         "published": "2026-12-13T10:14:00+09:00",
         "publisher": "k-health.com"
+      },
+      {
+        "level": "High",
+        "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
+        "layer": "news",
+        "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
+        "date": "2026.12.10",
+        "published": "2026-12-10T09:39:00+09:00",
+        "publisher": "news1.kr"
       }
     ],
     "PND3174": [
