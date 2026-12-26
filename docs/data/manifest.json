@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-26T11:05:31.404902+09:00",
+  "updated_at": "2026-12-26T18:44:32.779802+09:00",
   "dates": [
     {
       "date": "2026-12-26",
-      "total": 2430,
+      "total": 2490,
       "counts": {
-        "core": 314,
-        "obesity": 680,
-        "npr": 333,
-        "platform": 505,
-        "reg": 354,
-        "mkt": 244
+        "core": 318,
+        "obesity": 701,
+        "npr": 335,
+        "platform": 517,
+        "reg": 363,
+        "mkt": 256
       }
     },
     {
@@ -2591,7 +2591,7 @@
     }
   ],
   "papers": {
-    "total": 7162,
+    "total": 7166,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2605,15 +2605,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9347,
+  "news_recent_total": 9360,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1751,
-      "papers": 706,
+      "news": 1754,
+      "papers": 707,
       "trials": 209,
-      "total": 2666,
+      "total": 2670,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2640,11 +2640,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1970,
+      "news": 1973,
       "papers": 481,
       "trials": 145,
-      "total": 2596,
-      "recent": "2026-12-26T08:37:00+09:00",
+      "total": 2599,
+      "recent": "2026-12-26T14:31:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2735,21 +2735,21 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 426,
+      "news": 428,
       "papers": 0,
       "trials": 0,
-      "total": 426,
-      "recent": "2026-12-26T08:58:00+09:00",
+      "total": 428,
+      "recent": "2026-12-26T12:30:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 528,
+      "news": 530,
       "papers": 0,
       "trials": 0,
-      "total": 528,
-      "recent": "2026-12-25T09:22:30+09:00",
+      "total": 530,
+      "recent": "2026-12-26T12:30:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
@@ -2795,12 +2795,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 32,
+      "today": 43,
       "yesterday": 89
     },
     "paper": {
       "today": 0,
-      "yesterday": 1
+      "yesterday": 4
     },
     "trial": {
       "today": 0,
@@ -2989,14 +2989,14 @@
     },
     {
       "date": "2026-12-22",
-      "news": 519,
-      "paper": 18,
+      "news": 520,
+      "paper": 19,
       "trial": 9,
       "regulatory": 13
     },
     {
       "date": "2026-12-23",
-      "news": 414,
+      "news": 415,
       "paper": 29,
       "trial": 0,
       "regulatory": 8
@@ -3011,13 +3011,13 @@
     {
       "date": "2026-12-25",
       "news": 89,
-      "paper": 1,
+      "paper": 4,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-26",
-      "news": 32,
+      "news": 43,
       "paper": 0,
       "trial": 0,
       "regulatory": 0

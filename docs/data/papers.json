@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T10:55:01.059996+09:00",
-  "total": 7162,
+  "updated_at": "2026-12-26T18:43:28.025958+09:00",
+  "total": 7166,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -563,6 +563,56 @@
       "date": "2026.12.25",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Gallbladder-related Adverse Events and Acute Pancreatitis with Semaglutide 2.4 mg across the STEP Programme",
+      "summary": "Singh AK et al. · Diabetes & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241917/",
+      "publisher": "Diabetes & metabolism",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-25T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.25",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Beyond compliance and comfort: a pharmaco-economic and lifecycle assessment of oral vs. parenteral drug delivery",
+      "summary": "Taghavian A et al. · International journal of pharmaceutics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241868/",
+      "publisher": "International journal of pharmaceutics",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-25T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.25",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "The place of risperidone modified-release injection among newer long-acting injectable antipsychotics in Australia: A focussed clinical commentary",
+      "summary": "Hope J et al. · Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242097/",
+      "publisher": "Australasian psychiatry : bulletin of Royal A",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-25T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.25",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
@@ -1439,6 +1489,22 @@
       "date": "2026.12.22",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Single-injection curcumin/cGAMP-co-loaded microspheres reprogram macrophage-T cell crosstalk against triple-negative breast cancer",
+      "summary": "Wang X et al. · Journal of colloid and interface science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241664/",
+      "publisher": "Journal of colloid and interface science",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-22T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
