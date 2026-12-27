@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T10:06:00.180728+09:00",
-  "total": 7170,
+  "updated_at": "2026-12-27T19:03:52.025997+09:00",
+  "total": 7174,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -265,6 +265,22 @@
       "summary": "Zhu Y et al. · Microbial pathogenesis",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42962942/",
       "publisher": "Microbial pathogenesis",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2027.01.01",
+      "year": 2027,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Thermosensitive hydroxypropyl chitin/polycarbophil hydrogel as a mucoadhesive depot for sustained estriol delivery and tissue repair in vaginal atrophy",
+      "summary": "Guo X et al. · Carbohydrate polymers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243390/",
+      "publisher": "Carbohydrate polymers",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -582,6 +598,56 @@
       "pipelines": [
         "PT403"
       ],
+      "companies": []
+    },
+    {
+      "title": "Additive Benefits of Semaglutide for open-AngLe glaucoma: an Opportunity for Neuroprotection (ABSALON) - study protocol for a randomised, double-masked, placebo-controlled trial",
+      "summary": "Thein AS et al. · BMJ open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243323/",
+      "publisher": "BMJ open",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-26T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
+      "title": "GLP-1 receptor agonists and DPP-4 inhibitors - kidney and cardiovascular physiology: systematic review and protocol for the GLAD-KID collaborative meta-analysis",
+      "summary": "Kugathasan L et al. · BMJ open",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243300/",
+      "publisher": "BMJ open",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-26T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Net skeletal effects of GLP-1-based therapy: Direct action, indirect pathways and clinical context",
+      "summary": "Ma J et al. · Metabolism: clinical and experimental",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243265/",
+      "publisher": "Metabolism: clinical and experimental",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-26T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {

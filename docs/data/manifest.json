@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-27T10:07:10.823174+09:00",
+  "updated_at": "2026-12-27T19:14:16.137860+09:00",
   "dates": [
     {
       "date": "2026-12-27",
-      "total": 2428,
+      "total": 2535,
       "counts": {
-        "core": 312,
-        "obesity": 663,
-        "npr": 337,
-        "platform": 502,
-        "reg": 356,
-        "mkt": 258
+        "core": 315,
+        "obesity": 714,
+        "npr": 340,
+        "platform": 511,
+        "reg": 364,
+        "mkt": 291
       }
     },
     {
@@ -2603,7 +2603,7 @@
     }
   ],
   "papers": {
-    "total": 7170,
+    "total": 7174,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2617,15 +2617,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9004,
+  "news_recent_total": 9070,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1664,
-      "papers": 708,
+      "news": 1676,
+      "papers": 709,
       "trials": 209,
-      "total": 2581,
+      "total": 2594,
       "recent": "2026-12-31T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2652,11 +2652,11 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1878,
+      "news": 1886,
       "papers": 481,
       "trials": 145,
-      "total": 2504,
-      "recent": "2026-12-27T09:14:00+09:00",
+      "total": 2512,
+      "recent": "2026-12-27T19:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
       "stage": "Nonclinical",
@@ -2747,11 +2747,11 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 419,
+      "news": 420,
       "papers": 0,
       "trials": 0,
-      "total": 419,
-      "recent": "2026-12-26T12:30:00+09:00",
+      "total": 420,
+      "recent": "2026-12-27T16:05:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
@@ -2767,31 +2767,31 @@
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 124,
+      "news": 125,
       "papers": 0,
       "trials": 0,
-      "total": 124,
+      "total": 125,
       "recent": "2026-12-25T10:00:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 644,
+      "news": 650,
       "papers": 1,
       "trials": 0,
-      "total": 645,
-      "recent": "2026-12-27T10:00:00+09:00",
+      "total": 651,
+      "recent": "2026-12-27T18:05:03+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 472,
+      "news": 473,
       "papers": 2,
       "trials": 0,
-      "total": 474,
-      "recent": "2026-12-26T07:45:01+09:00",
+      "total": 475,
+      "recent": "2026-12-27T16:05:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2807,12 +2807,12 @@
   ],
   "kpi": {
     "news": {
-      "today": 37,
+      "today": 103,
       "yesterday": 51
     },
     "paper": {
       "today": 0,
-      "yesterday": 2
+      "yesterday": 5
     },
     "trial": {
       "today": 0,
@@ -3023,13 +3023,13 @@
     {
       "date": "2026-12-26",
       "news": 51,
-      "paper": 2,
+      "paper": 5,
       "trial": 0,
       "regulatory": 0
     },
     {
       "date": "2026-12-27",
-      "news": 37,
+      "news": 103,
       "paper": 0,
       "trial": 0,
       "regulatory": 0
