@@ -1,14 +1,14 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T00:39:35.863361+09:00",
-  "total": 2323,
+  "generated_at": "2026-12-27T10:05:59.662200+09:00",
+  "total": 2428,
   "counts": {
-    "core": 310,
-    "obesity": 632,
-    "npr": 331,
-    "platform": 472,
-    "reg": 344,
-    "mkt": 234
+    "core": 312,
+    "obesity": 663,
+    "npr": 337,
+    "platform": 502,
+    "reg": 356,
+    "mkt": 258
   },
   "items": [
     {
@@ -2306,6 +2306,24 @@
       "source": "gnews",
       "layer": "news",
       "region": "os",
+      "published": "2026-11-26T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.26",
+      "year": 2026,
+      "category": "core",
+      "pipelines": [],
+      "companies": [
+        "peptron"
+      ]
+    },
+    {
+      "title": "펩트론·페링, '장기지속 약물전달기술' 평가계약-증권플러스",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FSVQwTWtCYXNNdy1qb0QxS0JmWUh5YUNMb2RBb0dGUHRVT2tGQVR1cXY0TkZtbDJkbEFKbEdLdzkxVnBNNl93OUM0elVZcEZfM0hkLXNCbw?oc=5",
+      "publisher": "증권플러스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
       "published": "2026-11-26T17:00:00+09:00",
       "time": "17:00",
       "date": "2026.11.26",
@@ -5648,6 +5666,26 @@
       ]
     },
     {
+      "title": "펩트론, 1개월 지속형 비만치료제 ‘PT403’ 해외 특허 취득",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5a2VvZGpxX0ZsVGJsTFcyOVpqRmI3WUpXM0lhVmk0TG4wTGViUUVuVm9WQ0MtUG16VkQ0UU5rUGM5ZE13TmFfYTQ2MTBkLVl2VHgwdW5EbGF0M19pZHV6aVJqWFE?oc=5",
+      "publisher": "메디포뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2025-01-23T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2025.01.23",
+      "year": 2025,
+      "category": "core",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": [
+        "peptron"
+      ]
+    },
+    {
       "title": "HLB제약, 펩트론 대항마?...특허 낸 장기지속형 기술 뜯어보니",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HbEd5amI3ZzdFWlNLb1lxOEo0UFBOWWtFU1hjTDVLMTBJZnBZZGs3eERRTjM2SVBWZTRKQVRaZG5xSnVsck50RC03enlrajBFdVRQRmRwVDJyNjMzTHFsLU1qa1dROUFzWWNWNWd3?oc=5",
@@ -5854,6 +5892,244 @@
       "companies": [
         "peptron"
       ]
+    },
+    {
+      "title": "배성재, 늦깎이 아빠의 육아 고충 \"잠 못 자..뒤늦게 인생 하드 모드\"",
+      "summary": "이어 \"아내가 못 먹게 뭐라고 하는 건 아니지만 집에 한 명이 또 있으니까 먹지 않게 되는 거다\"라며 \"결혼 전에 마운자로도 맞고 위고비도 맞았는데 별 효과가 없다가 결혼하니까 오히려 7kg 정도 빠졌다. 나이가 있다...",
+      "url": "https://www.starnewskorea.com/star/2026/12/27/2026122708544123736",
+      "publisher": "starnewskorea.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:14:00+09:00",
+      "time": "09:14",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "한미약품·한올바이오파마 등 K바이오, 내년 임상 성과 봇물",
+      "summary": "연초에는 동아에스티의 미국 관계사 메타비아가 비만·대사질환 치료제 'DA-1726'의 임상 1상 추가 분석 결과를 1월7~9일 미국 간질환 학술행사에서 공개한다. 1분기 최종 데이터를 확보하고 하반기 간질환 대상 2상에...",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90971",
+      "publisher": "press9.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:00:00+09:00",
+      "time": "09:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "“마운자로 부작용” 31기 옥순, 살 빼고 확 달라졌다…잘록 허리 ‘감...",
+      "summary": "앞서 옥순은 비만 치료제 마운자로를 한 달간 투약해 체중이 65㎏에서 61㎏으로 줄었다고 밝힌 바 있다. 다만 극심한 소화불량과 구토 증상으로 음식 섭취에 어려움을 겪으면서 4주 만에 투약을 중단했다고...",
+      "url": "https://www.sportsseoul.com/news/read/1658881?ref=naver",
+      "publisher": "sportsseoul.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:53:00+09:00",
+      "time": "08:53",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "Ozempic, Wegovy Among Medicare Drugs Getting Cheaper January 1: Full List",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDdvaGJVa0VCYm01N25QUFRwUS1kODdQVC1Cc3RzTHM1T0Y1RTlIZEhNZDRRYktqYXdNbGFra1pBd3NpVkJGM1pPVHhSOWRXWmlNNG9lbkNaNU9LQ1NBTE1XUXZGajVXVkZhc25QVzJvNG5nbXFLUUJJVTlycTlUaFNyXzF3dGtsVGd0dFNCZjFlSThTNHp0allvVEZLdlhYUkd2MDV6SXA?oc=5",
+      "publisher": "Newsweek",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T08:04:00+09:00",
+      "time": "08:04",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
+      "title": "[글로벌 바이오워치]美 바이오 IPO 부활…5년만에 최대",
+      "summary": "앞서 4월에는 비만 치료제 개발기업 카일레라 테라퓨틱스(Kailera Therapeutics)가 6억2500만달러를 조달하며... 코로나19 대유행 당시 전임상 단계의 초기 바이오벤처까지 잇따라 증시에 입성했던 것과 달리 올해는 임상...",
+      "url": "https://news.bizwatch.co.kr/article/healthcare/2026/12/24/0004",
+      "publisher": "bizwatch.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:00:00+09:00",
+      "time": "08:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[Who Is ?] 송근석 HK이노엔 대표이사 사장",
+      "summary": "HK이노엔은 GLP-1 계열 비만치료제의 국내 임상 3상을 진행하고 있다. 자가면역질환 치료제는 인체용 국내... HK이노엔은 2026년 6월 반려견 아토피 피부염 치료용 IN-115314 경구제의 국내 임상 3상을 마치고 품목허가를...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454901",
+      "publisher": "businesspost.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T07:02:00+09:00",
+      "time": "07:02",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
+      "summary": "위고비와 마운자로 등 비만치료제의 등장은 기존 다이어트 산업에도 새로운 변수가 되고 있다. 체중을... 의약품 시장조사업체 아이큐비아에 따르면 지난해 8월 국내에 출시된 마운자로의 올해 1~3분기 매출은...",
+      "url": "https://www.hankyung.com/article/202612249815i",
+      "publisher": "한국경제",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T06:01:00+09:00",
+      "time": "06:01",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권용훈의 트렌드워치]",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yelk4QWpYRW9MY3dObk5IMkljR0Z5dHZ6WWFHaExGdDFxVWVkaGQ1Ql92b0xnR2R1Yl9veWlQWERFWnRwMk5uOFlxTFNVcEdjemNKYXlmN053UQ?oc=5",
+      "publisher": "한국경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T06:00:03+09:00",
+      "time": "06:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "[제약공시 책갈피] 12월 4주차 - 일동제약·대원제약·ALB바이오 外",
+      "summary": "JW중외제약이 장기지속형 GLP-1 계열 제2형 당뇨병 치료제 '보팡글루타이드' 국내 3상을 승인받았다. 해당 신약은 2주 1회 투여로 복약 편의성을 높인 것이 특징이다. 회사는 비만 적응증 3상 승인 절차도 병행하고...",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425139",
+      "publisher": "메디파나뉴스",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T06:00:00+09:00",
+      "time": "06:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[시선집중] 시즈그룹 \"AI 공격에 중앙은행 결제망 하루 마비\"…2027년 이...",
+      "summary": "먹는 GLP-1이 부르는 식품 분할…승자는 의약품·단백질 대중시장용 경구 GLP-1 비만치료제가 완전히 주류가 되면 가공식품과 음료 수요가 타격을 받고, 스낵과 사탕류, 가당음료, 주류가 가장 큰 충격을 받는다는 것이...",
+      "url": "https://www.the-today.com/news/articleView.html?idxno=95764",
+      "publisher": "the-today.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T05:50:00+09:00",
+      "time": "05:50",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "68 deaths reported among GLP-1 users with pancreatitis, analysis finds",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRm5LTnZLVS1fUVMwVUxpeGt4VExuV0ItbEU1VG1lRUxaSTEzYXF6SFlrOWtXdG5vN3FFbXB5M2hxemNoNUY3S2gyeTRPSWJVNFk0Sy1EU2pUOFBjOWViTGx6RWVuTHpuMl9WSWxKSHVEbW1FNE1hM2lTWmtuZ2xaRWZuNXJ4czAzMHJpdTYtTdIBlAFBVV95cUxQMWxtTTVnbEVwU0NiSnZkNDg1RndNLUxUTXV0ek9OOUlqNk9iellIOW5NUVIwX2tUejV4MjQ2OHVZalhyT0VWMDJxRWNZOWVBODRsWEV1aHFrMVhON3IxcDc3N0x3VHJiLTVVcVgxYmtsSmlRUnk3RjRvNF92Vl8teVc2WXh6STAwVW9YcWtzcTliekxK?oc=5",
+      "publisher": "NewsNation",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T05:47:09+09:00",
+      "time": "05:47",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Weight-loss drugs sales up by 50% in a year in Ireland",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmFNTW5VUjlhcEk4dGxqZ3JHeDRDaWxWUXJSa1JZWk1LWUd0TGxodlR4aWdXVmZ2d0I1NHRFSnplVm9VNWJKWDlXY2RWbl9oX3RLSjlaaFBiTTdxd2dzNnUycl81UHdqQ0E4eFA5NGhtcnNDaWdES0NZRUctN296QVVJdkZVMmVsZ29xWkxWZWlaU1Q4eFplOFdyNjA1aHBySlJZM3l4OXR4OEVOS0dINHRLWGd6Rzc0?oc=5",
+      "publisher": "The Times",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T05:00:00+09:00",
+      "time": "05:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Oral GLP-1s Could Reshape European Food Market",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1Z1bkN4eXJtZVZmUm4taXZ1S1ZtTndNYUswQzRNQ0xaQXVZUzBvSFc0WDlwSzNYbkExcC1VMG1DLU5qM3ViM3VZOGVSOEh2b3hrZVNGREhlbWFRZnlNck52WVIteHdzd3VIS2hGR3RSTjhfZzZBZW1rOTVPNXhmYUd6a1M4YXBvUmdtYTE5RUk?oc=5",
+      "publisher": "Briefs Finance",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T03:08:00+09:00",
+      "time": "03:08",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Mounjaro Linked To Lower Risks Of Heart Attacks And Serious Infections, Study Finds",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaG1hT25RcHFIeDZTTHNGeUJQaFpvRno0Mm82ekJESEZyOHAySVBzRi1NdWt2SUFSb2RrNDMtdDV4UWV3TGh3NnowVktzSlBxbkVUN1V1Q1c4Ujh0TUt3Ul9iWGp2SURQbC13dTg3eTlSdTdUNUJMX0loWnp5MFdIZUwxODJjU256TlpBNVJQdDE1QlU1WHpnVlJhNjI4NUU2cVA2TTRXd0dGRFAzelRCWU1R?oc=5",
+      "publisher": "Yahoo Health",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-26T23:45:00+09:00",
+      "time": "23:45",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
     },
     {
       "title": "GLP-1 price changes are coming — here’s what to know before Jan. 1",
@@ -7809,6 +8085,22 @@
       "companies": []
     },
     {
+      "title": "GLP-1 pill vs. injection for weight loss: What to know",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZEJCbGpiYk5mUWkzSDV6RW1CaVFTb2lPVFZPMGhzLVZaaTRlZ2wwemc0Y204eGFlcXVlWUpiZmxtOWZ0R0o0VExfaUYtUkdpSFhzRElSZzg4OTVudjJhTHI2eVY3Q2F3Nlp4SHJPdUJSRWZsWnN6bg?oc=5",
+      "publisher": "Mayo Clinic Press",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-24T06:12:33+09:00",
+      "time": "06:12",
+      "date": "2026.12.24",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "당뇨병에서도 'GLP-1 천하' 재확인…인슐린보다 우선 권고",
       "summary": "특히 중증 고혈당이 없는 제2형 당뇨병 환자에게 인슐린보다 GLP-1 수용체 작용제(GLP-1 RA)를 우선하도록 명시하고, 비만 동반 환자에게는 노보 노디스크제약의 세마글루타이드(오젬픽)와 한국릴리의 터제파타이드...",
       "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81992",
@@ -8317,6 +8609,22 @@
       "companies": []
     },
     {
+      "title": "Why Are All-You-Can-Eat Buffets Thriving in the Age of GLP-1s?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFhIU1RSNUk4MC1UR2JqQnBhZ1dmYnJOLVpVLVZ4UmZNU0hZUWlQaGtwdEI5LU9xeVNfbDkwNWVTY2UwTUU3UUp3OFNqMWFXamhZVzNsUjFfblk0NGhuNlJISWlfYzNySlNHQTMtQjZmTHdUV3VXeDRRQVhLTzBqVE1uaVlMcGV5N0pjVzRlQ3FxT2dlVzJHUFl0eDltbGRCYmhhcWdfU0g0R3N0RmRJeGl2bWYtZE1OcnRRaFozRQ?oc=5",
+      "publisher": "Bloomberg.com",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-23T14:15:00+09:00",
+      "time": "14:15",
+      "date": "2026.12.23",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Using cannabis with Ozempic may make edible effects harder to predict, doctors warn",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0dVVsbUxSXzRxRmV4d09GaG5BVm9LaU9WOHlKZ3RTVXFFbWs3V205NnJUMDBiZGpMcDlPa0c2UXM3eVBBWnlreExicXJZdDhhZ1VpQWhZQW0tSElZZEwxZW1NZlNrOU5RZ0lxYk5aTXVUdlFiSFJr?oc=5",
@@ -8588,6 +8896,22 @@
       "pipelines": [
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "GLP-1, 안과 합병증 위험 높이지 않는다",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSDA0bWNCcW14OENWZVZOZGIxTFdhd2FNRFQ4bkFHRmhudkMyRWlUMGNMWm5uVEgxWHpmSnpYdElaWVBvR01ZZHR1V3VpR0ItdHlLeThzMkdPUllqZ3FPazl5cDJuUkdEZTZQUkNMczdpUQ?oc=5",
+      "publisher": "의협신문",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-23T10:42:00+09:00",
+      "time": "10:42",
+      "date": "2026.12.23",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -8901,6 +9225,41 @@
       "pipelines": [
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "위고비·마운자로 반년 처방 186만 건…감량 이후의 치료비 부담 [한국인의 건강 트렌드②]",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsaWlHSG9FRnFaVHJQeUNYV1BTRHFJMWZUVGlYSVBxN2lGQzRPRHh3THRPT2pzUDcyamNjYW1uSnhoOGdvTS0wR2VDczZjczhYV1hqVVlSOW9tSkpPWGExTHh0LUpMTkRBTVpWMU9RVVA?oc=5",
+      "publisher": "케이트렌디뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-23T00:18:53+09:00",
+      "time": "00:18",
+      "date": "2026.12.23",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
+      "title": "셀트리온, 4중 작용 비만치료제 美 임상신청 1월로 앞당겨",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyY095S3kxTDRSMEtnY1VPNjZfWUtBak8yd0F2SlFSUTI2S0lnUklESDJuV1BzeUxJYkZ4am9zRnRaeUF6MW0wamdrLWtPVzdSdDVOUEVlR2Y5VjlKYy1WZk5RN3Z3U1Z1U2lrMXhsZHc?oc=5",
+      "publisher": "비즈트리뷴",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-22T21:59:41+09:00",
+      "time": "21:59",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -9236,6 +9595,22 @@
       "companies": []
     },
     {
+      "title": "셀트리온, 4중 작용 비만신약 美 임상 신청 앞당긴다",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96UVpqUWlRSHZmaEc2UFVhLTdNdHUtMnl2NkdsbWRQVHUxMUlTMUpHbVR2a3pmN0ZPcDNucUtyNmJiWGtZaVNNOEVnYWYwRUlfZmQ5dXBzVVJqM2ZMZkRuQUtRUUNGZw?oc=5",
+      "publisher": "PRESS9",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-22T15:05:55+09:00",
+      "time": "15:05",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "셀트리온, 4중 작용 비만치료제 임상 속도…내년 1월 美 IND 제출",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMmRRNzlKR1VvQWNsWUZoTTA0OXl2bW1SZ0E5dDA0T1JEYktvNC1PYVNTdTEzcGhPRVNySTVvRlBzYTE5cnF3WEFiWE16aXlDRUxGRGV3MHMxOEg4aU1EdE5ETTVXcmczUFJDdGp4NWg?oc=5",
@@ -9402,6 +9777,22 @@
       ]
     },
     {
+      "title": "셀트리온, 차세대 비만치료제 임상 진입 속도… 4중 작용 신약 1월 FDA 신청",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FbzdiYmNobUE3bGZhRlk5cE1XRl9SVEVqZWNCWTFJXzg5NGtoVThrX0tBNnc3T1dUSjNsTjRFOXAyc0lfeFFVZEV6cU5mN2FEUmJnUTNORDNuUjFlcklzR240NVdmNGd1blBtUmEtdW0?oc=5",
+      "publisher": "Korea IT Times",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-22T12:10:00+09:00",
+      "time": "12:10",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "[송년특집] \"항암부터 비만까지\" 세계 학회서 선보인 국내 제약사 신약...",
       "summary": "비만 분야에서는 동아ST 관계사 메타비아가 DA-1726 투여 후 체중과 간 지표의 변화를 발표했으며, 중국 사이윈드는 HK이노엔이 도입한 에크노글루타이드와 세마글루티드를 직접 비교한 임상2상 결과를 발표했다....",
       "url": "https://www.monews.co.kr/news/articleView.html?idxno=416562",
@@ -9510,6 +9901,38 @@
         "PT403",
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "셀트리온 '4중 작용 비만치료제 美 임상계획 1월 제출'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFOXA2dVhwMHBLcU04dHNrc1VvSjNlYzQ5bzRVQlJfR2xyWl9Nal8tRUo0NjNQYnM0V3QxbWhHZGE1VEVzV0JLeERUeVdlOFEydGtBbjJnc1NzbGJOcUhNeU5LcUxGOEV5WTEyTm9Lb9IBc0FVX3lxTE5NNDhNbTdjSEVGVjBuSU9aQlpDbmEzZ3VnQlp2d0U0R3BNOEtQZUZ0VFNZSzRGakZ0MUNDeHZXaTRReEdTeGpTQklNSUNTcnNHSThkRVRXdmlEOS1wWC01djkzU3RZclVrcWh1a1NMUXZUeE0?oc=5",
+      "publisher": "데일리한국",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-22T11:39:02+09:00",
+      "time": "11:39",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "셀트리온 \"비만신약후보 독성시험 마쳐…1월 FDA에 임상 신청\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tWkVic3RETE9RbXROSTI2T2ZTNWROTzJENm9Wc3lTaVNJN3A4QW1rTG1Zbk93am1tUU5nVmVlNlB5WDZlNFd1RVJHWFRfU3JsdWhURk1jOTktenPSAWBBVV95cUxOSmMyWW1fVEVhekd0a2xzU01NQ0R3OWNzbFM1TkZnb1U2aVZ1cUtuTURYUW5jYUI4czJLRGZ6cy1pV3ZaYm1EdXNGYy1Pa1dBMU5RejhjS01XNG9LbjgxYjc?oc=5",
+      "publisher": "연합뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-22T11:28:52+09:00",
+      "time": "11:28",
+      "date": "2026.12.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -12100,6 +12523,25 @@
       ]
     },
     {
+      "title": "수술 전 위고비·마운자로 투여 사실 알리지 않으면··· 음식물 역류 위험 있어요",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JREJTeDV5a01QSFBLRWxqUXpUN0l0VWd4dVNTVzg4aXctYnQ4Ukt3WVhrd21LYUFFUHhKNU8xNXJWUUFBZGF1QVZXVU1VWGhKVW5hX1NBb2h1QdIBX0FVX3lxTE5qRVpIMXpFUklWcTVmX0xLUHpYejRmRmFfZ1NHM1JuZHh2THBsbV9OTm9UX1BoejB4OVA5Rm9oY08wNUliOEEtNl9YZU0yQWlYd210WF9JRFRZNGozc0JV?oc=5",
+      "publisher": "경향신문",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-11T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.11",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
       "title": "“‘마운자로’ 게 섯거라! 차세대 비만약 후보, 80주에 30kg 싹둑”… 부작용은 없나",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLbFlqN1l4eDlfMG0zOUtFWDc1MG5KdkdyZWE5cnB6LTNWRGpJN0E5eU0xQ2p2ZVhlSUlaUjRodjNPZUxqbF9MSWdJLS1KZS1HU1lqQmgwTVJicllJN25TbUdYMExPaEMySHc?oc=5",
@@ -13941,6 +14383,24 @@
       ]
     },
     {
+      "title": "The FDA Just Approved a Higher Max Dose of the Ozempic Pill",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYl92QXhkalVXOGFSZHhoUVFvaXRYSzFvN1NUN2s2dnAxQ3UwLTRzbDVoSFdFUW5kMlEyalFDbzczSTJjVnRhaXFfWFVBQ2dIS3AyanRYVHRxX2R4U0NnOGF1SXNvdllnd0xiZlA2VVU5RWRvVjBEOS1YYUw1SkFiTm02OTk0MVRxbzNZaG9USjAzSUE?oc=5",
+      "publisher": "Everyday Health",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-03T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.03",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
       "title": "쓰고 남은 위고비 마운자로 어디에 버릴까…\"폐의약품 수거함에\"",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BQ2NhVjU5VU8wNmY1WTdoTWJnRW9xM3htRy1MYVZDZF9pUlYtVFYxWTdMYVFJN28zV1REb2NKMUt3NUtVaDZ1dFVkTzRPYUJpcHpTZklBS1dmY3fSAWBBVV95cUxNbHVvOGNPSVdmNEc3WUdCN2JOa0F2cHd1UGNWb3ZQQnBCcW1Za1ZFMm84RnRqamRLTWJjT1hpZENHQ0tWbFEzLWRheFMwdS14aU52QVdtRVlpcGQwNkU5OXE?oc=5",
@@ -14244,6 +14704,24 @@
       "companies": []
     },
     {
+      "title": "마운자로, 한국선 80만 원인데 일본선 30만 원... 왜?",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVJlWVZ2S1RnRmtMTjlaSnN1Y1FObGh5VWJFZ1R5UVlSdVlRcmtnMFR0bDd2UmkzWVdRQ2ozWG80a0tPNnVGQmNOeW5MSWxPWVdVbThid1ZhTDNTbmRqamRIRDkwQ1lQdldsNkR2dmlSUkxxNXVOWC1odTlSMGxicXBuTQ?oc=5",
+      "publisher": "조선일보",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-30T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
       "title": "GLP-1 patients who lost eyesight say weight loss was not worth the price",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTFabTVCZmhsREFhaEsxWTJOZVM2dXpPMllMTEZFeXJzdy05dHF1d1FjYmZmV3ZJOEpJM09TNHAzRFlyTWJfN09ZOU56STJMM2xKek9rUnREZG5sVmdHcDY1cGx0cG5WWkhxNWQ5LUFnUmhZNWZXQUFfUXFmQlVERV9sYWVnSU9RcjUzR3hqRUNQVzg4UzhKdFhwUWp4MktTX09zSmVhS1hZWDZyR05DUENQYmUtSlRXeUZQZ0VNRDVtZw?oc=5",
@@ -14429,6 +14907,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "드림씨아이에스 도입 'BGM0504', 中 3상 세마글루티드 대비 우월성",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvUTV0cXUtWm5FUEhnT3lIMmRUWVdvMW5pUlRwQTVFS2lqeTZuQVlJUlVEci1QSk9xTVlVS1Byd2dWOFU1dEJxY0FSWnpDRDBKWnJKeVRTX0Vjd1JDaWVrVVh3Rkc4b1ZxMHViUmo2NXZLUQ?oc=5",
+      "publisher": "메디코파마",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-26T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -15771,6 +16267,24 @@
       "companies": []
     },
     {
+      "title": "Effects of semaglutide on kidney disease in type 2 diabetes: a randomized placebo-controlled trial",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMFZhelBpd01ycnl3YW1BbXpDYUhISlpHNUhhRXdWZTI4UE5JeV9ydmhsTWx3WVBvTW83MmV4SHBZdkFOeDVmcEtIbTFFVkVmUFhrWmpqSVpiRjBzR2Ew?oc=5",
+      "publisher": "Nature",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-10-01T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
       "title": "Common Mistakes With Oral GLP-1 Medications",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU213ZHAyY0p1YmpSWGZVSV9PZWNxRWw2TlNMeTFfNGdPTnJoZll1bE9YbFNKemFJSlpzMm50RVpWNUFnTTdCRjNzbXdDOEtDbjNWN08zVC1mcXB6dTZBWTVmSVhMRnAxM0RaaXBKT1FQTGV0bXdZUllBbVRqRk11MWpqMzIwcDFSdWYzU0xpTTdqTWhYeUE?oc=5",
@@ -16068,6 +16582,22 @@
         "PT403",
         "PT404"
       ],
+      "companies": []
+    },
+    {
+      "title": "일동제약, 경구용 GLP-1 비만치료제 파트너링 ‘가을 윤곽’",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YU2RSWUtYQUVkWkgzWVpCaDZBWTQwdl9tN3JpdjJ3Y0xpU0lLbjdtb3F5bC1sRllsUTAyNE1nN09hQzhyS1JTSFZqY2trMWxhN0hmRmhHbV9MeXd3VWlnWEJmeko4dlE?oc=5",
+      "publisher": "한국식품의약신문",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-09-09T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.09.09",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -16501,6 +17031,24 @@
       "companies": []
     },
     {
+      "title": "Effect of Semaglutide on the Inflammatory Biomarker High-Sensitivity CRP in Patients With Established Cardiovascular Disease and Overweight or Obesity in SELECT: A Prespecified Secondary Analysis",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JSnB4SHVHbmstbWZUU0pzcGFYUTR1LXRvUVdfekthUWI4SU9WUHdPR1l4YThKSHNFUWlWZnRuNDBpdFQ3Y0ltZ1BCX29TU1NlenBXVWpvdXNpbktNbHFkVWV3RkpNeW9IbFRrNXNBelJNNEU?oc=5",
+      "publisher": "American Heart Association Journals",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-08-18T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.08.18",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
+      "companies": []
+    },
+    {
       "title": "Oral nonpeptide GLP-1 receptor agonist VCT220 for obesity treatment: a randomized, double-blind, phase II trial",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84WGN2b04tdUNZdkw4Vmx4Y1phcHFwczNXdFZNVXRwN3Y1X25BZTlhTWw4RGVoOEFpNUNQbWtFNG0xdjhneXZOR1pseHhPdThtektSdG9jUmZxZjlTMS04?oc=5",
@@ -16919,6 +17467,24 @@
       "companies": []
     },
     {
+      "title": "Tirzepatide Regulates Pacemaker Function by Modulating cAMP and Calcium Dynamics in Human Sinoatrial Node Cells",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LY3JZaTRUQUNLekZET0p3dUxMUENRdUVZNGIzeHVHUnRYcmVyQ0lMOHlBZHRmNU1IRzRXMmZrSGI3NjNQWjBJNEpOUkVmT2VxTm1kRnZ6eFYyd2ZNQjJFbU9WWEItV1R3T0dwTGp1dkY0aU0?oc=5",
+      "publisher": "American Heart Association Journals",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-06-22T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.06.22",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
+      "companies": []
+    },
+    {
       "title": "비만치료제 3종 비교했더니...체중 감량은 티르제파타이드의 젭바운드ㆍ마운자로가 가장 강력",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLRjdoNUxGc2pMSWpaZG9VaEtqSmlGcWJjUzhIenNmWk1YaGZLSEpyaTBsamQxZU5RS1lkaGxZWnVuZVpiTGpTNVZGTWdXWUpVV0FiZVRLSEVqbmFuRkV6OXBMSjZxT0RVRUs2eQ?oc=5",
@@ -17272,6 +17838,24 @@
       "category": "obesity",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "한미약품 이익 두 배 육박…5대 제약사, 영업익 1조 시대 여나",
+      "summary": "한미약품은 올해 일라이 릴리(선급금 7500만 달러), 제넨텍(1억9000만 달러), 바이오마린(3500만 달러)과 신약 기술이전 계약을 체결했다. 이 가운데 일라이 릴리 선급금은 2분기 실적에 이미 반영됐다. 제넨텍...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438922",
+      "publisher": "daily.hankooki.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T10:00:00+09:00",
+      "time": "10:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "npr",
+      "pipelines": [],
+      "companies": [
+        "lilly"
+      ]
     },
     {
       "title": "[MD 포커스] K-바이오 기술수출 2년 연속 20조원…‘빅딜’이 만든 착시",
@@ -18853,6 +19437,22 @@
       "pipelines": [
         "PND3174"
       ],
+      "companies": []
+    },
+    {
+      "title": "한미약품·GC녹십자, 바이오마린과 파브리병 치료제 후보물질 독점 계약 체결",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NVUFfcWdwN1c4czZtREhhcDN1YnF3dFdVd3c5OGk3TzJ3NllfNkdPVW1vU3p2MGpjS3VWWU9wcGNGWEhRUWpXRFRCNS15T3ZZaThBelFVekFUR2VWZjI2NkFHZG84MmhVR3g5NGhVa3Rvdw?oc=5",
+      "publisher": "오피니언뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-30T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.30",
+      "year": 2026,
+      "category": "npr",
+      "pipelines": [],
       "companies": []
     },
     {
@@ -21140,6 +21740,24 @@
       "companies": []
     },
     {
+      "title": "Transcon CNP Shows Durable Benefits in Achondroplasia Study",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbC1qY3lFNWZ6ZHFQellCMy14LW51VXRLVTdiNnotUm9keFoxQnozbXZJTS00UEUwbGlzdTh6eE4xT0syTTRaelpnZDNCLURuNU9zcFFVM2lhcUJYQzgzQ2NmanAxallfTVlWR2l6cXdIcW9QY0xJcVVOYzg4anZtbzN4LW5KOXROUEFPcnRhTERUc0UxcS1DaGd5TXhmdXVRa01VR3RR?oc=5",
+      "publisher": "The Clinical Trial Vanguard",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-03-18T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.03.18",
+      "year": 2026,
+      "category": "npr",
+      "pipelines": [
+        "PND3174"
+      ],
+      "companies": []
+    },
+    {
       "title": "BioMarin discontinues dosing in certain Voxzogo trials after safety concern",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWUFSQWxqSlJZUEJjRFFFV0dCOVVROVZxbU13MUdHTThweDhvRWhXX0oxSWozWnRhd1NQc3ZGNXVuMUtJOVJxMlk4b1o5ZWNhRkE4TUhQUGZDUGhmX29fb0c2NXFmUUpqUnFsUVgzbUhEZ1dtVThjaTRuaWc3ZlJNNlZzOUJaclNJMWFMbFhjdHRaWG5HQlNQLVpEclJmY19IaWhyc0NFOTFYejRjNDJWemdRdGVrUVl5?oc=5",
@@ -22260,6 +22878,42 @@
       "companies": []
     },
     {
+      "title": "식약처, 소아 연골무형성증 희귀약 허가",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HQlA3azVnWWo2b0tjSmVpdElxNkFYVmRpY1JmWXcwTTZyYjJFZ1RwY0N6a1NrWHBuY2tHLUF0dlQ1bkM2MWNKTXJ0TkNFenBqZlpfR0NLd2k3Z3Zfd21JNDB4TVRETHM?oc=5",
+      "publisher": "dhns.co.kr",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2024-12-31T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2024.12.31",
+      "year": 2024,
+      "category": "npr",
+      "pipelines": [
+        "PND3174"
+      ],
+      "companies": []
+    },
+    {
+      "title": "식약처, 삼오제약 수입 희귀의약품 '복스조고' 허가",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTVUFmN0dFeFh1TFhaVlhmck1OcXg5QUQ3aHFQWU96WTU5TFNwSl90UkRUTmQtV2JiZXBockd3N040b2t0TjBXNkVBcmhxMENVckdMMlNUWm9VamVLcC05dkU3bmFpcERoRFlvSUhYX1B2Qkl0WGfSAXpBVV95cUxQeEo4V3RScUdrQzYtbEZ6YmY3eExFeGN0cHZyaEFMQmc3WVRva1hfWEZUY1VYV2YwMUNyeDdhSlMzZ1NqS1I5UXB6YjdQQTFGSWNyLVlJM0cwbkZJYlRaMU1mVml2bDVNV09UazlsT1d6TmYxalNPVmpkZw?oc=5",
+      "publisher": "그린포스트코리아",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2024-12-31T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2024.12.31",
+      "year": 2024,
+      "category": "npr",
+      "pipelines": [
+        "PND3174"
+      ],
+      "companies": []
+    },
+    {
       "title": "Cardiac cGMP Regulation and Therapeutic Applications | Hypertension",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YcHZWcGRfMGhiRTE2ZXN5MEZDQndfTTFySmpGaklBWFNjSjYtQkxMWlVBM3NuamxIdTNDZHlRNWtWTnItOS1NVVRqbHAxUXJnREo5cHJQVVBoQkhRT3pvcFhEaTBpUEx3MzU2Vmx3SE10UFU?oc=5",
@@ -22472,6 +23126,24 @@
       "published": "2023-10-29T16:00:00+09:00",
       "time": "16:00",
       "date": "2023.10.29",
+      "year": 2023,
+      "category": "npr",
+      "pipelines": [
+        "PND3174"
+      ],
+      "companies": []
+    },
+    {
+      "title": "연골무형성증치료제 복스조고 전연령 FDA 적응증 확대",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VWTlway1oUXJGdGxxUWpvLVROMlBFeVFDaWRnZThKQWtJdXlsS0puMHZsUTM2S29ieWIzRGVSdUtleDZzLUpmNGltNHJJRzhXYi1JMHhCYkJNcWpRdzZHY18wQUJDRjZ3d0NzRlpQTQ?oc=5",
+      "publisher": "뉴스더보이스헬스케어",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2023-10-25T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2023.10.25",
       "year": 2023,
       "category": "npr",
       "pipelines": [
@@ -23282,6 +23954,22 @@
       "companies": [
         "g2gbio"
       ]
+    },
+    {
+      "title": "D&D Pharmatech Inc. (347850.KQ) Stock Price, News, Quote & History",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VQTY2MHR4eWZZS2FiNXlCZWo2T2szdXFNa09QNEV3eFZnelAzdHpOSkE3eHB0bDRyOVN0ZWJ3aHpYUkJjZHZHdXZ0ai1SM0xxYzJfNUVMd1Q?oc=5",
+      "publisher": "Yahoo! Finance Canada",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-24T15:30:11+09:00",
+      "time": "15:30",
+      "date": "2026.12.24",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
     },
     {
       "title": "지투지바이오 4만9400원…메타바이오메드 공개매수 미달로 종료",
@@ -24298,6 +24986,24 @@
       ]
     },
     {
+      "title": "지투지바이오, 메타바이오메드 공개매수 불발…\"플랫폼 사업 영향 無\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90WXdBaTc2UzIyZjc3UjFDZTZRQkU2Z3B4NjdOQU95YVZkRHo1RTRKOTRobnRVZnhWWnlMV3VSdldtaldrcVZ4QjhLM01NU3JqWVlaVnNkUTJacjM5RVpzWDdKQ0s2UWJ0QWfSAW9BVV95cUxPTVl5VlV5NWRaaUZ0bHhXcl9VR1JNZ1JSZUw5ajlFOVlPUnQxa1E4VFFKbV9JREFIY1FEbW0zbEtqbkh4aDJsNmlKaHlraVlvYmpPSDZmeEJsUGljZXZtTFUySGVrM0hHb2txd013THM?oc=5",
+      "publisher": "머니투데이",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-23T08:15:09+09:00",
+      "time": "08:15",
+      "date": "2026.12.23",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
       "title": "지투지바이오, 메타바이오메드 공개매수 예정된 실패...202주 응모 그쳐",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40QnZLcWc4dm4wa0U1Ym1WMXhDVnpyR2Z3RHltOWtIWlNHdkJXZ3NnaFBkQTFERl9jODhBRjhHVlM3d2tIU25TbVg4b1laWFRxbVdHWWVrUlBvUWVzTWt3?oc=5",
@@ -25086,6 +25792,24 @@
       ]
     },
     {
+      "title": "인벤티지랩, 美 전문매체에 마이크로플루이딕 기반 플랫폼 기술백서 발간",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VQkJKTlVGeXp4RG8wTlNKbFVtUWpIV2I3dXdoYWRZTGhaNlQzYzlQZFdEWGJzRGlHSGxEV1E1R0w3a0Z3QTIyYlZXTTJtdkYyaTBSVEZXNVBiQ2dmUHFQaThORHFSREY5S2U1QkpBRzA?oc=5",
+      "publisher": "프라임경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-21T08:14:27+09:00",
+      "time": "08:14",
+      "date": "2026.12.21",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "인벤티지랩, 장기지속형 주사제 대량생산 기술 공개",
       "summary": "약물전달 플랫폼 기업 인벤티지랩(대표 김주희)이 장기지속형 주사제와 초고농축 피하주사(SC) 제형 플랫폼의 글로벌 사업화에 속도를 내고 있다. 인벤티지랩은 미세유체칩 기반 장기지속형 주사제 플랫폼 'IVL...",
       "url": "https://www.medipana.com/news/articleView.html?idxno=424649",
@@ -25598,6 +26322,24 @@
       "companies": []
     },
     {
+      "title": "지투지바이오 \"도네페질 치매 주사제 ‘8주 1회’ 가능성도 확인\" 임상 결과 첫 공개",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zXzZuWDFQQkVWbVJKY1pzVV9JalNVckoyUFJhN1c4blZyZTNBWnRyN0JaNGRWODFkNllwTm1NZ0xZTV96OEdzUzFGSWdGUXdhSm94NGwzX1JjaGw5NEIwSGJtamtlQQ?oc=5",
+      "publisher": "약업닷컴",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-12T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.12",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
       "title": "'반년 새 시총 3.5조 증발' 디앤디파마텍, MASH 신약으로 돌파구 찾나",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdmxFcE5Ndi1OQ2MxTWxReE1CdkJIcENHNFFWMEJoUENEanVvWTdocjBjSFJ0ZXlGa3BzRFB3MFNUaEJJYVBuNWc0czYyWmp3OWw4S1VuV1RhLW9NSkJSSjhFcDBXcjhEVXhCWWtsanJOY1ZRcEdBa1NVa9IBgAFBVV95cUxQX0pFZ1RRRmlpeHpIWG1IcjJLc0x4STM2QWZ3Vll0eE1TZ3ZaZTRZQkZuTzFUWi1QeFdIV3RxZEJCWXU2ZzBvaG1ScnBJZTJldmNMRW9BelAtekI4LXVLV0t6YlFGb1g0bTJmQWZYcWVzQ1VLMVMtM1JOR2VZUHVMTQ?oc=5",
@@ -26054,6 +26796,24 @@
       "companies": []
     },
     {
+      "title": "공개매수 꺼내든 지투지바이오, '알짜' 메타바이오 인수 셈법",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkcUdNWnlVV241TDB2OXpDbk9TbTJPbzdlaENUZVVxMFlvOEQtNVc3U2owNU1KS3FSMHFKS0FNOFFTcm01Wmhab082Z0o5WDZmMXFNblZrZXN6bEo2RHNrVTB4QXhrTUJSWmUtMzgyUQ?oc=5",
+      "publisher": "비즈워치",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-09T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.09",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
       "title": "[단독] 메타바이오메드 사장 \"세계 7곳뿐인 원천기술 보유…지투지 공개...",
       "summary": "오 사장은 “지투지바이오가 약물전달시스템(DDS)에 필요한 미립구의 조건을 제시하고 공동개발을 제안했다면 공급사로 참여할 의향이 있었다”며 “원료 확보가 목적이라면 맞춤형 소재 개발과 공급계약을 통해서도...",
       "url": "https://www.hankyung.com/article/202612073704i",
@@ -26160,6 +26920,24 @@
       ]
     },
     {
+      "title": "G2GBIO to Transfer Additional Long-Acting Metabolic Treatment Technology to Samsung Bioepis",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44WE9WTlNHLWQ4bVhlVHRNMlM5ZHNRWWxId0VfUUlVRmJibXRpRzRNR1ZCTFV4eG00aEphdlZnTmNVUGxkMmx4TWNlSQ?oc=5",
+      "publisher": "매일경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-07T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.07",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
       "title": "지투지바이오, 삼성바이오에피스에 추가 기술 이전",
       "summary": "해당 플랫폼은 PLA·PLGA 고분자로 만든 미세 입자에 약물을 담아 체내에서 서서히 방출되게 하는 미립구 기술이다. 한편 충북 오송에 본사를 둔 지투지바이오와 메타바이오메드의 경영권 다툼이 격화하고 있다. 바이오...",
       "url": "http://www.cctimes.kr/news/articleView.html?idxno=940960",
@@ -26187,6 +26965,24 @@
       "region": "kr",
       "published": "2026-12-07T10:16:00+09:00",
       "time": "10:16",
+      "date": "2026.12.07",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
+      "title": "G2GBIO grants Samsung Bioepis additional licensing option for metabolic disease treatment",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54a3YtSlJWc29ObjVXR0daaTBybGNmTW5ZT0dEUDRXZVJYYzFmemp6dGZSOXdWT1dlakVhRmZrOWpPOHVhcHlycEd6Nm5jeHVTa2FhV3RpdV8waHNlUHRyYU4xZldiN3FWNkdldmZR?oc=5",
+      "publisher": "머니투데이",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-07T09:53:07+09:00",
+      "time": "09:53",
       "date": "2026.12.07",
       "year": 2026,
       "category": "platform",
@@ -26369,6 +27165,24 @@
       "pipelines": [],
       "companies": [
         "g2gbio"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 약물중독 치료제 연구 국제학술지 게재",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KcHh4YjRIcHJzU0xNa3M1UnJwUkxENExBSEc2UUFVdk5jdkxVel9BVFV1Umtac0E5b05DYk1XMlNkWXZFUjZnT25PYzE5d2JiS3BPX1ZoRjFQUnQtdC0tbw?oc=5",
+      "publisher": "뉴스1",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-03T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.03",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
       ]
     },
     {
@@ -26670,6 +27484,24 @@
       "companies": []
     },
     {
+      "title": "종근당·인벤티지랩, 월 1회 치매치료제 국내 1상 채비",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jdFlZVW9iRnlYUXZNeWkyWklxSldJWE1ieGMteng4bTRiY1hwUUFqOGxvdk9CU01CaU1EWnpsekk1RnBaVGZxSlFHTkZRU3R3Q2xLMF84UDlxQXdWU3E0bHdTWlBoLVVCTzBkRk9TWTBNdw?oc=5",
+      "publisher": "메디코파마",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-30T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.30",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "[제약업계 소식] 11월 30일",
       "summary": "마라톤 완주 후 중등도 이상의 근육통을 경험한 성인을 대상으로 한 연구에서는 아세트아미노펜 서방형... 자스타프라잔 주사제 임상 3상 첫 환자 투여를 시작했다. 온코닉테라퓨틱스는 인도, 멕시코 등 중남미 국가와...",
       "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241329",
@@ -26790,6 +27622,24 @@
       "companies": []
     },
     {
+      "title": "2026's Game-Changer: Inventage Lab's BioFluidic Technology Revolutionizes Antibody Drug Administration",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvVVZ0YWpEMlhpTHVJVE9CMzB0ZEYwMVdSOWpOWGREdkduSF93ZkVSdi1NWFNwUUNhZkxoejQtZURjejJKZlVNNFdhTS1MdjI1TkRYQQ?oc=5",
+      "publisher": "뉴스1",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-11-27T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.27",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "Novo secures €1.17bn long-acting injectable deal with Nanexa",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0oxQkpjTGgtUW5hVWpuZDQ3MTZCQ2pBQ0N5ekU2cWdmdnZ2bnVoVE1sd0ZFY1JHZHEydzhUTl81dXJjejZrTElvb3RxQmFNeTdCa1JiNlV4TWpVWU9wbkhLZjVCSTBJVm9NRlIwelQ0aDV4UFFQVktUWUtaR0Nrc05NOU5fQnBCZzMzVTd5MDIzT1BCRVhYMVgwclktaGxGUHVrMHI5MWNadFlYVm8zWFJ4T1ZBMlVPSDN1Yw?oc=5",
@@ -26838,6 +27688,24 @@
       "category": "platform",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "인벤티지랩, 'IVL4002' 연구 국제학술지 게재 승인",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SSlpHZUNkTEdOWUtrUXBNaWNKdnN2TERJdUxrYjFIbXhoVTdBSGdoR3ZpMmR6dVF6UGFNcUFWVlg3bktZXzlBcTRkSFlRSnFsdVVZVjFHdnFaak5UYUNaNzExNW42bVNoS3VV?oc=5",
+      "publisher": "히트뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-23T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.23",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
     },
     {
       "title": "인벤티지랩, 다발성경화증 치료제 'IVL4002' 임상 2상 준비…비임상 연구...",
@@ -26962,6 +27830,42 @@
       "category": "platform",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "인벤티지랩, 고농축 SC 플랫폼 올해만 MTA 6건…“‘패러다임 엑스’ 첫 공개”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45TmVxM3E3X2txYTJUUFM4N2pzbXFvS19TcEdSMWVoSXFzZXpwNmxJbkZYejZiSlVUb0ZuUWZldkNwS2lNMjdFZnlYU0k3Y0c0OEQ3UEhEOHpvRGQ3andjamlTZnc3ZmdnRFAyVNIBcEFVX3lxTE9sY1B0dVR0Tlg1dW5hWVpHSXUwNWNPWWFRemlWRHpPQ3EtTGdFeFpyOHVveGt4Tzd4YmdFWU9pbldRRWYyT3d2Y1RsU25sQlhfU2R1cEV6aDEtWTZiQ0JzY08yVDl3UkhhS2ROWjhpdzc?oc=5",
+      "publisher": "더바이오",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-18T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.18",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
+      "title": "﻿﻿Inventage Lab signs 6 MTAs for high-concentration SC platform this year alone – “‘Paradigm X’ unveiled for the first time”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04ckJxTXM3TXVDc3VPVEx0QS05T1VJRWs5d0NiZUtnXzlfaGRiYTd4a2xSZUlPVGRfRXVYa290ZFhNaGRCMFJVYUg0Tzg1M3htcDU5cWdXNU92eVVQeXBxME9vOXl1bm5uYTduSNIBcEFVX3lxTE9sWkRUQmtFOGdhelBRMVBwUzRtdDQyWk16cUIxcTJBUUg5V3IzNWE4RkFuNHlNaWVLQjRZSWhocFpzYVdEQUc1NDdlbzNFRk4waGNRRFJIM0c0YU53cTRuZ1NrSXREMkZyck9iTzV2RHI?oc=5",
+      "publisher": "더바이오",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-11-18T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.18",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
     },
     {
       "title": "제약업계 3분기 실적, 신약 개발 속도 [뉴스Q]",
@@ -27140,6 +28044,22 @@
       "companies": []
     },
     {
+      "title": "디앤디파마텍, 美관계사 지알파에 100억 추가 투자…글로벌 제약사도 합류",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qWG9sWWo1ZlcxTk9xX09PR0ZEUHBVclJMZXFxc3M1T1NXczh0Uk9xdzQ5Qk9xY1BLZllxcFd3d0h2U0doc2Q4aFFldlBKc0VDTEFIM244SXlUUU1oVVVic1NRX3c1b0xhSTFvRUZ3?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-12T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.12",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "HLB제약 향남공장 착공…생산 1조 도전",
       "summary": "오송공장은 서방형 주사제와 내용고형제를 생산하며, 대웅바이오 화성 세파센터는 항생제 증산과 CMO 전용라인으로 수요 증가에 대응하고 있다. 생산 규모뿐 아니라 공정 자동화와 품질 체계가 경쟁력을 가른다는...",
       "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366078",
@@ -27270,6 +28190,22 @@
       "companies": []
     },
     {
+      "title": "D&D Pharmatech is pushing for technology export of \"DD01,\" a treatment for hepatitis (MASH) rela..",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aQzF4TTRVR0ZtbWN1ZHhiWm1XanBjMUx4ZlVaRlNPR25FYkJ6VDlvQTAyZHFIRXZMN0xRNFVkeHk4SDBLZndvcmNlWQ?oc=5",
+      "publisher": "매일경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-11-03T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.03",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "기술수출이 전부가 아니다…빅파마가 원하는 장기지속형 기술은",
       "summary": "약물과 생분해성 고분자(PLGA)를 용매에 혼합한 용액을 초음파 노즐로 분무하고, 분무건조 과정을 거쳐 미립구를 제조한다. 회사는 입자 크기와 균일도 제어, 제조 재현성, 생산 수율 및 스케일업을 기술적 강점으로...",
       "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=35856",
@@ -27334,6 +28270,42 @@
       "companies": []
     },
     {
+      "title": "인벤티지랩 \"ADC에 IVL-BioFluidic 적용 시 대조약과 기능 유사\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yc1F4T0hTNW1zcE9KVUpxSUp3alNITkxzM1VPMk9XUHZMS25XNm1YSVNRcGNSTVFDR1hnVU43U1BGN09ZQXI0SFVBSHFPdXBHanhRdXE4SE1aNzJkOUV2UDZlZDlWb2FuZjFr?oc=5",
+      "publisher": "히트뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-30T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.30",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 美PODD서 초고농도 항체 플랫폼 비임상 데이터 공개",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14R0ZSai1kOF9qbk1nRml2eW9Rd1k2N2pGbDI5Zl9wU0ZDb2JHSjh6OHF3em5PUkhnbjc3clZVeF9TejU2QTJycXJ2TG1sWDBjVFBoel9UeHlVSDFKbHlLR2VKeVBOZ2Q5bDBoWWRn?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-30T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.30",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "동국제약, 매일 복용 B형간염 치료제, 월 1회 주사제 개발...美서 공개",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92VE1RX3VGakQ0TC1XUENmbzBoREZNS2l3WUEwMjZOX3o3bFlJUXJhdWV1bFVHQVpCUFAxWDJmRzBvM1gyREx6WG5lYU9TWkFGYmRNUWozRlRKcVY5NWVwLWVSYk15dw?oc=5",
@@ -27350,6 +28322,24 @@
       "companies": []
     },
     {
+      "title": "인벤티지랩·유한양행 ‘월 1회 비만약’, 호주 임상 1상 신청",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5leFBvOEFxSmlqT3Z5VkstaDFsODJfYWxEa3BuTUczdjJmUEt6ZUw2YV9JRW0wV012ZkF3WllpcnNrUU5OVGUyZzlLWkEwQTVRR2VRSnpZZm5HTDYxRU53MlYtMFV4a2F2NWNjOXBR?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-28T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.28",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "대웅제약, ‘장기지속형 로피바카인’ 개발 본격화 … 주사·패치 ‘투트랙’ 가동",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PcGFlX2p5QmNMRVRZSEt3MU95X2dmRVFCb19mN1R1OV93dC1NTC1GeUo3YWQwb1FpX2luSVJfRmVuS3FCaGJEWUVlTXdQWUdqNHJvNGF5cW56aDRUTFVnd0ZBYTIyWkU?oc=5",
@@ -27360,6 +28350,22 @@
       "published": "2026-10-27T16:00:00+09:00",
       "time": "16:00",
       "date": "2026.10.27",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "동국제약, 고난도 주사제 2종 대량생산 장벽 넘었다…24조 글로벌 시장 정조준",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxREFlUUFBWlhEaGlXbnNhTWZ6Zm9yUlRIVkdobF9sbEl5cGZ5cUMySGRRNmMzenRGV3V6YldiajNXUUh3bkJFdHF5ckhYTFRaOG1odDhEZnR6VlJEMmhCak51ZHloMVRGSWRPOEhzOFFMdFE?oc=5",
+      "publisher": "소비자가 만드는 신문",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-21T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.21",
       "year": 2026,
       "category": "platform",
       "pipelines": [],
@@ -27460,6 +28466,24 @@
       "published": "2026-10-15T16:00:00+09:00",
       "time": "16:00",
       "date": "2026.10.15",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 동물용 12개월 지속형 주사제 美 특허 등록 결정",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50UjZhVzJyWURVUkJhU20tOFg1bEs1VXFPLUJuZ3FFWmdWSDJFMzRZVDhJbjY1MVNEQkxPa0VDM0psNVczS3RaUFZpSVp5ODlCYk0wc1lPamJwMTlIeTQ4Q3ZPN2h2Z2hwdFdyaA?oc=5",
+      "publisher": "바이오타임즈",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-14T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.14",
       "year": 2026,
       "category": "platform",
       "pipelines": [],
@@ -27676,6 +28700,24 @@
       "companies": []
     },
     {
+      "title": "인벤티지랩, 3번째 글로벌 파트너십 계약 '잭팟'…'빅파마 난제' 장기지속형 주사제 '러브콜'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KSDBrUURZMGNpR1JfMGVLeHRuMzFqZk5wLTdON3g1SVNzZTZGeFFJam01aFJ6SVA5SWpTelVOdXVaZGpBYk4xVjV2ZUZoRjhjZUFjcW5ncFk0Y2syN3FwVFlCUGVDZw?oc=5",
+      "publisher": "프라임경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-07T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.07",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "종근당, ‘브렉스피프라졸’ 장기지속형 주사제 기술 확보 … CNS 사업 확대 속도",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nZjlhLWVDM29abTdhMXJIM3h2UmNVYkFkaFBuWjFZQkIxUl81UHpnR0IxMTI4cFJ0TUhBdC0yMHlnRXdzNzU0SG9kRGpCMUZkajZybkFUSHlpOGpsLTZwR2NoZGE4cVk?oc=5",
@@ -27690,6 +28732,60 @@
       "category": "platform",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "인벤티지랩, 초고농도 항체 SC 플랫폼 PCT 출원…글로벌 권리화 착수",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QR3pSR3g5eWhCSld4UllMVW9GQVhnSjQwbG9zSTJXNTdWSGlSUlpRZkZqOWdLcFlsWFhkTUJlWWxvRmZhYUlxTnNqcWV1ODFlVzM5YmlSOG8yUVhuQU82dThPR3ppYVcxTnNaNUZB?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-09-29T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.09.29",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 초고농축 항체 피하주사 플랫폼 PCT 출원… 美 PODD서 연구성과 발표",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1d0hWa2c3X2hOM21fdnFqSF9RQmhvX3N2bV8zei1jUnJmY0J6aV9Zd1UwMWxDaXNXYTdyaEZ4VDB4N2FaVzYxTWpPVzVuV29KN3gzMWtBRnY0Y1h4NUViYU56Nk5ET05BTzJEbg?oc=5",
+      "publisher": "약사공론",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-09-29T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.09.29",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
+      "title": "인벤티지랩, 초고농도 항체 SC 플랫폼 국제특허 출원…글로벌 사업화 속도",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FN0dFX2dLallUcjBvbU5YTEFmUy15NmdMNVFBQ1QtSFpRU0xxdDBEaU9aWUxtRzRORVRzUnk1elprMW50RDZyM0UzWWJxWnJpUXZYdS1icEU5dw?oc=5",
+      "publisher": "한국경제",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-09-29T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.09.29",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
     },
     {
       "title": "Nanexa signs €1.165bn Novo deal for long-acting injectable technology",
@@ -27726,6 +28822,22 @@
       "companies": [
         "novo"
       ]
+    },
+    {
+      "title": "시총 반토막 난 디앤디파마텍, ‘비만→지방간염’으로 눈돌리나",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hRVIzdjlfT2Z3MzJGMWp0ZWpsNTlIU0lTNndmTjRsRjdBX0VOYXlSaDlCQmtKTm5DTU0zTHo3djFJZ1VBTWdESnI2TjVsRzA?oc=5",
+      "publisher": "딜사이트",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-09-27T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.09.27",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
     },
     {
       "title": "Novo licenses Nanexa's long-acting injectable platform for obesity and diabetes drugs",
@@ -28032,6 +29144,24 @@
       "companies": []
     },
     {
+      "title": "김주희 인벤티지랩 대표 - 약의 한계를 넓히는 기술",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43S0FxZFA5bVlUaS05YUJOTjViOFI4Vk8yR25ta2w3amswQ1BMRDhDMnFzek5sUXRLS0U2OU9hcGZYYmtuZXRYZ21oUmZvQ0k4MlRPRTFPMzctX3J5NXBZZVBINGFqaThSQXNMdlBrMDljZw?oc=5",
+      "publisher": "포브스코리아",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-08-28T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.08.28",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
+    },
+    {
       "title": "A Practical Role for Long-Acting Buprenorphine in Opioid Use Disorder Care",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbHlIU3RQZDlYTWFtMW1VV2lDSWdqcFk4SHBOQ1o1cHlsU203YTZiZEJJNXF5YnlxcFRKaUtjcFpXSTFnVEs0RHhTY1UxeEE0cHcteVpqc3JoeEtvcUUxZTZvUWdBaFBOV3JiaDBIX2U5UWJ2eVNHc2pxMkozRjlGc0hWYWxmdk8tcTVLY1pjTFp5ZDVWS2dCbDZhSzRhTnJwV04tdGxPaXhMeDdid1FxVHhR?oc=5",
@@ -28228,6 +29358,24 @@
       "category": "platform",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "인벤티지랩 “빅파마 기술평가, 비만약 연내 생산”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTU2lLZDlENDBXSWhzdUdvN0d5ZEJNeTdYRlcxbjNIdWN5eTZ3NVV4dTA0UXM2ZlJMUnNMZFlyOVFGbWJKaEdwZEhVck9HTTU2alZacW5BMldlRkR0RWFsMjJ6U2RERFdK?oc=5",
+      "publisher": "데일리메디",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-07-29T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.07.29",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "inventage"
+      ]
     },
     {
       "title": "Early phase 2 data on D&D Pharmatech's MASH drug appear in The Lancet",
@@ -29282,6 +30430,22 @@
       ]
     },
     {
+      "title": "Oral delivery of peptides and proteins: pharmacokinetic boundaries, negative selection, and route triage",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdUtOUTJsV0FlZnVXb2otcUwzNGRuNkJlSm1zaEtiYmUwTWJYY1ZCZ3BhS2kzWkZ3eDFnQUxZRVpTVnpFTUVhSVFSbkp3LUtOTGVTTkVhVUt0d1VwcUpBY3hndFpoMTk0dnIxU3RKTkxNVDJmay1Odnp3dW5RTGE2ZkxzRmVFeHpwQmxZeVpJVzdGekRVYnc?oc=5",
+      "publisher": "Frontiers",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-01-28T14:44:26+09:00",
+      "time": "14:44",
+      "date": "2026.01.28",
+      "year": 2026,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Key drivers behind the rise of microsphere drug delivery systems",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVNHNTZMc0RmSGVKSlFBMlZJN1FYU3BFcUM4NE8xQk0zN0pSaXpsSjd5anViWnlMNV85MHRLRi1LQmMyelhEanBPQTctaXVzNkNLZzhVcmxSTjdPbUV1c1Byc1dOYTRoWGE4R2JTNzVNaVlWYUhBNVhfS1p2TTJUellrMlZYV0pH?oc=5",
@@ -29935,6 +31099,22 @@
       "companies": []
     },
     {
+      "title": "Phlegmasia Cerulea Dolens in a 21-Year-Old Female Patient Following Depo-Provera Injection: A Case Report",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd0k0YWRKekRGcmUxTGxqcDJDcnRWNXRCYTJJVDlhLVZvMnU5eFhhQVRZcXRDaS1RZC04QTBiRXJBWV9WbTc3LXpjWEZBSWxBWHdJbWRfSFl4azE3djVpMlJFV2J2QmdxMXZlellYYTFWVklWZ2pOSm1kelQ0NngxVFZjRVE1RUs1SmRlTUFSUC1zbDVtbXlwbWJoWkRWTGtZYTdBSVhzbXlDUnJXU2dEWXFKWE51ZFJGUHFVNU1OOWwyVjhpZmZQTGlFSUJlLTROOV85aHBrWWtvLUU?oc=5",
+      "publisher": "Cureus",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2025-02-21T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2025.02.21",
+      "year": 2025,
+      "category": "platform",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "지투지바이오, 베링거와 '장기지속 제형개발' 연구계약",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwc1h3TndiV2lhRlNNMlg5Q0trM2ZUVUtCY2ZGLTJhcURSb1ptUEhNSWRSVGo1RFFLMTRVWlBPQXR4OXJyMkJXUlhKTVVxY2xzZlF6NnctMA?oc=5",
@@ -30375,6 +31555,24 @@
       "published": "2022-08-18T16:00:00+09:00",
       "time": "16:00",
       "date": "2022.08.18",
+      "year": 2022,
+      "category": "platform",
+      "pipelines": [],
+      "companies": [
+        "g2gbio"
+      ]
+    },
+    {
+      "title": "지투지바이오, 비씨월드제약과 서방형 주사제 제조협력 계약 체결",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HRWY4SFNEWEhWcy1VNlFkcHR6c19rRXZxT3dMcktJUUNlTlpIM19ZT2dGSF9QSHVoYWUyNW91OExvNnRfX3gyTW1RdGlXejhDMWV0cnUyQWtzbnJ3VXNnWUVtRWJ3SlRCbl9JRA?oc=5",
+      "publisher": "팜뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2022-08-17T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2022.08.17",
       "year": 2022,
       "category": "platform",
       "pipelines": [],
@@ -30967,6 +32165,24 @@
       "category": "platform",
       "pipelines": [],
       "companies": []
+    },
+    {
+      "title": "릴리 먹는 비만약 日 허가…일동제약, 내년 2상·기술수출 추진",
+      "summary": "일라이 릴리의 경구용 저분자 GLP-1 비만치료제가 미국·중국·유럽에 이어 일본에서도 품목허가를... 했으나 현재는 내년 1분기 임상시험계획(IND) 제출을 목표로 독성시험과 임상시험용 의약품 생산을 진행하고 있다.",
+      "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71101",
+      "publisher": "medicopharma.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T07:50:00+09:00",
+      "time": "07:50",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": [
+        "lilly"
+      ]
     },
     {
       "title": "마운자로에 도전장 던진 K비만약…관건은 '효능 입증'",
@@ -32765,6 +33981,22 @@
       "companies": []
     },
     {
+      "title": "임상시험약 제형·함량 표시 의무화···GMP도 국제기준으로",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQa2tITDIzU29vZHBqdV94NzNUbzNNaWt3aGJhTFBZWWtRUDUxOVVDU3ZMUXk2MFFXS1hEbEtKdWNieXloYmdnYlNLM0NzTDA5T0lJbXVhY2ktOGZPaDkxMVdOQ1ppQ0xabFHSAW5BVV95cUxPRlFyY2VLUmJ1Q05OOGF5OEpUNGNVOVdIQWEzd3Y1TDdseVJTQjJlZUl6OXk1cTd1MXVkWU1KWXR0NGZGTmVaN1BHTmx0TFI2S0Jia1VxLXRUU1E3OEk0MzZZdGdlb01SX3JlVmQwUQ?oc=5",
+      "publisher": "더메디컬",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-18T19:49:17+09:00",
+      "time": "19:49",
+      "date": "2026.12.18",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "식약처, 임상시험용의약품 제형ㆍ주성분 함량 등 표시 의무화 外",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBITHFaMWk5Uy13bDMzMjVadXQwSWRrUEU2VE0wc0lDS1BMZVpwM0lid3VNeG9WcTk5TnJPWmEtczVPODFyTG1uQVVqYUVFWm9yWjN4Y0VFa0ZGMGZoTFZUSDk3Yk9fLW1u?oc=5",
@@ -33325,6 +34557,22 @@
       "companies": []
     },
     {
+      "title": "식약처, 임상시험용 의약품 GMP 평가자료 11종서 4종으로 정비",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Nd3JiRF85aDd0VVJmVDEtbFFQTlpMVXdIWTNiTm0taTh0TENiSnk2QkdEYU9hbVRZSnI2R1RpcGJjSG1lZkNRdEl5eXpKZWI1Tjg5bzRuaDlmeG5MTEhSc2RXRjM?oc=5",
+      "publisher": "메디포뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-04T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.12.04",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "식약처, 담배 유해성분 검사기관 추가 지정...총 4곳으로 확대",
       "summary": "▲ 식품의약품안전처(사진: 식품의약품안전처 제공) 담배에 포함된 유해성분에 대한 소비자의 알 권리를... 식품안전나라 통합민원상담을 통해 신청하면 된다. 기관별 지정 현황과 검사 가능 담배 유형 등 세부 정보는...",
       "url": "https://idsn.co.kr/news/view/1065595718921394",
@@ -33398,6 +34646,22 @@
       "region": "kr",
       "published": "2026-12-03T23:53:30+09:00",
       "time": "23:53",
+      "date": "2026.12.03",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "식약처 \"임상시험용 의약품 GMP 제출자료 11종→4종\"",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mMng4c3g3U3kweXNObVdndDFjQm9GZU5UTDczaWRNU2JxaWUtU1JCSUlONEJwOVMwQnd6bUtrUzRqT3RoTFRtQV9xWTMyZnM0elRaTFlpQVNTOU1QS185cWMzRXNWOXhVR0JN?oc=5",
+      "publisher": "메디파나뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-03T17:00:00+09:00",
+      "time": "17:00",
       "date": "2026.12.03",
       "year": 2026,
       "category": "reg",
@@ -34237,6 +35501,38 @@
       "companies": []
     },
     {
+      "title": "식약처, 제넨셀 사태 재발 방지 위한 임상시험 승인제도 개선 착수",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PWWktbDVHT3owZmoxVEJkM2xpdnhOY3lWRWFjZzBhWC1zSjg3WUlOZVZVclZhVllPeTJ2WkVwVmNKT2t4b2MteW9ELWxSYTF1Z1lvS0NETU5DcGw5ZGZDZ1pXdFdxZ1Y2SFE?oc=5",
+      "publisher": "의학신문",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-13T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.13",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "이달희 의원 “제넨셀 사태, 식약처 임상 승인 검증 허점 드러나”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05dndRRUhJUHlFNi1MbGFRS1lvUHgtNGVVR2x6aXh4Qlg2SFVONlF1RXhvckxUcjdST3cwemw4Vy1TUV9tcWtMRzBtV0R5SF9ZTm81WW5KVjlMNVNrZVhBSG51eDcxaDVQcjNteVF3?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-13T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.13",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "FDA Releases Draft Guidance On Using Clinical Data From Studies Conducted Outside The United States To Support Approval Of Medical Devices",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNVTB4TmhLMGpVTGhxTERuNlRuYzRjOUtrRFBwNWJvb3lHQjc1VVFuQXdYcGlEN1B0TTQzN3RRUm4yUXdBRG9LT3libHhheGtYdzZPWXF4TFN3em9feS1CbXFrVU03VHl0M1drX1B1eEw1NnQ5RWxoQjhOYlpHdFV0WndNWi1SekZuTENvTEZCQzZIUVo1dUhaWTlBRG8xU3Q5NFlJTGJhRFRRYnY5SEJHQ2p1eUZwVFlRNlQ0V3BjVDZkRjZ1d21KdlNzcGZaQkxfN0NpT0lxUng4Nmt3UkVYcmZGMmpMdkVqck9UV1A5QTlQcVhPeUQyRVBtcjBtYnRUSjhjS0EyRlY0cU9pNGplZFQ2ZmhZell1Z0N5Vko1cmM3aElhWUxYcGdqZGRvdk83dGplNktJT1gwRU1mRG9YSTA3aXlPaS1rZVE?oc=5",
@@ -34247,6 +35543,22 @@
       "published": "2026-10-12T10:49:54+09:00",
       "time": "10:49",
       "date": "2026.10.12",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "식약처, 거짓·허위 제출 임상시험 '뿌리 뽑는다'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96bjFvYUs4MUlXRVJnXzlGQ3FBQUpncnFDMVM2T2c5QXVxMWRLQVV6b25kSWpYUWdzeG5kVjVQUDh2TzZCNVEzUWNyaGlveWVSa0phTjc2Q0xHeXl5emx2aGhEbDRrQkVKYlZ5MWw5T0ZSd9IBdkFVX3lxTE43YlEzcjRqTEdpZldDV05UZ2oxekVmMWNvaVN4UkZzamVyeXNzNmIyS0dRT1hUbFRsNHBReVdpMWVUb3FKbEVmWEt4Y0tUOXgwb3RFSFlKTjdKelgyTVRoVDBkejJZTGoxU3lwbEd4ZHVBTkpDdlE?oc=5",
+      "publisher": "메디소비자뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-10-08T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.08",
       "year": 2026,
       "category": "reg",
       "pipelines": [],
@@ -35274,6 +36586,38 @@
       "companies": []
     },
     {
+      "title": "임상시험 승인 회복세… 식약처, 비OECD 자료 심사 간소화 검토",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MczRGaXRIckhWWGMtUDZzSEtWT29Cd1Y3TnRlRUxOM0hmdGlBZHVNSkUyeWlnT3hVRlZqN0xubGF4U2MwZkNjVzNOYWtnQTkyTUY5LWJobW5mc3FuRE8ySnV3YTZrVkZ5TXFn?oc=5",
+      "publisher": "히트뉴스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-06-16T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.06.16",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "식약처, 임상시험 승인 규제혁신 논의…“제출서류 간소화·사전검토 활성화”",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MbHNzSVdNdEcxTHl6YzhYUVlKWFpwbUdZc3ptUDRMbTlhMFVMQVNxZnNSWGxwZXEySllHdDRocGFBYk44VnZNcnM3UXFPQ2xIWm1sVUU0Y1lKd050QVAtdkZOcloyV1ZiWThYMw?oc=5",
+      "publisher": "약사공론",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-06-08T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.06.08",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "\"한미약품, L/O 가이던스 달성…그러나 아직 몇 발 더 남았다\"",
       "summary": "비만 관련 주요 타겟 펩타이드는 거의 다 가진 일라이 릴리라서 물질 자체의 반감기로 월1회가 가능함을 임상2상까지 확인한 것이 상당히 매력적으로 보인 듯하다. 기술이전(L/O)을 연간 가이던스로 내세운...",
       "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=267440",
@@ -35552,6 +36896,22 @@
       "published": "2026-04-16T16:00:00+09:00",
       "time": "16:00",
       "date": "2026.04.16",
+      "year": 2026,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Applauding FDA's Move Towards Regulatory Clarity on Peptide Therapy",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRReVFfVGdBQi1Ybk1SVG9CYXVlOG1xSnZyS09sZDgyOVBGcTFJQ3cybDZqMmFKS0VXQmRnMUJXcjVJNHo5amNZMnVPeVBUb2pnMVZhbHg4VFZaWm1GYWVhZnpCaklTd1p6R1FrZkdBUWlyeFVNUGM5M2g4YVFtM2hpUGhFQTBQV0gtRHFZTXVreTNoeDdJ?oc=5",
+      "publisher": "Hims & Hers Newsroom",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-04-15T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.04.15",
       "year": 2026,
       "category": "reg",
       "pipelines": [],
@@ -36206,6 +37566,22 @@
       "companies": []
     },
     {
+      "title": "New Rule: Insurers Must Cover Daily and Long-Acting PrEP to Prevent HIV",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWFYeTRidlc1SVhrRFNnSHlZSkdRdVl6cV9oRkM1ZnZXR01UWTI1OVZ6VWFnWDhOUTZPN1ItblZyREJLb2hCSVhwb2c4MXhxNWFTVldhU0xtaFlzMUt6SjlnM2UtZ0lQMFVhNlhmdm16ZDJCbmJQdzZ2RmpsUmh1TXlHZU9UenlyM3V0WUh3UTl4VDht?oc=5",
+      "publisher": "POZ",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2024-10-22T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2024.10.22",
+      "year": 2024,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Renal Impairment and Dose Adjustment of Long-Acting Injectable Antipsychotics: Are We Getting It Right? A Case Report",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLWHJZLXlGUUt1cTNVSGNEU0dHZndYVDdEVlhEY2c5eXdUTmNldGdBUnVvUkN1Q0Rlc0d6REFQV2FidDJVb0I0SzkycExoX0tHWUZBXzc1Uy1YYUJCcFJRWmJ1UE5ORWlpTFc0Nw?oc=5",
@@ -36494,6 +37870,22 @@
       "companies": []
     },
     {
+      "title": "FDA slaps down Amneal bid to stop Forteo generics",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUQ3NFN6a3pPRU1JY3dpV2RJa1Z3eEpaZXVhTklFVnRvR1BXRzYtaHJjZndhZVlpWktiV0U0TFRsWVJXdGp1TVhFX210cDB5enRST2tXa0hYT0w5NlNYcVYteUg0V0JzMnJsODUzUExKNlhOYTlLWWtuekVjcHl6LUxOZjlEdW1sMVFSV21VdVJyRk9rZ0Fz?oc=5",
+      "publisher": "BioPharma Dive",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2018-01-10T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2018.01.10",
+      "year": 2018,
+      "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Control Strategies for Synthetic Therapeutic Peptide APIs— Part I: Analytical Consideration",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWpBdTNTLUUwRW5rX2hlMXdZdmVQQkFveU5YbEVOYS1faURWNURkeVhKYWJMVGROckFlV3BncEp3NXhrcDcxSmZ4WjJEcGVLVGdfODNJdVZCcElCZnMxLVRWUHRzWnpDQy1YOHFYd3lZdllyaXJzWlBSQjJUcjd6d2NhMy1nd0pCdHhSbVJpOVNrTjdWS0Vxb3NkbU5FbHhXeW5CdTJONW9ibzc0UlZ2Ri1JMzJWUkh0S3piaC02bVVveWNsclVZ?oc=5",
@@ -36506,6 +37898,328 @@
       "date": "2014.03.01",
       "year": 2014,
       "category": "reg",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[연말기획 / K-제약성과①] 기술수출 넘어 상업화로···글로벌 시장 존재감 확대",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41UHVjYWU3MUJuYjlpRzY1WjBtQzRocVh1NkZHZlg4aExWQTNkNHF4bTlNT3BKWDhDZmNRWUtYQkM0TW1iaHlQZ2dTbVpqWS1XbEg3N0lsREV5NXBDNmdxazVubGIxNTI1aUE?oc=5",
+      "publisher": "서울파이낸스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T10:00:00+09:00",
+      "time": "10:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "R&D 역량으로 가른 혁신형 인증…약가 우대 놓고 제약사 ‘희비’",
+      "summary": "이를 통해 연구개발 투자 여력을 확보하고 신약 후보물질 발굴과 기술수출 등으로 연결할 수 있을 것으로 기대된다. 반면 인증 기업과 비인증 기업 간 약가 및 정책 지원 격차가 확대될 경우 중소 제약사들의 상대적...",
+      "url": "https://www.mediapen.com/news/view/1147276",
+      "publisher": "mediapen.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:52:00+09:00",
+      "time": "09:52",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[한화시스템의 미래전략]① K-방산의 두뇌…글로벌 전장 지배력 키운다",
+      "summary": "중동 천궁-II 수출에 실적 고공행진 KF-21 레이다 양산…기술 자립 가속 레이저 무기 앞세워 미래 전장 선점... 전력 공급과 기상 조건 등 기술적 제약이 있지만 기존 방공체계와 연계하면 방어 수단을 다양화하고 운용...",
+      "url": "https://www.asiatime.co.kr/article/20261227500013",
+      "publisher": "asiatime.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:50:00+09:00",
+      "time": "09:50",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "한국판 루카스 드론… 중국산 부품 없이 싸게 만들 수 있나 [박수찬의 ...",
+      "summary": "3만5000달러 드론…달라진 전쟁 셈법 한화·KAI, 저가 자폭드론 개발 경쟁 국산화·가격 경쟁력이 수출 성패... 높은 기술 수준을 조화롭게 통합하지 못한다면 효율성 향상에 제약이 있을 것이라는 우려가 나온다. ◆루카스...",
+      "url": "https://www.segye.com/newsView/20261225502556?OutUrl=naver",
+      "publisher": "segye.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:32:00+09:00",
+      "time": "09:32",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "AI 신약개발의 다음 승부처…기술수출 넘어 사업화로",
+      "summary": "유한양행은 2015년 오스코텍의 미국 자회사 제노스코로부터 레이저티닙을 도입한 이후 비임상 및 임상개발을 통해 기술의 가치를 높였으며, 2018년 글로벌 제약기업 얀센 바이오테크와 기술수출 계약을 체결했다. 이후...",
+      "url": "https://www.medipana.com/news/articleView.html?idxno=425141",
+      "publisher": "메디파나뉴스",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:18:00+09:00",
+      "time": "09:18",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "몰락하는 'EU 제조업 심장' 獨 … 英에 100년 만에 '유럽 최대 경제대국...",
+      "summary": "중국의 기술 추격, 인구 고령화가 맞물리면서 기존 성장 공식이 무너지고 있다. 2031년 인도에 세계 3위... 여기에 핵심 수출시장이었던 중국이 강력한 경쟁자로 부상했다. 경제협력개발기구(OECD)는 이달 발표한...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750017.html",
+      "publisher": "biz.newdaily.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:08:00+09:00",
+      "time": "09:08",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "日 JCR, ‘BBB 투과’ 플랫폼으로 두 달 새 2건 기술수출…희귀질환 공략",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZTdqdWRENDJ4VnpOcUtRcGJsRmVYZG55RFllamVITkpIcXJfNU1GLVNZbEo5aUpjZ2J0dThVbFFpUlhjVy1ya0haU2pBM01QWWVwV1pwY2I3UjI5UXA3SjdJQ0Z0WkZpNW1ZcdIBcEFVX3lxTE1JZmNNc1JUamZScUJIdXpBMGktZ0MtNXNXTmp0eFhva29xMDNoaXBwY04wYmFKSk1PMVpZRVVJejRfSC1CSGpYMlZmR1dGTnFOb3RzNHZZbEJRZTN2NXhfUHJZOTFDdmdjRGFFUWxKeEs?oc=5",
+      "publisher": "더바이오",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T09:00:00+09:00",
+      "time": "09:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "中 반도체 소재·장비 공급망 자립 가속...한국은?",
+      "summary": "기업들의 수출 확대에 기회가 될 수 있으나 중장기적으로 중국 기업들의 기술 경쟁력이 높아지면서 현지... 회사는 공시를 통해 \"생산능력 부족이 성장을 제약하는 요인이 되고 있어 증설이 시급한 상황\"이라고 밝혔다....",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174350",
+      "publisher": "choicenews.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:58:00+09:00",
+      "time": "08:58",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은",
+      "summary": "대주주 양도소득세 회피 매물과 배당락 등 연말 수급 부담이 해소되더라도 미국의 대중국 반도체 수출통제 강화와 반도체 기업의 이익 전망치 하향 조정이 증시 상승을 제약할 수 있어서다. 증권가는 미국 기술기업...",
+      "url": "https://www.etoday.co.kr/news/view/2665439",
+      "publisher": "etoday.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:56:00+09:00",
+      "time": "08:56",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "기술은 묶어 팔고 세금은 따로 계산…국내 특허에 갇힌 세제지원",
+      "summary": "있어 수출기업은 같은 발명이라도 국가별로 특허를 확보한다. 그러나 기술이전 계약을 맺을 때는 여러 국가에 등록한 특허를 묶어 거래하기도 한다. 보고서에 따르면 한국거래소에 공시된 제약·바이오 기업의 기술이전...",
+      "url": "https://kidd.co.kr/news/248614",
+      "publisher": "kidd.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:56:00+09:00",
+      "time": "08:56",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "외국인은 삼성전자·SK하이닉스 팔았다…새해 코스피 반등 가를 중국의...",
+      "summary": "중국 공장의 장비 반입과 생산시설 유지, 현지 고객사와의 거래 등에 추가적인 제약이 생길 가능성을 배제할 수 없다. 반도체 생산에 필요한 장비와 기술의 수출 제한이 강화되면 중국 내 생산시설의 유지·보수와 공정...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518050",
+      "publisher": "pinpointnews.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:34:00+09:00",
+      "time": "08:34",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "희망퇴직 이어 직무전환 나선 코오롱생명과학…깊어지는 고민",
+      "summary": "희망퇴직 이후에도 인력 재배치…올해 영업익 72% 감소 최근 제약·바이오 업계에 따르면... 코오롱티슈진이 미국에서 TG-C 임상 개발을 이어가는 가운데 코오롱생명과학도 해외 시장을 대상으로 기술수출을...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01138166645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "publisher": "이데일리",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:06:00+09:00",
+      "time": "08:06",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[2026 리와인드] 산업⑤ 동반 호황 누린 韓조선·해운…對中 수주 경쟁·...",
+      "summary": "넓히면서 기술 경쟁력 확보의 중요성이 커지고 있다. ◇ SCFI 지난해 말 대비 130% 상승…해운업계 수익성 개선 중동 지역의 지정학적 불확실성과 주요 운하의 통항 제약으로 실질적인 선복 공급이 제한되면서...",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318528",
+      "publisher": "straightnews.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T08:00:00+09:00",
+      "time": "08:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Solid Phase Carrier Resin for Peptide Drug Synthesis Market Demand Rises Toward 2035 as Peptide Pipelines Expand",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa3ZHNDA4UU9wbndqaGlCdnZNb1VyTV91eTR2MGxfci13OW91eUtaYWRfYmNaNnEtbUxMRXJxU3VlN3lpN2FVT09TczZHWmdENWJPa2hhdWJlOXZnbXFPYl9vS1ZPNEpVVmVJTndadjdneVFqVDRQZ1dOUUw5MHNGM1JRUU1ibFhiODRrdG52aWpXMXpBNVEyV1Q4UjRaVi15ZEhvZzdmYXZlVzdXb3Y5UlN4cTNGMlpyZHNxbEpFZnd1WGhsamp1NzBKaDA4R3BPNlpfMmZYNW1EQQ?oc=5",
+      "publisher": "IndexBox",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T07:21:21+09:00",
+      "time": "07:21",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[신년인터뷰] 오세훈 서울시장 \"시민께 큰빚…삶의 질 특별시 만들겠다...",
+      "summary": "▲ 내년 시정의 1순위 관심 정책이 무엇이냐 질문하신다면 '건강'이라 말씀드리겠다. 몸과 마음이 모두 건강할 때 시너지가 나며 행복도가 최고로 올라갈 수 있다. 서울 전체를 거대한 헬스장으로 만들겠다. 시민들이...",
+      "url": "https://www.yna.co.kr/view/AKR20261225032400004?input=1195m",
+      "publisher": "yna.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T07:10:00+09:00",
+      "time": "07:10",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "연구실 출신 CEO 등판…제약사가 '신약통' 중용하는 이유",
+      "summary": "올해 일라이 릴리 등 글로벌 제약사와 최대 5조4039억원(38억250만달러) 규모의 기술수출 계약을 체결할 수 있었던 배경에도 오랜 R&D 투자가 있다. 신약 개발과 기술수출(L/O) 성과를 입증한 최 대표에게 경영을 맡긴...",
+      "url": "https://www.dailian.co.kr/news/view/1731695/?sc=Naver",
+      "publisher": "dailian.co.kr",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T07:01:00+09:00",
+      "time": "07:01",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": [
+        "lilly"
+      ]
+    },
+    {
+      "title": "모더나 745% 급등, BYD 41% 추락… 올해 세계 증시 뒤흔든 종목들",
+      "summary": "개발한 제약사로 발돋움할 기회를 얻는다. 도요타 제친 키옥시아, 부품값에 울상 지은 닌텐도 지난 6월... 키옥시아는 한때 일본 첨단 기술을 상징하던 전자 기업 도시바에서 떨어져 나왔다. 도시바는 경영난을 겪던...",
+      "url": "https://biz.chosun.com/international/international_economy/2026/12/27/IQP23SAHE5DRFAOXJDBU7LMUXM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "publisher": "biz.chosun.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T06:01:00+09:00",
+      "time": "06:01",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "美 반도체 장비 통제 확대 추진…삼성·SK 中 공장 예외 여지",
+      "summary": "미국의 수출 통제가 적용될 수 있다. 중국 내 규제 대상 공장에 설치된 장비의 유지보수에도 허가를 요구하는 조항이 포함됐다. 현장 수리와 장비 점검은 물론 원격 기술 지원과 소프트웨어 갱신도 규제 범위에...",
+      "url": "https://www.g-enews.com/view.php?ud=20261226171412953fbbec65dfb_1",
+      "publisher": "g-enews.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T03:26:00+09:00",
+      "time": "03:26",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "New Year’s resolution rush for GLP-1 ‘fat jabs’ sparks black market warning – the telltale signs you’re being misled",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWdVRVNVWnJQZ3ZsNGFpRy15WjRta1liZk44QWowTE92RGREWUlFSkxBUlZ5dWEtWllFQ25Fb0s5aTJ3bVlMZUk2TExNclJsZTN2WXhRR19jQVFhbEhLUFhQOFFCNWxmMXRXc243emZad3pEOHBOOW81MUVlRDRuVTQwbGRwblRnRU9QNmE5bmprcS1P?oc=5",
+      "publisher": "The Sun",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-12-27T02:00:00+09:00",
+      "time": "02:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새...",
+      "summary": "지난해 국내 제약·바이오 기업의 기술수출 규모는 20조 8,350억원을 기록했으며, 바이오의약품 위탁개발생산(CDMO) 기업인 삼성바이오로직스의 누적 수주액은 200억달러를 넘어섰다. 해외 사례로는 영국 제약사...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=83036",
+      "publisher": "issuenbiz.com",
+      "source": "naver",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-12-27T01:30:00+09:00",
+      "time": "01:30",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "mkt",
       "pipelines": [],
       "companies": []
     },
@@ -38896,6 +40610,22 @@
       "companies": []
     },
     {
+      "title": "전북대병원 의생명연구원 개원 35주년...지역 바이오헬스 혁신 모색",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93bGJkMllsa3k5Qm5GQms1QU8yalRwY0xudVc5WnFjeU8teWtpbW1YUE1TblNURmg1OFhxUmhyb0NGNDFsNTgtS2h5dEw0b0pPajUxTUlYMHhpTElMQWx4Sy0td243SzdzTU1heg?oc=5",
+      "publisher": "전민일보",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2026-11-19T17:00:00+09:00",
+      "time": "17:00",
+      "date": "2026.11.19",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "노보·릴리, 비만 치료제 경쟁 2라운드…카그리세마·레타트루타이드 격돌",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqbFRCQ2JxN2ExNTFyQ2JMb2NpQk5SbWxGTFNST3huZ2NmYXBBS2VHaFRJb2c2UWkwODJpeHY3c052LW1UempNeE1FZ0Q4bHZSMDR5VWtqLWVjQi1YQ00wWnFqaFR3aVZVZERXVVNrODJmQQ?oc=5",
@@ -39186,6 +40916,22 @@
       "source": "gnews",
       "layer": "news",
       "region": "os",
+      "published": "2026-10-07T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.10.07",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "160조 글로벌 비만약 시장에 韓도 출사표…한미 ‘에페’ 국산 최초 허가",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ldlRCSWRVZTdOZ2thel9RS0VmMWFITjJCdFhuT0dRYUp1cE9aRE9lekRGRDRlM1NDamVqOW9CMDVQaFFiMlQ1V0FTM2lyR2tpeHZJbGJ4Y05yOG9MUEhMSWFMUFZ4SXprOVMzRTFn?oc=5",
+      "publisher": "팜이데일리",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
       "published": "2026-10-07T16:00:00+09:00",
       "time": "16:00",
       "date": "2026.10.07",
@@ -39920,6 +41666,22 @@
       "companies": []
     },
     {
+      "title": "BoomRx Expands Access to Peptide Therapies Through Centralized Pharmacy Portal",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOEtpWDA0R3FoazktUmsySmJLdnBKS1JZVE5uSzJxQlRJMy0taHpZNmNsS2FwRDdvbHdDMFZNcDdwVVYxSVUtSUItb2lRUkc1aldXUDRINVZCdW1Fd0dKdERzVmtjQTRkVjA2UVN4Rk4wMzlRUDlWeUhxYzdrZ1dONHQwZzcyQWFYNjRJNnpB?oc=5",
+      "publisher": "Yahoo Finance",
+      "source": "gnews",
+      "layer": "news",
+      "region": "os",
+      "published": "2026-03-18T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2026.03.18",
+      "year": 2026,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "Peptide therapeutics market set to soar as investments in clinical trials rise",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTBKNzh6QVNtU0NlQTRQSUpEdzNtRmhhaGVWa0djVlFxdklFcDFDQWVXZmx4SXZ6Wjc3SmM2SFVETVI0QTJhVTJic0pmTXBuU3F2RkpYNkVCNVhzb3Q1NmpjRmREQzdpZFZJbGVyX05Nejc4OU1xcTV1eE4zRE1LQmpjbWdZY2w2SGtqM1VOczZiQ1ZqUTg2T2NmUHcxclh3UlNySGx1RmZrMWs?oc=5",
@@ -40106,6 +41868,22 @@
       "published": "2025-10-23T16:00:00+09:00",
       "time": "16:00",
       "date": "2025.10.23",
+      "year": 2025,
+      "category": "mkt",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "보건의료 R&D, 글로벌은 재편 중…한국은 제도 설계 중",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5keTBuYURSVmZqU3kteVMtSEp3UVFGb013WmdYRGhjb3FiZEE3dEFvS1d2c3RSeVZaTkpBS18tcUowbEFyelV4R2w5WE9FTmRwT0lyZTZOcFQtdkZCLWNkUm5fZXVOeWc3THRXbA?oc=5",
+      "publisher": "매경헬스",
+      "source": "gnews",
+      "layer": "news",
+      "region": "kr",
+      "published": "2025-09-10T16:00:00+09:00",
+      "time": "16:00",
+      "date": "2025.09.10",
       "year": 2025,
       "category": "mkt",
       "pipelines": [],

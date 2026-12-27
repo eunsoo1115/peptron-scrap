@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T00:39:36.318211+09:00",
-  "total": 7166,
+  "updated_at": "2026-12-27T10:06:00.180728+09:00",
+  "total": 7170,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -548,6 +548,40 @@
       "year": 2026,
       "category": "platform",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Old Physiology, New Predictions: Glycemic Control and the Weight Loss Gap in Type 2 Diabetes with GLP-1 Receptor Agonists",
+      "summary": "Ravussin E et al. · Obesity (Silver Spring, Md.)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242444/",
+      "publisher": "Obesity (Silver Spring, Md.)",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-26T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Characterization of Semaglutide-Preservative Interactions by Small-Angle X-ray Scattering, NMR Spectroscopy, and Molecular Simulations",
+      "summary": "Shamaprasad P et al. · Molecular pharmaceutics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242585/",
+      "publisher": "Molecular pharmaceutics",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-26T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.26",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -1187,6 +1221,22 @@
       "summary": "Kavcioglu RE et al. · Reviews on recent clinical trials",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43237271/",
       "publisher": "Reviews on recent clinical trials",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-23T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.23",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "The Endocrine Heart Reimagined: Endocrine Crosstalk in Heart Failure and the Emergence of Precision Cardio-Endocrinology",
+      "summary": "Imtiaz MFB et al. · Cardiology in review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242640/",
+      "publisher": "Cardiology in review",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
@@ -109699,6 +109749,22 @@
       "date": "2026.01.01",
       "year": 2026,
       "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Healthcare Provider Perspectives on Clinic Capacity, Readiness, and Patient Selection for Long-Acting Injectable Antiretroviral Therapy",
+      "summary": "Uhrig Castonguay BJ et al. · Journal of the International Association of Providers of AIDS Care",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242652/",
+      "publisher": "Journal of the International Association of P",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.01.01",
+      "year": 2026,
+      "category": "platform",
       "pipelines": [],
       "companies": []
     },
