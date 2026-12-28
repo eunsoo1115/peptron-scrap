@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T10:47:29.454352+09:00",
-  "total": 7174,
+  "updated_at": "2026-12-28T20:10:35.926107+09:00",
+  "total": 7182,
   "year_min": 2024,
   "year_max": 2027,
   "items": [
@@ -293,6 +293,38 @@
       "companies": []
     },
     {
+      "title": "GLP-1 receptor agonists in obesity-related heart failure: clinical evidence, imaging findings, and mechanistic insights with Asian perspectives-a narrative review",
+      "summary": "Ma IKM et al. · Journal of Yeungnam medical science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244517/",
+      "publisher": "Journal of Yeungnam medical science",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2027.01.01",
+      "year": 2027,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Evolving landscape of obesity pharmacotherapy: from traditional agents to next-generation incretin therapies-a narrative review",
+      "summary": "Kwon MJ et al. · Journal of Yeungnam medical science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244516/",
+      "publisher": "Journal of Yeungnam medical science",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2027-01-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2027.01.01",
+      "year": 2027,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
       "title": "A novel bile salt hydrolase-producing Ligilactobacillus salivarius prevents diet-induced obesity via regulation of bile acid metabolism and glucagon-like peptide 1 restoration",
       "summary": "Lv J et al. · Gut microbes",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42092775/",
@@ -564,6 +596,72 @@
       "year": 2026,
       "category": "platform",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Glucagon-like peptide-1 receptor agonists and anaesthesia: translating emerging evidence into practical peri-operative care",
+      "summary": "McKechnie A et al. · Anaesthesia",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244530/",
+      "publisher": "Anaesthesia",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-28T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.28",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Maltobionic Acid Suppresses Postprandial Glycemic Responses and Modulates Intestinal Carbohydrate Metabolism",
+      "summary": "Suehiro D et al. · Journal of agricultural and food chemistry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244382/",
+      "publisher": "Journal of agricultural and food chemistry",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-28T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.28",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Incretin-Based Therapies Across Substance Use Disorders: A Systematic Review and Meta-Analysis",
+      "summary": "Alevizopoulos AG et al. · Diabetes, obesity & metabolism",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243876/",
+      "publisher": "Diabetes, obesity & metabolism",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-27T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "Tirzepatide attenuates neuroinflammation-induced alterations in exploratory behavior and working memory in mice",
+      "summary": "Penna-de-Carvalho A et al. · Pharmacology, biochemistry, and behavior",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243845/",
+      "publisher": "Pharmacology, biochemistry, and behavior",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-27T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.27",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT404"
+      ],
       "companies": []
     },
     {
@@ -1937,6 +2035,24 @@
       "year": 2026,
       "category": "obesity",
       "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "[Semaglutide for metabolic associated steatohepatitis: weight-loss response and hepatic benefit]",
+      "summary": "Gao Y et al. · Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244247/",
+      "publisher": "Zhonghua gan zang bing za zhi = Zhonghua ganz",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-20T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.20",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [
+        "PT403"
+      ],
       "companies": []
     },
     {
@@ -9623,6 +9739,22 @@
       "summary": "Wallach JD et al. · JAMA network open",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231482/",
       "publisher": "JAMA network open",
+      "source": "pubmed",
+      "layer": "paper",
+      "region": "",
+      "published": "2026-12-01T00:00:00+09:00",
+      "time": "00:00",
+      "date": "2026.12.01",
+      "year": 2026,
+      "category": "obesity",
+      "pipelines": [],
+      "companies": []
+    },
+    {
+      "title": "An urticarial vasculitis-like eruption with presumed small-trematode infection in a young woman: A case report",
+      "summary": "Fu WH et al. · Tropical biomedicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244626/",
+      "publisher": "Tropical biomedicine",
       "source": "pubmed",
       "layer": "paper",
       "region": "",
