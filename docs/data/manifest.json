@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-29T13:16:15.505801+09:00",
+  "updated_at": "2026-12-29T19:56:12.607038+09:00",
   "dates": [
     {
       "date": "2026-12-29",
-      "total": 2472,
+      "total": 2687,
       "counts": {
-        "core": 309,
-        "obesity": 685,
-        "npr": 328,
-        "platform": 499,
-        "reg": 371,
-        "mkt": 280
+        "core": 324,
+        "obesity": 755,
+        "npr": 336,
+        "platform": 527,
+        "reg": 427,
+        "mkt": 318
       }
     },
     {
@@ -2641,15 +2641,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 8886,
+  "news_recent_total": 9058,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1643,
+      "news": 1666,
       "papers": 716,
       "trials": 210,
-      "total": 2569,
+      "total": 2592,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2676,10 +2676,10 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1759,
+      "news": 1778,
       "papers": 485,
       "trials": 146,
-      "total": 2390,
+      "total": 2409,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2738,11 +2738,11 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 10,
+      "news": 11,
       "papers": 51,
       "trials": 7,
-      "total": 68,
-      "recent": "2026-12-25T06:02:00+09:00",
+      "total": 69,
+      "recent": "2026-12-29T05:21:33+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
       "stage": "Clinical",
@@ -2771,51 +2771,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 353,
+      "news": 368,
       "papers": 0,
       "trials": 0,
-      "total": 353,
-      "recent": "2026-12-29T09:28:00+09:00",
+      "total": 368,
+      "recent": "2026-12-29T16:40:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 532,
+      "news": 535,
       "papers": 0,
       "trials": 0,
-      "total": 532,
-      "recent": "2026-12-29T11:36:00+09:00",
+      "total": 535,
+      "recent": "2026-12-29T15:57:27+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 120,
+      "news": 122,
       "papers": 0,
       "trials": 0,
-      "total": 120,
-      "recent": "2026-12-28T15:36:00+09:00",
+      "total": 122,
+      "recent": "2026-12-29T15:34:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 627,
+      "news": 626,
       "papers": 1,
       "trials": 0,
-      "total": 628,
-      "recent": "2026-12-29T08:06:00+09:00",
+      "total": 627,
+      "recent": "2026-12-29T17:00:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 463,
+      "news": 466,
       "papers": 2,
       "trials": 0,
-      "total": 465,
-      "recent": "2026-12-29T11:28:00+09:00",
+      "total": 468,
+      "recent": "2026-12-29T17:14:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2831,8 +2831,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 134,
-      "yesterday": 250
+      "today": 301,
+      "yesterday": 253
     },
     "paper": {
       "today": 0,
@@ -2997,7 +2997,7 @@
     },
     {
       "date": "2026-12-21",
-      "news": 432,
+      "news": 433,
       "paper": 16,
       "trial": 9,
       "regulatory": 0
@@ -3011,7 +3011,7 @@
     },
     {
       "date": "2026-12-23",
-      "news": 415,
+      "news": 416,
       "paper": 31,
       "trial": 0,
       "regulatory": 8
@@ -3046,20 +3046,32 @@
     },
     {
       "date": "2026-12-28",
-      "news": 250,
+      "news": 253,
       "paper": 7,
       "trial": 19,
       "regulatory": 1
     },
     {
       "date": "2026-12-29",
-      "news": 134,
+      "news": 301,
       "paper": 0,
       "trial": 0,
       "regulatory": 5
     }
   ],
   "alerts": [
+    {
+      "level": "High",
+      "score": 12,
+      "title": "[GC녹십자, 백신 명가의 책임上] 16년 BCG 국산화 좌초…안전성 경고·투...",
+      "layer": "news",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574057",
+      "companies": [],
+      "pipelines": [],
+      "published": "2026-12-29T16:14:00+09:00",
+      "date": "2026.12.29",
+      "publisher": "joongangenews.com"
+    },
     {
       "level": "High",
       "score": 12,
@@ -3178,24 +3190,6 @@
       "published": "2026-12-13T10:14:00+09:00",
       "date": "2026.12.13",
       "publisher": "k-health.com"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
-      "layer": "news",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
-      "companies": [
-        "lilly",
-        "novo"
-      ],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-12-10T09:39:00+09:00",
-      "date": "2026.12.10",
-      "publisher": "news1.kr"
     }
   ],
   "highlights": {
