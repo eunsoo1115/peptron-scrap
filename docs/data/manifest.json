@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-30T11:22:09.980728+09:00",
+  "updated_at": "2026-12-30T19:34:23.337308+09:00",
   "dates": [
     {
       "date": "2026-12-30",
-      "total": 2497,
+      "total": 2656,
       "counts": {
-        "core": 311,
-        "obesity": 694,
-        "npr": 340,
-        "platform": 499,
-        "reg": 376,
-        "mkt": 277
+        "core": 326,
+        "obesity": 756,
+        "npr": 348,
+        "platform": 514,
+        "reg": 400,
+        "mkt": 312
       }
     },
     {
@@ -2639,7 +2639,7 @@
     }
   ],
   "papers": {
-    "total": 7242,
+    "total": 7247,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2649,19 +2649,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1400,
+    "total": 1416,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 9047,
+  "news_recent_total": 9165,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1651,
+      "news": 1668,
       "papers": 718,
       "trials": 210,
-      "total": 2579,
+      "total": 2596,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2688,10 +2688,10 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1724,
+      "news": 1735,
       "papers": 487,
       "trials": 147,
-      "total": 2358,
+      "total": 2369,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2783,51 +2783,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 367,
+      "news": 376,
       "papers": 0,
       "trials": 0,
-      "total": 367,
-      "recent": "2026-12-30T09:52:00+09:00",
+      "total": 376,
+      "recent": "2026-12-30T17:52:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 536,
+      "news": 537,
       "papers": 0,
       "trials": 0,
-      "total": 536,
+      "total": 537,
       "recent": "2026-12-30T08:10:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 121,
+      "news": 123,
       "papers": 0,
       "trials": 0,
-      "total": 121,
-      "recent": "2026-12-30T08:06:00+09:00",
+      "total": 123,
+      "recent": "2026-12-30T14:22:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 619,
+      "news": 621,
       "papers": 1,
       "trials": 0,
-      "total": 620,
-      "recent": "2026-12-30T10:41:56+09:00",
+      "total": 622,
+      "recent": "2026-12-30T12:00:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 459,
+      "news": 463,
       "papers": 2,
       "trials": 0,
-      "total": 461,
-      "recent": "2026-12-30T10:10:00+09:00",
+      "total": 465,
+      "recent": "2026-12-30T17:01:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2843,19 +2843,19 @@
   ],
   "kpi": {
     "news": {
-      "today": 130,
-      "yesterday": 321
+      "today": 246,
+      "yesterday": 323
     },
     "paper": {
       "today": 0,
-      "yesterday": 5
+      "yesterday": 8
     },
     "trial": {
       "today": 0,
       "yesterday": 7
     },
     "regulatory": {
-      "today": 14,
+      "today": 30,
       "yesterday": 5
     }
   },
@@ -3010,7 +3010,7 @@
     {
       "date": "2026-12-22",
       "news": 520,
-      "paper": 20,
+      "paper": 21,
       "trial": 9,
       "regulatory": 13
     },
@@ -3058,17 +3058,17 @@
     },
     {
       "date": "2026-12-29",
-      "news": 321,
-      "paper": 5,
+      "news": 323,
+      "paper": 8,
       "trial": 7,
       "regulatory": 5
     },
     {
       "date": "2026-12-30",
-      "news": 130,
+      "news": 246,
       "paper": 0,
       "trial": 0,
-      "regulatory": 14
+      "regulatory": 30
     }
   ],
   "alerts": [
