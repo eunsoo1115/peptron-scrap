@@ -43,18 +43,18 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2026-12-31T01:58:51.569024+09:00",
+  "updated_at": "2026-12-31T11:03:53.960658+09:00",
   "dates": [
     {
       "date": "2026-12-31",
-      "total": 2291,
+      "total": 2470,
       "counts": {
-        "core": 311,
-        "obesity": 608,
-        "npr": 317,
-        "platform": 477,
-        "reg": 349,
-        "mkt": 229
+        "core": 326,
+        "obesity": 685,
+        "npr": 324,
+        "platform": 498,
+        "reg": 372,
+        "mkt": 265
       }
     },
     {
@@ -2661,19 +2661,19 @@
     "year_max": 2026
   },
   "regulatory": {
-    "total": 1417,
+    "total": 1418,
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 8873,
+  "news_recent_total": 8999,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1610,
+      "news": 1629,
       "papers": 722,
       "trials": 210,
-      "total": 2542,
+      "total": 2561,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2700,10 +2700,10 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1651,
+      "news": 1674,
       "papers": 487,
       "trials": 147,
-      "total": 2285,
+      "total": 2308,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2795,51 +2795,51 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 373,
+      "news": 382,
       "papers": 0,
       "trials": 0,
-      "total": 373,
-      "recent": "2026-12-31T00:08:00+09:00",
+      "total": 382,
+      "recent": "2026-12-31T09:08:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 533,
+      "news": 535,
       "papers": 0,
       "trials": 0,
-      "total": 533,
-      "recent": "2026-12-30T08:10:00+09:00",
+      "total": 535,
+      "recent": "2026-12-31T07:22:00+09:00",
       "logo": "logos/g2gbio.png"
     },
     {
       "id": "inventage",
       "label": "인벤티지랩 (Inventage Lab)",
-      "news": 121,
+      "news": 122,
       "papers": 0,
       "trials": 0,
-      "total": 121,
-      "recent": "2026-12-30T20:01:00+09:00",
+      "total": 122,
+      "recent": "2026-12-31T06:20:00+09:00",
       "logo": "logos/inventage.png"
     },
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 602,
+      "news": 611,
       "papers": 1,
       "trials": 0,
-      "total": 603,
-      "recent": "2026-12-30T12:00:00+09:00",
+      "total": 612,
+      "recent": "2026-12-31T07:17:00+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 446,
+      "news": 452,
       "papers": 2,
       "trials": 0,
-      "total": 448,
-      "recent": "2026-12-30T17:01:00+09:00",
+      "total": 454,
+      "recent": "2026-12-31T06:00:00+09:00",
       "logo": "logos/novo.png"
     },
     {
@@ -2855,8 +2855,8 @@
   ],
   "kpi": {
     "news": {
-      "today": 8,
-      "yesterday": 268
+      "today": 131,
+      "yesterday": 271
     },
     "paper": {
       "today": 17,
@@ -2867,7 +2867,7 @@
       "yesterday": 0
     },
     "regulatory": {
-      "today": 1,
+      "today": 2,
       "yesterday": 30
     }
   },
@@ -3070,20 +3070,38 @@
     },
     {
       "date": "2026-12-30",
-      "news": 268,
+      "news": 271,
       "paper": 4,
       "trial": 0,
       "regulatory": 30
     },
     {
       "date": "2026-12-31",
-      "news": 8,
+      "news": 131,
       "paper": 17,
       "trial": 0,
-      "regulatory": 1
+      "regulatory": 2
     }
   ],
   "alerts": [
+    {
+      "level": "High",
+      "score": 12,
+      "title": "굵직한 성과와 커진 불확실성⋯'다사다난' 제약·바이오 [2026 결산]",
+      "layer": "news",
+      "url": "http://www.inews24.com/view/9993745",
+      "companies": [
+        "lilly",
+        "novo"
+      ],
+      "pipelines": [
+        "PT403",
+        "PT404"
+      ],
+      "published": "2026-12-31T06:00:00+09:00",
+      "date": "2026.12.31",
+      "publisher": "inews24.com"
+    },
     {
       "level": "High",
       "score": 12,
@@ -3196,28 +3214,19 @@
       "published": "2026-12-14T11:52:00+09:00",
       "date": "2026.12.14",
       "publisher": "platum.kr"
-    },
-    {
-      "level": "High",
-      "score": 12,
-      "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
-      "layer": "news",
-      "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
-      "companies": [
-        "lilly",
-        "novo"
-      ],
-      "pipelines": [
-        "PT403",
-        "PT404"
-      ],
-      "published": "2026-12-13T10:14:00+09:00",
-      "date": "2026.12.13",
-      "publisher": "k-health.com"
     }
   ],
   "highlights": {
     "PT403": [
+      {
+        "level": "High",
+        "title": "굵직한 성과와 커진 불확실성⋯'다사다난' 제약·바이오 [2026 결산]",
+        "layer": "news",
+        "url": "http://www.inews24.com/view/9993745",
+        "date": "2026.12.31",
+        "published": "2026-12-31T06:00:00+09:00",
+        "publisher": "inews24.com"
+      },
       {
         "level": "High",
         "title": "복제약 허가 기회 열려도 특허가 변수···제약사, 출시 시점 계산 분주",
@@ -3253,18 +3262,18 @@
         "date": "2026.12.18",
         "published": "2026-12-18T14:02:00+09:00",
         "publisher": "biz.chosun.com"
-      },
-      {
-        "level": "High",
-        "title": "노보 노디스크, 비만약 글렘웨이 美 허가∙∙∙티르제파타이드 비교선...",
-        "layer": "news",
-        "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37068",
-        "date": "2026.12.18",
-        "published": "2026-12-18T09:42:00+09:00",
-        "publisher": "biotimes.co.kr"
       }
     ],
     "PT404": [
+      {
+        "level": "High",
+        "title": "굵직한 성과와 커진 불확실성⋯'다사다난' 제약·바이오 [2026 결산]",
+        "layer": "news",
+        "url": "http://www.inews24.com/view/9993745",
+        "date": "2026.12.31",
+        "published": "2026-12-31T06:00:00+09:00",
+        "publisher": "inews24.com"
+      },
       {
         "level": "High",
         "title": "복제약 허가 기회 열려도 특허가 변수···제약사, 출시 시점 계산 분주",
@@ -3300,15 +3309,6 @@
         "date": "2026.12.18",
         "published": "2026-12-18T09:42:00+09:00",
         "publisher": "biotimes.co.kr"
-      },
-      {
-        "level": "High",
-        "title": "먹는 GLP-1 '파운다요' 당뇨 승인…리벨서스 직접 비교서 우위",
-        "layer": "news",
-        "url": "https://www.k-health.com/news/articleView.html?idxno=102825",
-        "date": "2026.12.13",
-        "published": "2026-12-13T10:14:00+09:00",
-        "publisher": "k-health.com"
       }
     ],
     "PND3174": [
