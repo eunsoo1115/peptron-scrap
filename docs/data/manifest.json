@@ -43,8 +43,20 @@
     "reg",
     "mkt"
   ],
-  "updated_at": "2027-01-01T19:57:13.778708+09:00",
+  "updated_at": "2027-01-02T02:18:41.725912+09:00",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "total": 2200,
+      "counts": {
+        "core": 305,
+        "obesity": 593,
+        "npr": 309,
+        "platform": 414,
+        "reg": 348,
+        "mkt": 231
+      }
+    },
     {
       "date": "2027-01-01",
       "total": 2520,
@@ -2663,7 +2675,7 @@
     }
   ],
   "papers": {
-    "total": 7325,
+    "total": 7326,
     "year_min": 2024,
     "year_max": 2027
   },
@@ -2677,15 +2689,15 @@
     "year_min": null,
     "year_max": null
   },
-  "news_recent_total": 8938,
+  "news_recent_total": 8578,
   "pipelines": [
     {
       "id": "PT403",
       "label": "PT403",
-      "news": 1616,
-      "papers": 728,
+      "news": 1520,
+      "papers": 729,
       "trials": 210,
-      "total": 2554,
+      "total": 2459,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "세마글루티드 (위고비·오젬픽) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2712,10 +2724,10 @@
     {
       "id": "PT404",
       "label": "PT404",
-      "news": 1639,
-      "papers": 488,
+      "news": 1539,
+      "papers": 490,
       "trials": 147,
-      "total": 2274,
+      "total": 2176,
       "recent": "2027-01-05T00:00:00+09:00",
       "desc": "티르제파타이드 (마운자로·젭바운드) 계열 · 장기지속형",
       "area": "Obesity",
@@ -2744,10 +2756,10 @@
     {
       "id": "PND3174",
       "label": "PND3174",
-      "news": 33,
-      "papers": 186,
+      "news": 32,
+      "papers": 184,
       "trials": 42,
-      "total": 261,
+      "total": 258,
       "recent": "2027-01-01T06:10:00+09:00",
       "desc": "NPR-B · 연골무형성증",
       "area": "Achondroplasia",
@@ -2774,10 +2786,10 @@
     {
       "id": "PT320",
       "label": "PT320",
-      "news": 11,
+      "news": 10,
       "papers": 51,
       "trials": 7,
-      "total": 69,
+      "total": 68,
       "recent": "2026-12-29T05:21:33+09:00",
       "desc": "엑세나타이드 서방형 · 파킨슨",
       "area": "Neurology",
@@ -2807,20 +2819,20 @@
     {
       "id": "peptron",
       "label": "펩트론 (Peptron)",
-      "news": 375,
+      "news": 373,
       "papers": 0,
       "trials": 0,
-      "total": 375,
-      "recent": "2027-01-01T06:56:00+09:00",
+      "total": 373,
+      "recent": "2027-01-02T00:06:00+09:00",
       "logo": "logos/peptron.png"
     },
     {
       "id": "g2gbio",
       "label": "지투지바이오 (G2GBIO)",
-      "news": 533,
+      "news": 525,
       "papers": 0,
       "trials": 0,
-      "total": 533,
+      "total": 525,
       "recent": "2027-01-01T07:00:00+09:00",
       "logo": "logos/g2gbio.png"
     },
@@ -2837,60 +2849,53 @@
     {
       "id": "lilly",
       "label": "일라이릴리 (Eli Lilly)",
-      "news": 613,
+      "news": 590,
       "papers": 1,
       "trials": 0,
-      "total": 614,
+      "total": 591,
       "recent": "2027-01-01T18:32:26+09:00",
       "logo": "logos/lilly.png"
     },
     {
       "id": "novo",
       "label": "노보노디스크 (Novo Nordisk)",
-      "news": 446,
+      "news": 434,
       "papers": 2,
       "trials": 0,
-      "total": 448,
+      "total": 436,
       "recent": "2027-01-01T18:32:26+09:00",
       "logo": "logos/novo.png"
     },
     {
       "id": "amgen",
       "label": "암젠 (Amgen)",
-      "news": 10,
+      "news": 9,
       "papers": 0,
       "trials": 0,
-      "total": 10,
+      "total": 9,
       "recent": "2026-12-28T09:46:00+09:00",
       "logo": "logos/amgen.png"
     }
   ],
   "kpi": {
     "news": {
-      "today": 138,
-      "yesterday": 281
+      "today": 12,
+      "yesterday": 146
     },
     "paper": {
-      "today": 25,
-      "yesterday": 23
+      "today": 0,
+      "yesterday": 25
     },
     "trial": {
       "today": 0,
       "yesterday": 0
     },
     "regulatory": {
-      "today": 3,
-      "yesterday": 7
+      "today": 0,
+      "yesterday": 3
     }
   },
   "trend": [
-    {
-      "date": "2026-12-03",
-      "news": 427,
-      "paper": 35,
-      "trial": 11,
-      "regulatory": 3
-    },
     {
       "date": "2026-12-04",
       "news": 414,
@@ -2915,7 +2920,7 @@
     {
       "date": "2026-12-07",
       "news": 422,
-      "paper": 17,
+      "paper": 18,
       "trial": 3,
       "regulatory": 1
     },
@@ -2963,7 +2968,7 @@
     },
     {
       "date": "2026-12-14",
-      "news": 369,
+      "news": 370,
       "paper": 25,
       "trial": 8,
       "regulatory": 2
@@ -2971,7 +2976,7 @@
     {
       "date": "2026-12-15",
       "news": 341,
-      "paper": 30,
+      "paper": 31,
       "trial": 16,
       "regulatory": 2
     },
@@ -2999,7 +3004,7 @@
     {
       "date": "2026-12-19",
       "news": 141,
-      "paper": 13,
+      "paper": 14,
       "trial": 0,
       "regulatory": 2
     },
@@ -3076,23 +3081,30 @@
     {
       "date": "2026-12-30",
       "news": 272,
-      "paper": 12,
+      "paper": 13,
       "trial": 0,
       "regulatory": 30
     },
     {
       "date": "2026-12-31",
-      "news": 281,
+      "news": 282,
       "paper": 23,
       "trial": 0,
       "regulatory": 7
     },
     {
       "date": "2027-01-01",
-      "news": 138,
+      "news": 146,
       "paper": 25,
       "trial": 0,
       "regulatory": 3
+    },
+    {
+      "date": "2027-01-02",
+      "news": 12,
+      "paper": 0,
+      "trial": 0,
+      "regulatory": 0
     }
   ],
   "alerts": [
@@ -3384,15 +3396,6 @@
       },
       {
         "level": "High",
-        "title": "듀켐바이오 파킨슨병 진단제, 대만 허가 신청…내년 출시 목표",
-        "layer": "news",
-        "url": "http://www.press9.kr/news/articleView.html?idxno=87476",
-        "date": "2026.12.02",
-        "published": "2026-12-02T14:46:00+09:00",
-        "publisher": "press9.kr"
-      },
-      {
-        "level": "High",
         "title": "Improvement of Refractory Restless Legs Syndrome in a Parkinson's Disease Patient After Semaglutide Treatment: A Novel Clinical Observation",
         "layer": "paper",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42276762/",
@@ -3417,6 +3420,15 @@
         "date": "2026.12.14",
         "published": "2026-12-14T08:24:00+09:00",
         "publisher": "etoday.co.kr"
+      },
+      {
+        "level": "Medium",
+        "title": "[특징주] 듀켐바이오, 파킨슨병 진단제 대만 허가 준비·키순라 수혜 전...",
+        "layer": "news",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306095",
+        "date": "2026.12.10",
+        "published": "2026-12-10T13:24:00+09:00",
+        "publisher": "widedaily.com"
       }
     ]
   }
